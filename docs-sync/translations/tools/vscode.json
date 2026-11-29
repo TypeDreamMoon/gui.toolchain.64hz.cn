@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "status": "outdated",
-  "sourceHash": null,
+  "status": "current",
+  "sourceHash": "9de71b29ae27d209758c0fb3a9ab7876bbe926ae5dd90af6826c9c0933c5b9b9",
   "sourceRevision": "31fe34f7716b54ef15996f0e43f1e26d230bf18a",
   "sources": [
     {
       "path": "Docs/tools/vscode.md",
-      "alignedRevision": "821d72037ead",
-      "alignedPage": "acab70820e6c",
-      "translationHash": "6f96fef2966fecf89e3ee93775a08313e204af01c29914652e6c8cfc5ce6f55e"
+      "alignedRevision": "31fe34f7716b",
+      "alignedPage": "7f2530bea6e9",
+      "translationHash": "a7ffd1c97b134adc8deac4db631052d4bc77efb04a9fd280bfff13a6164dafca"
     }
   ],
   "translationFile": "content/docs/tools/vscode.md",
-  "translationHash": "bd12e8c93afd1f3e3798d4e4bfe418f820db72c47044ccbfb4f11a9c1f1de167"
+  "translationHash": "d6f30fb8ac7990271ad09f202f065399e89a78ef84e728e5a65107c405ed0bfa"
 }

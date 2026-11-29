@@ -114,7 +114,7 @@ UnrealEditor-Cmd.exe <project>.uproject -run=DreamUICompileWidgets -Manifest=Too
 
 ```powershell
 pwsh -NoProfile -File Plugins/DreamGUI/.skill/dui.ps1 check -All
-pwsh -NoProfile -File Plugins/DreamGUI/.skill/dui.ps1 layout DUI/Menu.dui -Sizes "1280x720, 2560x1440"
+pwsh -NoProfile -File Plugins/DreamGUI/.skill/dui.ps1 layout DreamSource/UI/Menu.dui -Sizes "1280x720, 2560x1440"
 ```
 
 ## 编辑器 Python：从 .dui 生成 Widget Blueprint [#editor-python-a-widget-blueprint-from-a-dui]
@@ -128,7 +128,7 @@ pwsh -NoProfile -File Plugins/DreamGUI/.skill/dui.ps1 layout DUI/Menu.dui -Sizes
 一个类只有在派生自 `UDreamTextUserWidget`（或你自己的其子类）时才能指定 `.dui`。使用 `BlueprintEditorLibrary.reparent_blueprint` 重新设置父类。
 
 ### 设置 SourceFile [#set-sourcefile]
-在生成类的默认对象上设置 `SourceFile`。相对路径以 `DUI/` 源目录为根。
+在生成类的默认对象上设置 `SourceFile`。相对路径以源文件夹（`DreamSource/UI/`）为根。
 
 ### 编译并保存 [#compile-and-save]
 `compile_blueprint` 读取文件并构建树；然后保存包。
@@ -139,7 +139,7 @@ import unreal
 
 PACKAGE_PATH = "/Game/UI"
 NAME = "WBP_Settings"
-SOURCE = "UI/Settings.dui"   # relative to the project's DUI/ directory
+SOURCE = "UI/Settings.dui"   # relative to the project's source folder, DreamSource/UI/
 
 
 def make_widget():

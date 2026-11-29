@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "status": "outdated",
-  "sourceHash": null,
+  "status": "current",
+  "sourceHash": "ef6ad1c4639b1ef600ee08383614eb8fb5a1e4fc6b5840462422c3082225fe1d",
   "sourceRevision": "31fe34f7716b54ef15996f0e43f1e26d230bf18a",
   "sources": [
     {
       "path": "Docs/language/building-blocks.md",
-      "alignedRevision": "81ab704076de",
-      "alignedPage": "0da827e6a5aa",
-      "translationHash": "707ed128cd679997fe1c8ffcc503e5b428ac31a52dc503420a7d4d32a6f33759"
+      "alignedRevision": "31fe34f7716b",
+      "alignedPage": "78eda8942e8f",
+      "translationHash": "412e24ab8f42213ed431603416d844ed08a11fb259cc83fad7c9cfab490a148e"
     }
   ],
   "translationFile": "content/docs/plugin/language/building-blocks.md",
-  "translationHash": "c87cd181cecb6a004085183e6b54e022e4e6bee31dcbbd6f55c4cbdd7f51526c"
+  "translationHash": "ad8fa61a048897c695eedb01090f14a8f0b6f8f462829394a58df244c1963a7c"
 }

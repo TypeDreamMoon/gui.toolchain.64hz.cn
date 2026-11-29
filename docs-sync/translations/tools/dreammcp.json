@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "status": "outdated",
-  "sourceHash": null,
+  "status": "current",
+  "sourceHash": "7e79b760b1c8dc7b02326ceaf6194a23581ce84dc9f0273e14237bb573dda812",
   "sourceRevision": "31fe34f7716b54ef15996f0e43f1e26d230bf18a",
   "sources": [
     {
       "path": "Docs/tools/dreammcp.md",
-      "alignedRevision": "81ab704076de",
-      "alignedPage": "debbfcfa0ac5",
-      "translationHash": "cf784e6553d0d64654f8db0dcfc1521e27dab0750ce54d5121e35f4d9a84bd12"
+      "alignedRevision": "31fe34f7716b",
+      "alignedPage": "c364348daa3a",
+      "translationHash": "d8173bad725f7fc0f28f9df4665774791c2dc8b38d6d20c82aeaf278d6e91027"
     }
   ],
   "translationFile": "content/docs/tools/dreammcp.md",
-  "translationHash": "879ec836810ebad58698fe523bd1cac4c2c0d2a5e3c726386c29b18e14048034"
+  "translationHash": "5f6ffdfd7b0f936356ea26f51bfbdcdc50fc522c3a625cddc8485238aa0a1275"
 }

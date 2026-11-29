@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "status": "outdated",
-  "sourceHash": null,
+  "status": "current",
+  "sourceHash": "cd7811a300555b111ba90d584e25183489a1c82154a0b6c98eb5c1124b93fc0a",
   "sourceRevision": "31fe34f7716b54ef15996f0e43f1e26d230bf18a",
   "sources": [
     {
       "path": "Docs/guides/layered-document-import.md",
-      "alignedRevision": "8f976bed5d73",
-      "alignedPage": "238fd93bd0a8",
-      "translationHash": "7584bce35038f2a7f340eadc4c80864729492a878b3885be78d3655462937848"
+      "alignedRevision": "31fe34f7716b",
+      "alignedPage": "02b4431142c0",
+      "translationHash": "6d748ecbfcbe435113dfc6d5441b89536bff54a63a89d3db4720dc1b36c99a2a"
     }
   ],
   "translationFile": "content/docs/plugin/guides/layered-document-import.md",
-  "translationHash": "af8b33665a5fb2c0f42067e4b030164ff5bf3806652ed62b9852f7cb5f3cbd78"
+  "translationHash": "28addf389e9e3de4cb2b6ad4a0994d1b0c512451670c53f7f923f47f133fbef0"
 }

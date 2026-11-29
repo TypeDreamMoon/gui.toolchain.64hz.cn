@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "status": "outdated",
-  "sourceHash": null,
+  "status": "current",
+  "sourceHash": "7f14af4fe35fec58a365274cdf547b13a0655fe9ac016d3473a2da6e45be80dc",
   "sourceRevision": "31fe34f7716b54ef15996f0e43f1e26d230bf18a",
   "sources": [
     {
       "path": "Docs/tools/ai-agents.md",
-      "alignedRevision": "4ac86e8f9b55",
-      "alignedPage": "0452696c11a2",
-      "translationHash": "0509768b1c318ed87dd25ef9f5abc52aa184f4f433a691a1c6bc9fa09ea7d7ce"
+      "alignedRevision": "31fe34f7716b",
+      "alignedPage": "bf7de52b2570",
+      "translationHash": "586766995a6b26f05993abf9de312771d73a38e130047fa0b84178b427c183b7"
     }
   ],
   "translationFile": "content/docs/tools/ai-agents.md",
-  "translationHash": "bad703ad4273239fc1c58a430ba58e50a0d609223129e0c96464a9ccfdb94bfe"
+  "translationHash": "d7ee8e5641694cc46131575c69eb19f3ac822674c061bd30144841401306ec57"
 }

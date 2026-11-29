@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "status": "outdated",
-  "sourceHash": null,
+  "status": "current",
+  "sourceHash": "69297ceb19271ab437835ac16da5c9555907d2df01e82b5c51a7ef7216fa0aa9",
   "sourceRevision": "31fe34f7716b54ef15996f0e43f1e26d230bf18a",
   "sources": [
     {
       "path": "Docs/language/nodes-and-values.md",
-      "alignedRevision": "81ab704076de",
-      "alignedPage": "f4748a94711e",
-      "translationHash": "c96f1c87a962b5b1e103b955894540d5ce4ccf11a40a611dafcfcf625ea083fb"
+      "alignedRevision": "31fe34f7716b",
+      "alignedPage": "19e4fc63d5a1",
+      "translationHash": "da5a6c09ca3a32cfbd1ab7a4c766952fa515b49533a23770500393e65af95fce"
     }
   ],
   "translationFile": "content/docs/dui/nodes-and-values.md",
-  "translationHash": "53211e2f65d3492693d308be19fe4867a8f235887ffa7ea1eaf7733bc099d0a8"
+  "translationHash": "9c07713d61e5a3a4ffbf29c6db217b80488da3cf6c482300bd1db0a9adb7890c"
 }

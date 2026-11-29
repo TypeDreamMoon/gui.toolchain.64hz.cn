@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "status": "outdated",
-  "sourceHash": null,
+  "status": "current",
+  "sourceHash": "9b72c62c1cb7efc57eac92fe787a07b49d2d71c219c12fa97b4c8e9eebc1d3a6",
   "sourceRevision": "31fe34f7716b54ef15996f0e43f1e26d230bf18a",
   "sources": [
     {
       "path": "Docs/getting-started/first-screen.md",
-      "alignedRevision": "aa0301eb152c",
-      "alignedPage": "c44b49179168",
-      "translationHash": "8a6e8187a4cba3ceb7ddbf5563a5b8e4bad66e2f7a399e026c40818902592779"
+      "alignedRevision": "31fe34f7716b",
+      "alignedPage": "883f4a21ea80",
+      "translationHash": "9e7e286f80d694816d81c9dce2988a5f5c78df40fe4845090e97ce15d07b909e"
     }
   ],
   "translationFile": "content/docs/start/first-screen.md",
-  "translationHash": "577352529306079dc0f6a438b4f5c689149fe01830fb24f8efaaad079de49227"
+  "translationHash": "8ac3d95a346973a60fc00b8a635a3ff62dc3026a6d7b02cf5abe3d027b540e09"
 }

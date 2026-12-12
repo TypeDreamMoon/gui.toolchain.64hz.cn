@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "status": "outdated",
-  "sourceHash": null,
+  "status": "current",
+  "sourceHash": "86db148ef1df6877438480ef72004f6460b0371f0158774590badfbe33091176",
   "sourceRevision": "fef6b4fc9bb326d37d3e2a4dfc8abf741e249432",
   "sources": [
     {
       "path": "Docs/concepts/widget-blueprints.md",
-      "alignedRevision": "31fe34f7716b",
-      "alignedPage": "82cdaddccbac",
-      "translationHash": "f5b1fc50d826dc530fa18861dfddacdd21d86e503eac153099a4573f72cd0e96"
+      "alignedRevision": "fef6b4fc9bb3",
+      "alignedPage": "4be0f6769c09",
+      "translationHash": "0f1e10b471fefdf45e5481683b719575ae93a9b5504a92d180223e0404cc9f55"
     }
   ],
   "translationFile": "content/docs/concepts/widget-blueprints.md",
-  "translationHash": "0ce53c80fbb797a2de533693741c84f2d983ccb3c5eef383a38063cd72e9bc29"
+  "translationHash": "d5ebbf4c79e59612209346f4f2552b2cb360a1011ca95493ad3bc975925e0190"
 }

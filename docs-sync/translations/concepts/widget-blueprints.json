@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "status": "current",
-  "sourceHash": "55287c8bd1da621067d5cc38fb1d0f7c37f42525a8b1ca4804ec7698800a29f3",
-  "sourceRevision": "31fe34f7716b54ef15996f0e43f1e26d230bf18a",
+  "status": "outdated",
+  "sourceHash": null,
+  "sourceRevision": "fef6b4fc9bb326d37d3e2a4dfc8abf741e249432",
   "sources": [
     {
       "path": "Docs/concepts/widget-blueprints.md",

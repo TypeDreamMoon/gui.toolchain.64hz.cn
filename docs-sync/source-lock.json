@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repository": "TypeDreamMoon/DreamGUI",
-  "revision": "ae45f50c401db458daba2ff7f457e092ab08ef0d",
+  "revision": "f2e2c9941b47042d30a4f8cce012b0c260da144a",
   "workingTree": false,
   "translationSnapshotHash": "70bfa20f7f7f59b40289ced80fdee73255e960cc1dd9548be1d09f7beacfce73",
   "pages": {
@@ -331,8 +331,8 @@
         "status": "current",
         "output": "content/docs/contributing/index.md",
         "record": "docs-sync/translations/contributing/index.json",
-        "outputHash": "4625576ef72061101cddd0988c3be4cce7063beab6b2d9a991724795ca408d51",
-        "bodyHash": "5a294ad5c5a7d2b5d8f62575e40e12d103037a2cc7715d20a396541125594fa0"
+        "outputHash": "25d44264d23b9c0d3a7c9259b83dbf1c0ecc038d5cec037d2449c89a4d13f939",
+        "bodyHash": "07ad6fa3aa50dd1caeb4bab92a0458adbc3e0297da12201c105c229642fa18d8"
       }
     },
     "controls/index": {
@@ -633,8 +633,8 @@
         "status": "current",
         "output": "content/docs/dui/bindings.md",
         "record": "docs-sync/translations/dui/bindings.json",
-        "outputHash": "26a606f2e625c91796a7699a40fd53c4f24e85027fed339433571cd461057d91",
-        "bodyHash": "dae20467f4a85fb6212000e044a595a736266a691ee364bcda2529ed6a74f485"
+        "outputHash": "d485e3e521729c697975dc194df39727b35d664b038d99e784e031bd80eb0ade",
+        "bodyHash": "d8df30f56a85a25626e2318457047a24ea64d35175fffff0500d2149167592cd"
       }
     },
     "dui/components": {
@@ -897,8 +897,8 @@
         "status": "current",
         "output": "content/docs/dui/write-back.md",
         "record": "docs-sync/translations/dui/write-back.json",
-        "outputHash": "788b40129afcc15564a05769d134f8b93d4789cacc4e4de3287baa40ad26ee34",
-        "bodyHash": "b891660d4c5d76d6da1a742236eeb3d983ac5534d48e2e336084616911f02387"
+        "outputHash": "c944486f38c568197504ad3afd0738eca9b9fa700aa4d92fa6d605b87ae7e579",
+        "bodyHash": "d748e8fdc7e547cc20e59f59444677a3e454c23b05d5347c17975a30b209af30"
       }
     },
     "guides/fonts-and-packaging": {
@@ -941,8 +941,8 @@
         "status": "current",
         "output": "content/docs/guides/migration.md",
         "record": "docs-sync/translations/guides/migration.json",
-        "outputHash": "a038c82ef2148861777e244649d5fcfb605d5fe34180cecb697ceb92fe0a3e32",
-        "bodyHash": "54dfc08922f5d3e9e4e34e0efeb0c50477243b637400c13633fa05548e0d6378"
+        "outputHash": "ccf244b61717e12722f98288d70b24fdfd53d3a33b06e8523a3562935570df8d",
+        "bodyHash": "e30e13bf04789196421793bee9e9364b9cb8c98dbde048a175ea30a17bfce36c"
       }
     },
     "guides/platforms": {
@@ -2855,8 +2855,8 @@
         "status": "current",
         "output": "content/docs/start/cheatsheet.md",
         "record": "docs-sync/translations/start/cheatsheet.json",
-        "outputHash": "7556a97a5e0b8cecbc4df3fd7965490a90d39671bde595afc5312d450208410c",
-        "bodyHash": "de8709499f0ca0b2946c4279e97c8faf10d72673090573e9f921fcc2a613712d"
+        "outputHash": "6110d04d7472f89d8ae14bd9e05fc75c56c9f096a2cfc3a671392eb4c704e560",
+        "bodyHash": "300863e20df7bf3f2ab6e8f6347f66e140903a82e4fd137bb58e0b5d1c1697b9"
       }
     },
     "start/about": {
@@ -3163,8 +3163,8 @@
         "status": "current",
         "output": "content/docs/plugin/duilanguage.md",
         "record": "docs-sync/translations/plugin/duilanguage.json",
-        "outputHash": "a97685b0f8ef9a6061610c800e0da7d80b5dbfacac90bb71e2fe0206c8f80979",
-        "bodyHash": "72685d1d51f1b3f5d8b1026a18e6a77a780ea74dfe3edc13316ca253492f103b"
+        "outputHash": "7cb138f153f3be6bc509178cbfb6aa956d73440e7ad4b1d721dd4185704114df",
+        "bodyHash": "d49fe20f9bca12516cd3f8b2193a43bf54ad24b1af7da3580007c7278f83e585"
       }
     },
     "plugin/concepts/backdrop-effects": {
@@ -3322,23 +3322,24 @@
       }
     },
     "plugin/concepts/screen-space-markers": {
-      "hash": "16bb42bb73ea20642def4e1aef3789ae68ef9fb1d86bfd6642aefdb4cf52cab5",
-      "revision": "3d0541959a6d3a8ea5030e695a8c52bb5d79b9c5",
+      "hash": "58a1928079cdbf162638f827a2b25262bcc45e84efc18544a2b2d917021b2537",
+      "revision": "f2e2c9941b47042d30a4f8cce012b0c260da144a",
       "output": "content/docs/plugin/concepts/screen-space-markers.en.md",
-      "outputHash": "4ac3260872aee2c7645d57ef299dfdb2836be1c96b4edcdd319628d7c65f4a02",
+      "outputHash": "fa2e5f8b7c139e23493eeaf3a94fc6de827ac03c7538532763d75774bfba9dcf",
       "locale": "en",
       "format": "md",
       "title": "Screen-space markers",
       "sources": [
         {
           "path": "Docs/concepts/screen-space-markers.md",
-          "hash": "f2db0ccfb6e69359407d74b04f92d192228b1e49189fe11894aff8bcef0fc248"
+          "hash": "0fd8c16b0e929ca44b0306683485aa7fdc19a7c3c574007ff2cc6338125228c7"
         }
       ],
       "translation": {
-        "status": "current",
+        "status": "outdated",
         "output": "content/docs/plugin/concepts/screen-space-markers.md",
         "record": "docs-sync/translations/plugin/concepts/screen-space-markers.json",
+        "pending": 6,
         "outputHash": "d360f6559558604a7f6d60bf52f336f1c054eceaa96d8b8bc096def216da608e",
         "bodyHash": "e17ba6ccd5ce6f445a8c9d36cd181cfc41f97b8a81dbcfc851d9bd92d3d9ecce"
       }
@@ -3522,7 +3523,7 @@
   },
   "published": {
     "public/diagnostics.json": "779fdbe0958877b79687815dc097c7c1ffd7f4bfc3aafcd1edf55cd0edaae268",
-    "public/llms-full.txt": "904c7431a1e3f8114cde9f0dd27c614e1ea21931c413b77397215e5bfa31dfeb",
+    "public/llms-full.txt": "27e25eaa49bed131a6abfd92d9303f1792dfede8b57ed767a0004b8ec7106728",
     "public/llms.txt": "b20e3dc697eb3cf321d8f366a232094ba58df138389d9925b81ec7707aa02530"
   }
 }

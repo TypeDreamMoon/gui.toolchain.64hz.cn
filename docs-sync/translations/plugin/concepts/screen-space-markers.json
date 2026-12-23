@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "16bb42bb73ea20642def4e1aef3789ae68ef9fb1d86bfd6642aefdb4cf52cab5",
+  "sourceRevision": "3d0541959a6d3a8ea5030e695a8c52bb5d79b9c5",
+  "sources": [
+    {
+      "path": "Docs/concepts/screen-space-markers.md",
+      "alignedRevision": "3d0541959a6d",
+      "alignedPage": "225ca89f47be",
+      "translationHash": "4382adb1d8fee5d4f5fa577f8b21c5b20d1c75a50cc243cf11aa4fdf11d39037"
+    }
+  ],
+  "translationFile": "content/docs/plugin/concepts/screen-space-markers.md",
+  "translationHash": "d360f6559558604a7f6d60bf52f336f1c054eceaa96d8b8bc096def216da608e"
+}

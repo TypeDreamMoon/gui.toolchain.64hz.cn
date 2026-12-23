@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "status": "current",
-  "sourceHash": "b39193d00f6762d365f07fe26ffe27b609b3bf272da392f8dfc02752930cfe93",
-  "sourceRevision": "9267a9409560dbaa0e864f0ed69610040b6aafcd",
+  "status": "outdated",
+  "sourceHash": null,
+  "sourceRevision": "41761a5371c94b81974f1d957874ad135df452c1",
   "sources": [
     {
       "path": "Docs/concepts/niagara.md",

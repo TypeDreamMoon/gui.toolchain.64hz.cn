@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "status": "outdated",
-  "sourceHash": null,
+  "status": "current",
+  "sourceHash": "19cdb19c10ca48cbd229126f015aa98b9d55802d23be708fd724c267c62e26e9",
   "sourceRevision": "41761a5371c94b81974f1d957874ad135df452c1",
   "sources": [
     {
       "path": "Docs/concepts/niagara.md",
-      "alignedRevision": "8f976bed5d73",
-      "alignedPage": "9471523042bb",
-      "translationHash": "2a85e3c214fff550f8a3935e23b31074d67f3cdd6db41a5379eb714a6b0424bd"
+      "alignedRevision": "41761a5371c9",
+      "alignedPage": "e0eb95607800",
+      "translationHash": "bbb6b32e2b3281275dee0df32d0b96b8087ab2d5609857e38566604f9e4b1308"
     }
   ],
   "translationFile": "content/docs/plugin/concepts/niagara.md",
-  "translationHash": "7f296f335d767ec3bf2261002c82a4197ba046d668ad373c98906521a870bcf3"
+  "translationHash": "2c3dc915dd7952823ee5be7ff8720a04c28ba6e1b0aa85b1bd0b983506c7caaf"
 }

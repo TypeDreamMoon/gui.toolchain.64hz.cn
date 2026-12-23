@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "status": "outdated",
-  "sourceHash": null,
+  "status": "current",
+  "sourceHash": "1f04a7e08df2cea5d9e8ac3782acf7815c97365e98929e65f09f20c8feb29442",
   "sourceRevision": "41761a5371c94b81974f1d957874ad135df452c1",
   "sources": [
     {
       "path": "Docs/concepts/layer-styles.md",
-      "alignedRevision": "a25dbbe64733",
-      "alignedPage": "333d3416a78e",
-      "translationHash": "32c4872530451adeb0dbb51f8aae70564fb8101bdb13c47de28e0a9ef6689048"
+      "alignedRevision": "41761a5371c9",
+      "alignedPage": "87665f854293",
+      "translationHash": "f25196ff0b417bdd3f321dde358b9a632b8f5d11422b45dffd28a78e1037f29b"
     }
   ],
   "translationFile": "content/docs/plugin/concepts/layer-styles.md",
-  "translationHash": "a737e149e57513560514f1b5f2999cfc282fc891f6ccff9c7f826eb4ae581df1"
+  "translationHash": "dacd02fd96334b411466d5f4eb7c416e90613a2f04d252188fd9708e5d2855bf"
 }

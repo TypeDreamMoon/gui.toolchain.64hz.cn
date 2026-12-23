@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "status": "current",
-  "sourceHash": "1dec83e0b74c17e82371ba7ac1fdb18ca828151509b0008bbf0abccfd3a783d0",
-  "sourceRevision": "ae476f418edba8d3680d6027049b86683dc7e7f2",
+  "status": "outdated",
+  "sourceHash": null,
+  "sourceRevision": "3d0541959a6d3a8ea5030e695a8c52bb5d79b9c5",
   "sources": [
     {
       "path": "Docs/concepts/world-space.md",

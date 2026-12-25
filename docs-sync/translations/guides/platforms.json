@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "status": "current",
-  "sourceHash": "3c84891660f1edb4c9a50a952ef626247af2d23243b6841400a94bd6d8042ded",
-  "sourceRevision": "41761a5371c94b81974f1d957874ad135df452c1",
+  "status": "outdated",
+  "sourceHash": null,
+  "sourceRevision": "ef1bf2c94265df88fd9e2810ad8e04359bb43123",
   "sources": [
     {
       "path": "Docs/guides/platforms.md",

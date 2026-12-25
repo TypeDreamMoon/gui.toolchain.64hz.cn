@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repository": "TypeDreamMoon/DreamGUI",
-  "revision": "05be5419f9745215743fa9fc512b44c82696aaff",
+  "revision": "ef1bf2c94265df88fd9e2810ad8e04359bb43123",
   "workingTree": false,
   "translationSnapshotHash": "ed205ef160b730318dc896fd92e67e0b02bf10de066acc94eba0d0a8f506c7c4",
   "pages": {
@@ -28,23 +28,24 @@
       }
     },
     "concepts/animation": {
-      "hash": "255b20890af0e68bc56f89d7a2e6f027694dfe7f6b4864d174fd4bbea488b0c7",
-      "revision": "94ee492e1e973edc7c3ead7319772338f9a534aa",
+      "hash": "3d877b975446027d1c67ab1a380b15b4204f3a58c1621820ceb84be7ee855c20",
+      "revision": "ef1bf2c94265df88fd9e2810ad8e04359bb43123",
       "output": "content/docs/concepts/animation.en.md",
-      "outputHash": "47192acbc08e4b7b7292eeabf90d5549b1eeacb7727ff4a05c92da60fa483144",
+      "outputHash": "08474f5e7c9b17281a2224d09150edfaff71835cfdf9a58d022328dc576f4410",
       "locale": "en",
       "format": "md",
       "title": "Animation",
       "sources": [
         {
           "path": "Docs/concepts/animation.md",
-          "hash": "1401267e9e7ce3bbd108c06cfdade686e951f9cab46c25b56bff4fc957f0dae4"
+          "hash": "ec7b94ad5425cc178faca7b1daf4078ac424dcf14b5e9862da175d262bab2ed8"
         }
       ],
       "translation": {
-        "status": "current",
+        "status": "outdated",
         "output": "content/docs/concepts/animation.md",
         "record": "docs-sync/translations/concepts/animation.json",
+        "pending": 9,
         "outputHash": "2b024f3dcc08ba9e0a2fd345194efe855f60fc614b71c07b14b0d0e621c810af",
         "bodyHash": "cdee3e9883802077c35ddfa88a5030f7832593620f26c827e382d0a252526f6a"
       }
@@ -160,23 +161,24 @@
       }
     },
     "concepts/rendering": {
-      "hash": "33403d3ad1f2d93d23bf731e3852b504a78eb2d2c85d4ca5fd5f0c688b3ab5f0",
-      "revision": "0a8ffba7c52438c639c699cc4bc74b3897e83492",
+      "hash": "ce92cb8e34b919638222209c0f634310decf1a69853f3f7d8db9b985ae752eae",
+      "revision": "ef1bf2c94265df88fd9e2810ad8e04359bb43123",
       "output": "content/docs/concepts/rendering.en.md",
-      "outputHash": "82b307db636e79c996ecd9aa3f60526478c0a0aa5d826009f8fab75f4e3262de",
+      "outputHash": "9e408e683659b59fcf3445e3939e6b9dfe8ac1fbc468a48cabe1348e8a7cbe60",
       "locale": "en",
       "format": "md",
       "title": "Rendering",
       "sources": [
         {
           "path": "Docs/concepts/rendering.md",
-          "hash": "de071ea56edbc30ca6ad1dc7c311a2b882d10222a3a57bf756162ab366e47b03"
+          "hash": "eaa352df8db12c388d42d9de279ec7c6210bb7586166f56e5f963918bda73da7"
         }
       ],
       "translation": {
-        "status": "current",
+        "status": "outdated",
         "output": "content/docs/concepts/rendering.md",
         "record": "docs-sync/translations/concepts/rendering.json",
+        "pending": 19,
         "outputHash": "c669cb4434fe65eba31aab3bc05ecc78ce42134cd69f07e58c942667b76aba7c",
         "bodyHash": "e4bb16c4b68f8161ee792b5724e694701efc688e1520a8710c04fe4296c6ffff"
       }
@@ -292,23 +294,24 @@
       }
     },
     "concepts/world-space": {
-      "hash": "305740f5232154e727a677e5acd6e8b950e9284e850b3e84ab4ab80e20798d1f",
-      "revision": "3d0541959a6d3a8ea5030e695a8c52bb5d79b9c5",
+      "hash": "0315eb9b7f677d3726f152b3148b9412698eac2e8f0f8a0b372f532882099a8d",
+      "revision": "ef1bf2c94265df88fd9e2810ad8e04359bb43123",
       "output": "content/docs/concepts/world-space.en.md",
-      "outputHash": "e20aa52fa69fe89f6207c89252c6da27289fe48b9336865bb48d626dcb59ed50",
+      "outputHash": "1b445e004edb378bf6130e0fb792d1bcce5a73d1490e97eb5274185d0bf0e165",
       "locale": "en",
       "format": "md",
       "title": "World-space UI",
       "sources": [
         {
           "path": "Docs/concepts/world-space.md",
-          "hash": "2616dcb767bb7ffe51e690e06f7daf22a5fe2981a483c0648a98a58890b46ade"
+          "hash": "b01ae4b2d48adc7c46d4891b78712cb36ef30f9d6879a85da50a4fd2f4cc752a"
         }
       ],
       "translation": {
-        "status": "current",
+        "status": "outdated",
         "output": "content/docs/concepts/world-space.md",
         "record": "docs-sync/translations/concepts/world-space.json",
+        "pending": 1,
         "outputHash": "72d7d1c16aaaaf466727bdd5939d953f113c71a911df83db623a07e3797045b9",
         "bodyHash": "e41b28716711bcc65953f6cede8f3e4da4e8ec1fba4177491b2cb67c29a1087c"
       }
@@ -331,8 +334,8 @@
         "status": "current",
         "output": "content/docs/contributing/index.md",
         "record": "docs-sync/translations/contributing/index.json",
-        "outputHash": "117de701ee3a095398ddc867ed9c7ee14df45c36c057ebf229d38b7839a24102",
-        "bodyHash": "22f6278d22e04daf8d526b8efa44f88cf9cc21390809e92b6b45c4ff7981677f"
+        "outputHash": "670fc23855fb628f603c9674bc80d485f8ba090371ae053b3bcc6206b08d6984",
+        "bodyHash": "b905df69a096e093821be2a3558ccd1bf7e3f07879e54bf32fadf07792cd6043"
       }
     },
     "controls/index": {
@@ -633,8 +636,8 @@
         "status": "current",
         "output": "content/docs/dui/bindings.md",
         "record": "docs-sync/translations/dui/bindings.json",
-        "outputHash": "21e4a0405906f65e15f370515a69b891a23188a9769afb9c73a52352a8ec5d68",
-        "bodyHash": "bd53d687ba1d2f3b8da1939b14c6d99004d62ad89a243644555537681e234de9"
+        "outputHash": "6d02970362f231a012a25398a167ceb53a40eba40862f26b20b35deee96421d4",
+        "bodyHash": "d433a781fce88ea98b7465f68ca0df85b35cb687d9659811bfbcbd36ac140bb6"
       }
     },
     "dui/components": {
@@ -897,8 +900,8 @@
         "status": "current",
         "output": "content/docs/dui/write-back.md",
         "record": "docs-sync/translations/dui/write-back.json",
-        "outputHash": "ca281cadcb209f24c34de1f6b9c57a219474598406a8db8620242e4091d9710f",
-        "bodyHash": "795033c643ae39728b4a4f7d01aecc5b2fcf13b38c32eb53fe9eb6cb35e9d51e"
+        "outputHash": "3877072ff9919eba62596ed55c07c2bbf203826504a884fb7a21f3edd22e7382",
+        "bodyHash": "e92048326359442d3214881727c8a69461bb0b595ce7adc4217c0aa69205485a"
       }
     },
     "guides/fonts-and-packaging": {
@@ -941,28 +944,29 @@
         "status": "current",
         "output": "content/docs/guides/migration.md",
         "record": "docs-sync/translations/guides/migration.json",
-        "outputHash": "7d2bd21ed060b347865c07b712ab23cc9ff260fb5b10c747a826b8ade2d1334c",
-        "bodyHash": "f477806683424e8bd875675b831265b38ca0c985b66f5d955f533309a8f4aa12"
+        "outputHash": "610f82da177a64e5cf8e8b4ac27f8832a1754ee6c674bdd13db70a1e3ad1b67c",
+        "bodyHash": "4bb6868420642f5371142210263629e757ae90f2194a3e5d21a38d4fc26daa84"
       }
     },
     "guides/platforms": {
-      "hash": "3c84891660f1edb4c9a50a952ef626247af2d23243b6841400a94bd6d8042ded",
-      "revision": "41761a5371c94b81974f1d957874ad135df452c1",
+      "hash": "ff32f50a2ea9eb694eaa36769d5bd683de9b070767fc3f9aa21e27aa26c941ea",
+      "revision": "ef1bf2c94265df88fd9e2810ad8e04359bb43123",
       "output": "content/docs/guides/platforms.en.md",
-      "outputHash": "153b7a7d414cee6e478865d7a0a8d593d361f89dca92c549fa26c805a46d4cfc",
+      "outputHash": "912eafdbf91667aa28fd438b1055ef16aa1bc82df882394c1ff91e0e03597c9e",
       "locale": "en",
       "format": "md",
       "title": "Platforms and status",
       "sources": [
         {
           "path": "Docs/guides/platforms.md",
-          "hash": "c0ef1bca33df1db2ae073942059839625d660307a43da64d84f97b91e4e067b0"
+          "hash": "3611cec312b21bfe0cc8de8b5f9509a32c390dd063fd0206c27dc736638ab333"
         }
       ],
       "translation": {
-        "status": "current",
+        "status": "outdated",
         "output": "content/docs/guides/platforms.md",
         "record": "docs-sync/translations/guides/platforms.json",
+        "pending": 6,
         "outputHash": "6402cc0806dfb63d1d33a0a38d05dbd887eabc96d296ba686373c4a15fe07f43",
         "bodyHash": "65293123fe101b32f0e10ccc741eee87e3f5b4533384dd040b56bcbc76411fca"
       }
@@ -2855,8 +2859,8 @@
         "status": "current",
         "output": "content/docs/start/cheatsheet.md",
         "record": "docs-sync/translations/start/cheatsheet.json",
-        "outputHash": "4ce225f563d13a17686855957fd5ede56e66e3c0a40215503345eda49d795df3",
-        "bodyHash": "b53ae92a3c31d8744c879dcbb7fa1541dda76a3b1c4e7c864b9bae73d1e151d4"
+        "outputHash": "be1ce0e3ceca38a7969eb06bd718ce4af8255a56cb336e2b179171b25130e7f1",
+        "bodyHash": "8bfb500c1cf9018daacb6a497b52143a8aeefa1ec167edd81f5b161a4cb49eb0"
       }
     },
     "start/about": {
@@ -2926,23 +2930,24 @@
       }
     },
     "start/project-layout": {
-      "hash": "44451224b97e759aed8e68a12070090bb60aab3ad2659d0f6de3313b740e6a6e",
-      "revision": "41761a5371c94b81974f1d957874ad135df452c1",
+      "hash": "26bb9197e33f5ac2ac5e707f6cfac3f6eeacf30668ceb78c9824a54a461b9e41",
+      "revision": "ef1bf2c94265df88fd9e2810ad8e04359bb43123",
       "output": "content/docs/start/project-layout.en.md",
-      "outputHash": "755fe4c08a1914aef78bd57b81d819a3ae804795d570c5c9e09fa2b0dfb5d612",
+      "outputHash": "f971891c24bc390938ccfbb9301599aa118acc29437c906b64d83e1b840953a8",
       "locale": "en",
       "format": "md",
       "title": "Project layout",
       "sources": [
         {
           "path": "Docs/getting-started/project-layout.md",
-          "hash": "441597fcb57ce9f9382b399dee210825d6533204b973df28bf0b0f7245007488"
+          "hash": "9b470135cc9cb0157cc4402ae8ba7033b8dec87f8cc843dc284e36d55a13bed2"
         }
       ],
       "translation": {
-        "status": "current",
+        "status": "outdated",
         "output": "content/docs/start/project-layout.md",
         "record": "docs-sync/translations/start/project-layout.json",
+        "pending": 1,
         "outputHash": "928a80f935c5f2f5fc4aa282bd580fc848785e4c7ab0806107b9291b84c96b4c",
         "bodyHash": "5cb8be7cae46438d4dbd98c1b29ef10e0a35b3bcbd27225147ef1b756c5427a5"
       }
@@ -2992,23 +2997,24 @@
       }
     },
     "tools/bench": {
-      "hash": "929dcbbaaecce94ada988710ae0adca71295680e038ca2ac4eee4df449bc3894",
-      "revision": "d03670b32e0e607754f247bd18ebe76b873b325f",
+      "hash": "841ea8d4a15befe0665b0848d4f80b0b1ee8c38483ea29fe3ab6c1f299e5adae",
+      "revision": "ef1bf2c94265df88fd9e2810ad8e04359bb43123",
       "output": "content/docs/tools/bench.en.md",
-      "outputHash": "3b30e8ce510fe9daef85329cf1ca44317304f8fd94f9697776ea5c71da2e44b6",
+      "outputHash": "9099fbb9c183c0bd24a0b69c74ebeab76f0bbce8c40e9138b4315ad51796eafc",
       "locale": "en",
       "format": "md",
       "title": "Benchmarks",
       "sources": [
         {
           "path": "Docs/tools/bench.md",
-          "hash": "ad91f1ca9e1a835b98aee9e24393ad51f776b624dd7ec044e2e00db974e2abec"
+          "hash": "8e83a704bd8c2c13bafda4fa879a18a927e9b06fbce00880be9a62c1eab3e9aa"
         }
       ],
       "translation": {
-        "status": "current",
+        "status": "outdated",
         "output": "content/docs/tools/bench.md",
         "record": "docs-sync/translations/tools/bench.json",
+        "pending": 4,
         "outputHash": "460314cf06563eea628c30fd763d84a1da53e07b522a79af6af5ca5598d00c3e",
         "bodyHash": "b4b2b73f6c3f5e6ff16ec5a9e11b59e5d03f85877bd526c61473fceca120feb2"
       }
@@ -3163,8 +3169,8 @@
         "status": "current",
         "output": "content/docs/plugin/duilanguage.md",
         "record": "docs-sync/translations/plugin/duilanguage.json",
-        "outputHash": "70186bc93e9b9180dc8734f336fc1e23afd776d925ad68927c2f2317556e4c8f",
-        "bodyHash": "495e34517a027317c9b6c24d10b69e8abae7b8f40914a3e36a23314388983c06"
+        "outputHash": "cba7c3205afec00a5a56e415cadb78dc093a7d7e46d7bdae09b9ba1be5de9446",
+        "bodyHash": "b32fb14a07192e281199ab7100e6769f38bec247fe1c78135cf621f4a4d79c62"
       }
     },
     "plugin/concepts/backdrop-effects": {
@@ -3322,23 +3328,24 @@
       }
     },
     "plugin/concepts/screen-space-markers": {
-      "hash": "58a1928079cdbf162638f827a2b25262bcc45e84efc18544a2b2d917021b2537",
-      "revision": "f2e2c9941b47042d30a4f8cce012b0c260da144a",
+      "hash": "9511e8f6b0515423c21738d7781f04edbcb7434e291a00e53d28fb1173640749",
+      "revision": "ef1bf2c94265df88fd9e2810ad8e04359bb43123",
       "output": "content/docs/plugin/concepts/screen-space-markers.en.md",
-      "outputHash": "fa2e5f8b7c139e23493eeaf3a94fc6de827ac03c7538532763d75774bfba9dcf",
+      "outputHash": "ded1d311fda4136838c9c73fe71cd2736633ff28f6cddf542a0e5a78cebff8f8",
       "locale": "en",
       "format": "md",
       "title": "Screen-space markers",
       "sources": [
         {
           "path": "Docs/concepts/screen-space-markers.md",
-          "hash": "0fd8c16b0e929ca44b0306683485aa7fdc19a7c3c574007ff2cc6338125228c7"
+          "hash": "4ad0e3db143f13dd07348f251597e5d93f5fe797199873b0f917efc8139f12eb"
         }
       ],
       "translation": {
-        "status": "current",
+        "status": "outdated",
         "output": "content/docs/plugin/concepts/screen-space-markers.md",
         "record": "docs-sync/translations/plugin/concepts/screen-space-markers.json",
+        "pending": 7,
         "outputHash": "a3593f60f9bae130c6343c43d706e2002a23a8e8c9860f36befde7d02fd1a75d",
         "bodyHash": "9303979d7480f1adefae168b3360624869fe5bdf7a0e5c9ea07806fd280c4b1e"
       }
@@ -3453,6 +3460,60 @@
         "bodyHash": "b74ccf82574dd38f88411d3a9a47e9992b3ad150f473b20308d8802a647400c7"
       }
     },
+    "plugin/guides/world-performance": {
+      "hash": "300d042b2c549ee05ee5361d7339709fdab7982ebe48e8ed50077cf8f4d6663f",
+      "revision": "ef1bf2c94265df88fd9e2810ad8e04359bb43123",
+      "output": "content/docs/plugin/guides/world-performance.en.md",
+      "outputHash": "4e01787d64b3e3b5a4596b973b4bdaeb34d3efc4ab39a5c1fb20ba67a87a0eb3",
+      "locale": "en",
+      "format": "md",
+      "title": "World UI performance",
+      "sources": [
+        {
+          "path": "Docs/guides/world-performance.md",
+          "hash": "2f5c7f8324879352c3cd62a58f0a2b0fa892d363ba14d6ddd86e25b3591d12e5"
+        }
+      ],
+      "translation": {
+        "status": "missing"
+      }
+    },
+    "plugin/guides/xr-input": {
+      "hash": "d54d26f7ddc64297239ae877d20d35e5c0e6023a6e30d7237a2a7b84298f43c2",
+      "revision": "ef1bf2c94265df88fd9e2810ad8e04359bb43123",
+      "output": "content/docs/plugin/guides/xr-input.en.md",
+      "outputHash": "46f95c8569ab50b3cef17439b715579fe80c1371d7e9ec81b4a75115ebec9c60",
+      "locale": "en",
+      "format": "md",
+      "title": "XR pointers in world space",
+      "sources": [
+        {
+          "path": "Docs/guides/xr-input.md",
+          "hash": "3a10d3f2cc5d286768d6601f5e8d1a7b79be86935d4f061fc1a9a3aa4cd65ec4"
+        }
+      ],
+      "translation": {
+        "status": "missing"
+      }
+    },
+    "plugin/guides/xr-panels": {
+      "hash": "e6b557a2513301004ff18b04e69a0634a371741b54a7016959a7e056f97ae0fe",
+      "revision": "ef1bf2c94265df88fd9e2810ad8e04359bb43123",
+      "output": "content/docs/plugin/guides/xr-panels.en.md",
+      "outputHash": "fb66d4091e7e5c9b85d321722c9a5d92856b649d78f20c66b3c8a7f7f7179641",
+      "locale": "en",
+      "format": "md",
+      "title": "Spatial panels and stereo output",
+      "sources": [
+        {
+          "path": "Docs/guides/xr-panels.md",
+          "hash": "be0f27787d8b7561571e1c483018dac40041abfe1e650f214b06daa17febcaad"
+        }
+      ],
+      "translation": {
+        "status": "missing"
+      }
+    },
     "plugin/language/building-blocks": {
       "hash": "ef6ad1c4639b1ef600ee08383614eb8fb5a1e4fc6b5840462422c3082225fe1d",
       "revision": "31fe34f7716b54ef15996f0e43f1e26d230bf18a",
@@ -3522,7 +3583,7 @@
   },
   "published": {
     "public/diagnostics.json": "779fdbe0958877b79687815dc097c7c1ffd7f4bfc3aafcd1edf55cd0edaae268",
-    "public/llms-full.txt": "c1feab283d1a86cca681f7c8773143e8a113bf104e646145448debc857da2cf9",
+    "public/llms-full.txt": "0d7ff40a659d91461dcc0a9c9778865e03b47ad039b7724a3b8c16b537838b89",
     "public/llms.txt": "b20e3dc697eb3cf321d8f366a232094ba58df138389d9925b81ec7707aa02530"
   }
 }

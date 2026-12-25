@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "d54d26f7ddc64297239ae877d20d35e5c0e6023a6e30d7237a2a7b84298f43c2",
+  "sourceRevision": "ef1bf2c94265df88fd9e2810ad8e04359bb43123",
+  "sources": [
+    {
+      "path": "Docs/guides/xr-input.md",
+      "alignedRevision": "eb3e6770e88a",
+      "alignedPage": "264e0791970b",
+      "translationHash": "d4f680fae4bdc83b594dcae5c208e2d30e7169308ff5b6b10291dec35ceae69d"
+    }
+  ],
+  "translationFile": "content/docs/plugin/guides/xr-input.md",
+  "translationHash": "39a7f471fdd62d366181977b8fb6b1b4b69ee3b5c5d5d3b3a714da68a7946e23"
+}

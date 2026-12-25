@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "e6b557a2513301004ff18b04e69a0634a371741b54a7016959a7e056f97ae0fe",
+  "sourceRevision": "ef1bf2c94265df88fd9e2810ad8e04359bb43123",
+  "sources": [
+    {
+      "path": "Docs/guides/xr-panels.md",
+      "alignedRevision": "eb3e6770e88a",
+      "alignedPage": "525ba82c90bc",
+      "translationHash": "fb697332c6c745cadf70cd6d802e3c9167d16400ef23a5d6626a7b49201dcade"
+    }
+  ],
+  "translationFile": "content/docs/plugin/guides/xr-panels.md",
+  "translationHash": "f3346de63f1f17fe625bcd5c7e04611feacd1690a30a1ed15c4cdd692e4a3139"
+}

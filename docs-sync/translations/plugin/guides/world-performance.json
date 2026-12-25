@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "300d042b2c549ee05ee5361d7339709fdab7982ebe48e8ed50077cf8f4d6663f",
+  "sourceRevision": "ef1bf2c94265df88fd9e2810ad8e04359bb43123",
+  "sources": [
+    {
+      "path": "Docs/guides/world-performance.md",
+      "alignedRevision": "eb3e6770e88a",
+      "alignedPage": "add3fd6d5629",
+      "translationHash": "34a5c19531a59c76d4393e88e495fa3765d2e1271b4c930be64bda6617eb0562"
+    }
+  ],
+  "translationFile": "content/docs/plugin/guides/world-performance.md",
+  "translationHash": "3970674b5bb058d243751c357f088a8ea11dd70c9d2a3dde42d0855e9ec0ccea"
+}

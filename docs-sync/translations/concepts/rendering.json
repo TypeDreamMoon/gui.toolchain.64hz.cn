@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "status": "outdated",
-  "sourceHash": null,
+  "status": "current",
+  "sourceHash": "ce92cb8e34b919638222209c0f634310decf1a69853f3f7d8db9b985ae752eae",
   "sourceRevision": "ef1bf2c94265df88fd9e2810ad8e04359bb43123",
   "sources": [
     {
       "path": "Docs/concepts/rendering.md",
-      "alignedRevision": "0a8ffba7c524",
-      "alignedPage": "5deb660cbdc4",
-      "translationHash": "5466e2ba411188b33810e4e86d1165cfd226146480f744306242d06fce5775e9"
+      "alignedRevision": "eb3e6770e88a",
+      "alignedPage": "1fc27238e266",
+      "translationHash": "255d326b8b9effb4dfa567c41770295890473f73a819d98791a72ad273841229"
     }
   ],
   "translationFile": "content/docs/concepts/rendering.md",
-  "translationHash": "c669cb4434fe65eba31aab3bc05ecc78ce42134cd69f07e58c942667b76aba7c"
+  "translationHash": "8b27464f47e5c5b52c237ab89c0da7a862e5847e1a9e47a54285559e4880a942"
 }

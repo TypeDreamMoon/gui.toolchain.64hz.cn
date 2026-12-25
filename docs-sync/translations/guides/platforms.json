@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "status": "outdated",
-  "sourceHash": null,
+  "status": "current",
+  "sourceHash": "ff32f50a2ea9eb694eaa36769d5bd683de9b070767fc3f9aa21e27aa26c941ea",
   "sourceRevision": "ef1bf2c94265df88fd9e2810ad8e04359bb43123",
   "sources": [
     {
       "path": "Docs/guides/platforms.md",
-      "alignedRevision": "41761a5371c9",
-      "alignedPage": "a902cc1b83d8",
-      "translationHash": "fa07dd898b56e0e6ccc8d6a30b51fae1a6980573371224511c0128f613a0db01"
+      "alignedRevision": "eb3e6770e88a",
+      "alignedPage": "ce2d42b6cccc",
+      "translationHash": "274f6b833e6259b0019c5eaa64bd347773a3e6c4c35493c7e8f489785eb0af99"
     }
   ],
   "translationFile": "content/docs/guides/platforms.md",
-  "translationHash": "6402cc0806dfb63d1d33a0a38d05dbd887eabc96d296ba686373c4a15fe07f43"
+  "translationHash": "99087bd0325b9d3990dc3fb4c57b38b1266f89a373e4e3bfa424099dba97fe57"
 }

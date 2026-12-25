@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repository": "TypeDreamMoon/DreamGUI",
-  "revision": "ef1bf2c94265df88fd9e2810ad8e04359bb43123",
+  "revision": "eb3e6770e88a435356b226ba7bb03be4ede446e7",
   "workingTree": false,
   "translationSnapshotHash": "ed205ef160b730318dc896fd92e67e0b02bf10de066acc94eba0d0a8f506c7c4",
   "pages": {
@@ -294,24 +294,24 @@
       }
     },
     "concepts/world-space": {
-      "hash": "0315eb9b7f677d3726f152b3148b9412698eac2e8f0f8a0b372f532882099a8d",
-      "revision": "ef1bf2c94265df88fd9e2810ad8e04359bb43123",
+      "hash": "2dd8b0f5e4fa62ff165b3580bf3f187cb792187aa47ec96063b7a3a41dd8ea76",
+      "revision": "eb3e6770e88a435356b226ba7bb03be4ede446e7",
       "output": "content/docs/concepts/world-space.en.md",
-      "outputHash": "1b445e004edb378bf6130e0fb792d1bcce5a73d1490e97eb5274185d0bf0e165",
+      "outputHash": "99aaf866a71ad5754f9123dda62f12c1c94e871cec587f2af337c9fe2b46391f",
       "locale": "en",
       "format": "md",
       "title": "World-space UI",
       "sources": [
         {
           "path": "Docs/concepts/world-space.md",
-          "hash": "b01ae4b2d48adc7c46d4891b78712cb36ef30f9d6879a85da50a4fd2f4cc752a"
+          "hash": "8687de12fe872c423b7493cb4bbdba270e223471ef3317efc3321b0df513d0fb"
         }
       ],
       "translation": {
         "status": "outdated",
         "output": "content/docs/concepts/world-space.md",
         "record": "docs-sync/translations/concepts/world-space.json",
-        "pending": 1,
+        "pending": 7,
         "outputHash": "72d7d1c16aaaaf466727bdd5939d953f113c71a911df83db623a07e3797045b9",
         "bodyHash": "e41b28716711bcc65953f6cede8f3e4da4e8ec1fba4177491b2cb67c29a1087c"
       }
@@ -334,8 +334,8 @@
         "status": "current",
         "output": "content/docs/contributing/index.md",
         "record": "docs-sync/translations/contributing/index.json",
-        "outputHash": "670fc23855fb628f603c9674bc80d485f8ba090371ae053b3bcc6206b08d6984",
-        "bodyHash": "b905df69a096e093821be2a3558ccd1bf7e3f07879e54bf32fadf07792cd6043"
+        "outputHash": "0d1c859ce997d229b59559a5dd0de5a859ca41386b318a67c1b31e8f8da5fcf0",
+        "bodyHash": "1f3666581edac6b5f53523af6094030fc67a7adc8080fbabbf96450e4240d502"
       }
     },
     "controls/index": {
@@ -636,8 +636,8 @@
         "status": "current",
         "output": "content/docs/dui/bindings.md",
         "record": "docs-sync/translations/dui/bindings.json",
-        "outputHash": "6d02970362f231a012a25398a167ceb53a40eba40862f26b20b35deee96421d4",
-        "bodyHash": "d433a781fce88ea98b7465f68ca0df85b35cb687d9659811bfbcbd36ac140bb6"
+        "outputHash": "22b92a91ab1172690eafe5f0cd2a52aca40cd8918833e8f4eaeed40db6c8a0b1",
+        "bodyHash": "c6632e8cda74297d4cdd4cca03aea6f93fe645a458f6578556ac69a8e004a5a4"
       }
     },
     "dui/components": {
@@ -900,8 +900,8 @@
         "status": "current",
         "output": "content/docs/dui/write-back.md",
         "record": "docs-sync/translations/dui/write-back.json",
-        "outputHash": "3877072ff9919eba62596ed55c07c2bbf203826504a884fb7a21f3edd22e7382",
-        "bodyHash": "e92048326359442d3214881727c8a69461bb0b595ce7adc4217c0aa69205485a"
+        "outputHash": "eace6a6e9cc399f31e0557326a2c402edcddd92befa966bce44a5200af2ad741",
+        "bodyHash": "09c68725e713baa95351c6ad2c4df9bbabba6392134839593f078ce4845a03e4"
       }
     },
     "guides/fonts-and-packaging": {
@@ -944,8 +944,8 @@
         "status": "current",
         "output": "content/docs/guides/migration.md",
         "record": "docs-sync/translations/guides/migration.json",
-        "outputHash": "610f82da177a64e5cf8e8b4ac27f8832a1754ee6c674bdd13db70a1e3ad1b67c",
-        "bodyHash": "4bb6868420642f5371142210263629e757ae90f2194a3e5d21a38d4fc26daa84"
+        "outputHash": "65044465f40234385d78a0ed5f444c3e8384f3039da08296bf3a7c4f04365877",
+        "bodyHash": "f3e92547aa9958c8420885c0ce43fa331e1875f8f7da9a4362f59cdea51eaeed"
       }
     },
     "guides/platforms": {
@@ -2859,8 +2859,8 @@
         "status": "current",
         "output": "content/docs/start/cheatsheet.md",
         "record": "docs-sync/translations/start/cheatsheet.json",
-        "outputHash": "be1ce0e3ceca38a7969eb06bd718ce4af8255a56cb336e2b179171b25130e7f1",
-        "bodyHash": "8bfb500c1cf9018daacb6a497b52143a8aeefa1ec167edd81f5b161a4cb49eb0"
+        "outputHash": "63946b33d9af0d97011bde4166f1c2db8006416a46415c6d296d7971d2afe23c",
+        "bodyHash": "11c6519978ca8c3efeb7182f5f52b63c43b93530954f496cd362f6bc0b482923"
       }
     },
     "start/about": {
@@ -3169,8 +3169,8 @@
         "status": "current",
         "output": "content/docs/plugin/duilanguage.md",
         "record": "docs-sync/translations/plugin/duilanguage.json",
-        "outputHash": "cba7c3205afec00a5a56e415cadb78dc093a7d7e46d7bdae09b9ba1be5de9446",
-        "bodyHash": "b32fb14a07192e281199ab7100e6769f38bec247fe1c78135cf621f4a4d79c62"
+        "outputHash": "dd1a8a71d33d6cbb4a0d9758a9b3911da4bd275cb6a2a9f74197ae2c369bcc3f",
+        "bodyHash": "1edc5da610660c692f387e0c3c971e37998d1e2026f15c2bd1794283535da562"
       }
     },
     "plugin/concepts/backdrop-effects": {
@@ -3583,7 +3583,7 @@
   },
   "published": {
     "public/diagnostics.json": "779fdbe0958877b79687815dc097c7c1ffd7f4bfc3aafcd1edf55cd0edaae268",
-    "public/llms-full.txt": "0d7ff40a659d91461dcc0a9c9778865e03b47ad039b7724a3b8c16b537838b89",
+    "public/llms-full.txt": "393140a22007e6db26f5dc01a6cff51ea9e98653f2890988d6724a7494a3801a",
     "public/llms.txt": "b20e3dc697eb3cf321d8f366a232094ba58df138389d9925b81ec7707aa02530"
   }
 }

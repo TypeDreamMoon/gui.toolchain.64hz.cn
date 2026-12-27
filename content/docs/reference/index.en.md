@@ -62,7 +62,10 @@ description: "Every public DreamGUI class's properties, functions and events, pr
 
 ## Function libraries
 
+- [UDreamGlyphLibrary](/en/docs/plugin/reference/dreamglyphlibrary)
 - [UDreamLyricsLibrary](/en/docs/reference/dreamlyricslibrary)
+- [UDreamSpatialAnchorLibrary](/en/docs/plugin/reference/dreamspatialanchorlibrary)
+- [UDreamSpatialLayoutLibrary](/en/docs/plugin/reference/dreamspatiallayoutlibrary)
 - [UDreamTextPaintLibrary](/en/docs/reference/dreamtextpaintlibrary)
 - [UDreamUIAnimationLibrary](/en/docs/reference/dreamuianimationlibrary)
 - [UDreamUIBPLibrary](/en/docs/reference/dreamuibplibrary)

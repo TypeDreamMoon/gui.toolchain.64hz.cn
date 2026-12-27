@@ -152,3 +152,15 @@ A member path that goes on past a value that is not an object.
 `RouteOperatorMismatch`
 
 `+=` on a single-cast delegate, or `=` on a multicast event.
+
+## DUI5026
+
+`InvalidVisualState`
+
+A visual state group has an invalid target, binding, transition or event, or two writers claim the same property.
+
+## DUI5027
+
+`VisualStateTimelineOverlap`
+
+A timeline and a visual state can write the same widget property. Play them separately or use different targets. A warning.

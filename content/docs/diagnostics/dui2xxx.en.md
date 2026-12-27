@@ -146,3 +146,9 @@ A list (`[a, b]`) or a map (`{ key: value }`) that does not read: a bracket neve
 `MalformedTag`
 
 A `@tag` line that does not read: nothing after `@tag`, a number or a string, two names with no comma between them, a trailing comma. Also a `@tag` line in a `style`, or directly in a `for` / `each` body.
+
+## DUI2025
+
+`MalformedVisualState`
+
+A `states` declaration, override, transition or event trigger is incomplete.

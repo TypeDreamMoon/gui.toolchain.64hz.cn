@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "status": "current",
-  "sourceHash": "5c8d88a0a1e771e800897d038d90e1b7cd114392311dc426daf33020496e40f4",
-  "sourceRevision": "97ce5f7c184ab13425e25c72e8e0886c89b07bc8",
+  "status": "outdated",
+  "sourceHash": null,
+  "sourceRevision": "db6034b5cda35caffee5b269d97e217752f05f4a",
   "sources": [
     {
       "path": "Docs/language/index.md",
@@ -12,5 +12,5 @@
     }
   ],
   "translationFile": "content/docs/plugin/duilanguage.md",
-  "translationHash": "cbe2266a90de661f7a19c2e0d2183f5a7fcf36cca87889cdb12496b98be5e1ae"
+  "translationHash": "346ed64df6e9345b5d5a4a75e5d8fc6fa838050a78abc1e8b401380d2ce52a8c"
 }

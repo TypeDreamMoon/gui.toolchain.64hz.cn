@@ -68,6 +68,12 @@ the viewport or drag into a level — step by step in [Your first screen](/en/do
   - [Concepts](/en/docs/concepts/widgets) — Widgets, canvases, world space, widget Blueprints, layout, text, rendering, input, animation.
   - [The .dui language](/en/docs/dui/overview) — Nodes and values, slots and components, styles, use, components, view models, bindings, if and for, rows, timelines, write-back.
   - [Controls](/en/docs/controls) — Buttons, toggles, sliders, lists, dialogs, tab views... plus style sheets and the member-by-member UMG comparison.
+  - [Spatial UI](/en/docs/plugin/guides/spatial-interaction) — Attach interactive zones to an object and edit them in [3D Designer](/en/docs/plugin/tools/spatial-designer).
+  - [DreamGUI Profiler](/en/docs/plugin/tools/profiler-panel) — Record an interaction and inspect individual frames.
+  - [Visual states](/en/docs/plugin/language/visual-states) and [Motion](/en/docs/plugin/concepts/motion) let a component respond to data and move between layouts.
+  - [Component Studio](/en/docs/plugin/tools/component-studio) previews and compares two instances. [Runtime Inspector](/en/docs/plugin/tools/runtime-inspector) follows live input and binding updates.
+  - [Smart World](/en/docs/plugin/guides/smart-world) adapts large sets of markers to distance and interaction.
+  - [Design import](/en/docs/plugin/tools/design-import) brings in Figma and PSD sources. [Multilingual text](/en/docs/plugin/guides/text-production) checks labels and prepares glyph packs.
   - [Tools](/en/docs/tools/designer) — The designer, the VS Code extension, debugging commands, the test suite, benchmarks, scripting, AI agents and the DreamMCP endpoint.
   - [Migration and upgrades](/en/docs/guides/migration) — Coming from LGUI, LexUI or an early build, and upgrading between development builds.
   - [Networking and multiplayer](/en/docs/plugin/guides/networking) — UI only where a local player sees it: dedicated and listen servers, the play-in-editor net modes, the warning a server world gives.

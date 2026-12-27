@@ -22,6 +22,13 @@ What is on `main` after 1.0.0, and ships with the next version.
 
 ### New
 
+- [Visual states](/en/docs/plugin/language/visual-states) combine independent groups, transitions, event triggers and view model fields. Preview them in Designer and save changes to the Blueprint or its source.
+- [Motion](/en/docs/plugin/concepts/motion) adds retargetable springs, layout transitions keyed by item, staggered entrances, reveals and projected shared elements.
+- [Component Studio](/en/docs/plugin/tools/component-studio) previews two instances with separate sample data and exports image comparisons.
+- [Smart World](/en/docs/plugin/guides/smart-world) switches eligible markers between interactive widgets, batched shapes and hardware instances.
+- [Runtime Inspector](/en/docs/plugin/tools/runtime-inspector) traces pointer routing, inspects a live hit and locates its source. The Profiler reports binding polls and reasons for batch decisions.
+- [Multilingual text](/en/docs/plugin/guides/text-production) adds optional offline glyph packs, layout reports, ruby, upright columns, inline widgets and explicit reveals.
+- [Design import](/en/docs/plugin/tools/design-import) reads local Figma exports, maps supported PSD effects to editable layer styles and previews conflicts on reimport.
 - **Android arm64 builds, cooks and runs on a handset.** A UE 5.8.4 Development game built with Android clang, its content
   cooked to ETC2 for OpenGL ES 3.1 and Vulkan ES 3.1 with no errors or warnings, and the signed gallery ran on one
   handset. Not a Shipping, Meta Quest or full-suite run; see [Platforms](/en/docs/guides/platforms).
@@ -347,10 +354,9 @@ What is on `main` after 1.0.0, and ships with the next version.
 
 ### Changed
 
-- **Cold text on Android waits for the worker, not the frame.** With asynchronous glyph rasterization on, Android
-  generates no outline-field glyphs on the game thread by default: an uncached glyph the worker supports reserves its
-  advance at once and its ink appears when the worker finishes; cached glyphs are not delayed. In one handset run the
-  longest cold layout pass fell from about 710 ms to 5 ms. The allowance is a setting of its own,
+- **Android has a separate budget for full outline fields.** Android defaults to making these fields on the worker,
+  including when immediate previews are enabled. In an earlier handset run with deferred ink, the longest cold
+  layout pass fell from about 710 ms to 5 ms. The allowance is a setting of its own,
   `AndroidAsyncGlyphSyncBudgetPerFrame` (0, Meta Quest included), beside `AsyncGlyphSyncBudgetPerFrame` (24, every other
   platform). See [Fonts and packaging](/en/docs/guides/fonts-and-packaging#cold-text-on-android).
 
@@ -438,18 +444,24 @@ What is on `main` after 1.0.0, and ships with the next version.
 
 ### Fixed
 
+- A requested render target now clears when its last primitive disappears. A manual target keeps the previous picture until its owner requests the next frame.
+- Component Studio refreshes its render targets when a state change or a manual step happens more than once in a single editor frame.
 - **A sprite keeps its atlas page, and a material that falls back keeps drawing.** Both stopped the gallery on an
   Android handset. A runtime sprite no longer owns its cached atlas page — the atlas does — and a sprite whose page was
   collected looks it up again. A draw's material proxy whose parent material changed — its source collected and the
   default material standing in, or the source's render proxy appearing — updated a uniform buffer laid out for the old
   one, which a cooked build checks and stops on; it makes the buffer again.
 
+- **Text no longer appears letter by letter on first use.** Visible labels draw a first pass immediately.
+  The worker refines outline fields in place. **Immediate Glyph Preview** is on by default and can be disabled
+  under the DreamUI text settings. See [Fonts](/en/docs/concepts/text#fonts).
+
 - **A page of new CJK text no longer holds the frame after it opens.** A frame generated up to
   `AsyncGlyphSyncBudgetPerFrame` (24) new outline glyphs on the game thread before the rest went to the worker; a CJK
   distance-field glyph costs about 7 ms on a desktop and more on a phone, so a page of new Chinese text held one frame
   for over 200 ms. `AsyncGlyphSyncBudgetMs` (2 ms, *Project Settings ▸ Plugins ▸ DreamUI ▸ Text*) now also stops the
   frame's synchronous glyphs once what it has spent on them, plus what a glyph has cost lately, would pass it; a burst
-  still makes its first glyph on the frame. The rest are drawn once the worker has them, as past the count. `0` leaves
+  still makes its first glyph on the frame where the count permits it. The worker makes the remaining full fields. `0` leaves
   only the count. See [Fonts](/en/docs/concepts/text#fonts).
 - **A text's shadow goes under every letter of it.** The underlay was drawn with each glyph's glow and outline, so where
   letters overlap — tight or negative letter spacing, italic, a heavy condensed face — the next letter's shadow landed on

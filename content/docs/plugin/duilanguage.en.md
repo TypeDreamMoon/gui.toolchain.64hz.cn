@@ -169,9 +169,13 @@ The language reference is organized by topic. These links preserve the section n
 
 [Read this section](/en/docs/dui/write-back#where-the-text-lives-udreamuidocument).
 
+## Visual states
+
+[Build state groups and preview transitions](/en/docs/plugin/language/visual-states).
+
 ## Diagnostics
 
-[Read this section](https://github.com/TypeDreamMoon/DreamGUI/blob/97ce5f7c184ab13425e25c72e8e0886c89b07bc8/Docs/diagnostics/codes.md#diagnostics).
+[Read this section](https://github.com/TypeDreamMoon/DreamGUI/blob/db6034b5cda35caffee5b269d97e217752f05f4a/Docs/diagnostics/codes.md#diagnostics).
 
 ## A worked example
 

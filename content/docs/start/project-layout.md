@@ -5,16 +5,19 @@ description: "运行时模块的分层与各自装什么、C++ 要在 Build.cs �
 
 ## 模块分层 [#module-layers]
 
-运行时按层拆成几个模块。一个模块只依赖它下面各层的模块，从不依赖同层的兄弟；反方向的 include 会让 `Tools/Tests/static_checks.py` 失败（规则 `layering`）。 UI 的六个运行时模块都在 `PostConfigInit` 加载，所以它们的类型和 `.dui` 标签在任何东西编译之前就已就位。
+DreamGUI 1.1.0 有九个运行时模块，六个在 `PostConfigInit` 阶段加载，三个在 `Default` 阶段加载。完整加载顺序见[安装指南](/docs/start/installation)。`Tools/Tests/static_checks.py` 中的 `layering` 规则会检查下图分层的 DreamGUI 模块之间的头文件引用。每个模块可引用自身和下层模块的头文件。DreamTween 相对独立，Niagara 集成使用核心和渲染模块。
 
 ```text
-L4   DreamGUISamples      DreamGUIXR
+L4   DreamGUISamples       DreamGUIXR
 L3   DreamGUIControls      DreamGUIExtensions
 L2   DreamGUIInput
 L1   DreamGUI (core)
 L0   DreamGUIRenderer      DreamTween
+
+     DreamGUINiagara -> DreamGUI + DreamGUIRenderer
      ------------------------------------------------------------
-     DreamGUIEditor, DreamGUIK2Nodes (uncooked only), DreamGUITests (editor only)
+     UncookedOnly    DreamGUIEditor, DreamGUIK2Nodes, DreamGUIPsd, DreamGUINiagaraEditor
+     Editor          DreamGUITests
 ```
 
 | 模块 | 层 | 装什么 |
@@ -27,6 +30,9 @@ L0   DreamGUIRenderer      DreamTween
 | `DreamGUIXR` | L4，位于扩展之上 | 跟踪指针、手腕面板和浮动面板、渲染目标表面以及立体层。在 Default 阶段加载，并使用 UE 跟踪接口。 |
 | `DreamGUISamples` | L4，控件之上 | 展示场景和控件画廊 |
 | `DreamTween` | L0，独立 | 补间动画；加载阶段是 `Default` |
+| `DreamGUINiagara` | 位于核心和渲染模块之上 | 粒子视觉元素、网格生成和 Niagara 触发器 |
+| `DreamGUIPsd` | 仅未烘焙环境 | PSD 和 PSB 的读写与图层映射 |
+| `DreamGUINiagaraEditor` | 仅未烘焙环境 | Niagara 材质转换和详情面板定制 |
 | `DreamGUIEditor`、`DreamGUIK2Nodes` | 只在未烹饪环境 | 设计器和资产工具；蓝图节点。凡是运行未烹饪内容的进程都会加载它们，从编辑器启动的游戏（`-game`、Standalone Game）也算 —— 编辑器构建加载时会丢掉蓝图保存的字节码、从蓝图重建，而控件蓝图类和它的编译器就在这里。编辑器之外只启动编译器 |
 | `DreamGUITests` | 编辑器 | 自动化测试套件 |
 
@@ -40,6 +46,9 @@ L0   DreamGUIRenderer      DreamTween
 | 控件、visual、画布、`UDreamUIBPLibrary` | `DreamGUI` |
 | 事件系统、射线检测器、导航、视口客户端、`DreamUITextInputRouter` | `DreamGUIInput` |
 | `Dream*` 控件和 `UI*` 行为 | `DreamGUIControls` |
+| 跟踪指针、腕部面板和 XR 表面 | `DreamGUIXR` |
+| Niagara 粒子视觉元素 | `DreamGUINiagara` |
+| 独立补间动画 | `DreamTween` |
 | 线、环、效果、渲染目标辅助 | `DreamGUIExtensions` |
 
 ```cpp
@@ -47,7 +56,7 @@ L0   DreamGUIRenderer      DreamTween
 PublicDependencyModuleNames.AddRange(new string[] { "DreamGUI", "DreamGUIInput", "DreamGUIControls" });
 ```
 
-资产不需要做任何事：每个挪了模块的类型都仍然能用旧名字加载（见[迁移](/docs/guides/migration)）。
+用 1.0.0 保存的资产保留原有类名。打开使用更早类名保存的资产前，请按[迁移指南](/docs/guides/migration)临时加入重定向并重存资产。
 
 ## .dui 文件放在哪 [#where-dui-files-live]
 
@@ -148,6 +157,7 @@ DreamGUI/
     FX/
     UI/
   Docs/
+  Images/
   Resources/
   Shaders/
   Source/
@@ -157,6 +167,7 @@ DreamGUI/
   CHANGELOG.md
   LICENSE
   README.md
+  README.zh-CN.md
 ```
 
 ### Config [#config]
@@ -182,13 +193,11 @@ DreamFX 在此读取已打包的 Niagara 定义。例如，打开随附的 `NS_D
 
 ### Docs [#docs]
 
-`DuiLanguage.md`（整个 `.dui` 语言）、`Migration.md`、`FontsAndPackaging.md`，以及 `Reference/` —— 逐类的属性与函数参考，从反射打印出来、不是手写的，所以不会落后于头文件：
+先看[手册目录](https://github.com/TypeDreamMoon/DreamGUI/blob/0a4f0353eda718009fe954c4da4893b7229d99cc/Docs/zh-CN/README.md)。[语言参考](/docs/plugin/duilanguage)、[迁移指南](/docs/guides/migration)、[字体打包指南](/docs/guides/fonts-and-packaging)和[发行说明](/docs/plugin/changelog/1.1.0)分布在对应的主题目录中。中文手册在 `zh-CN/` 下使用相同的目录结构。[类参考](/docs/reference)通过反射生成。用下列编辑器命令重新生成英文原文。
 
 ```powershell
-UnrealEditor-Cmd.exe <project>.uproject -run=DreamGUIReferenceDocs
+UnrealEditor-Cmd.exe "MyGame.uproject" -run=DreamGUIReferenceDocs -culture=en
 ```
-
-本站的[API 参考](/docs/reference)就是这些页面。
 
 ### Resources [#resources]
 

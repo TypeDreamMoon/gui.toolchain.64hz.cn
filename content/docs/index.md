@@ -15,12 +15,13 @@ DreamGUI 是 Unreal Engine 5.8 的一套 UI 系统。它的一个控件是一个
 
 | | |
 | --- | --- |
-| 插件版本 | `1.0.0`，第一个公开版本（之前的开发版编号是 1.x、2.0、2.1，见[更新日志](/docs/changelog)） |
-| 引擎 | Unreal Engine `5.8`，源码构建版或 Epic 启动器安装版；该源码也可在 `5.5` 和 `5.6` 上编译（参见 [平台](/docs/guides/platforms#engine-versions)） |
-| 平台 | Win64，已运行完整的自动化测试套件；Android arm64 已在一台手机上做过冒烟测试（见 [Platforms](/docs/guides/platforms)） |
-| 运行时模块 | `DreamGUIRenderer`、`DreamGUI`、`DreamGUIInput`、`DreamGUIControls`、`DreamGUIExtensions`、`DreamGUISamples`、`DreamTween` |
-| 编辑器侧模块 | `DreamGUIEditor`、`DreamGUIK2Nodes`（`UncookedOnly`）、`DreamGUITests`（`Editor`） |
-| 依赖插件 | `EnhancedInput`（插件自己启用） |
+| 插件版本 | `1.1.0` · [发行说明](/docs/plugin/changelog/1.1.0) · [从 1.0.0 升级](/docs/guides/upgrading) |
+| 引擎 | Unreal Engine `5.8`，可用源码版或 Epic Games Launcher 安装版。较早版本的编译记录见[引擎版本](/docs/guides/platforms#engine-versions)。 |
+| 平台 | 自动化测试和发布检查在 Win64 上运行。此前在 Android 手机和 Quest 3 上的测试见[平台说明](/docs/guides/platforms)。 |
+| 运行时模块 | `DreamGUIRenderer`、`DreamGUI`、`DreamGUIInput`、`DreamGUIControls`、`DreamGUIExtensions` 和 `DreamGUISamples` 在 `PostConfigInit` 阶段加载。`DreamTween`、`DreamGUIXR` 和 `DreamGUINiagara` 在 `Default` 阶段加载。 |
+| `UncookedOnly` 模块 | `DreamGUIEditor` 和 `DreamGUIK2Nodes` 在 `PreDefault` 阶段加载。`DreamGUIPsd` 和 `DreamGUINiagaraEditor` 在 `Default` 阶段加载。 |
+| 编辑器模块 | `DreamGUITests` 在 `PostEngineInit` 阶段加载。 |
+| 插件依赖 | 描述文件会启用 `EnhancedInput`、`Niagara` 和 `SQLiteCore`。`DreamLoc` 可选。 |
 | 源文件 | `.dui`，位于项目或插件的 `DreamSource/UI/` 文件夹下（旧项目的 `DUI/` 仍会被读取） |
 | 项目设置 | *Project Settings ▸ Plugins ▸ Dream GUI* 与 *Project Settings ▸ Plugins ▸ DreamUI* |
 | 许可证 | MIT |
@@ -60,12 +61,13 @@ Widget Root {
   - [DreamGUI Profiler](/docs/plugin/tools/profiler-panel) — 录制一次交互并检查各个帧。
   - [Visual states](/docs/plugin/language/visual-states) 和 [Motion](/docs/plugin/concepts/motion) 让组件能够响应数据并在不同布局之间切换。
   - [Component Studio](/docs/plugin/tools/component-studio) 可预览并比较两个实例。[Runtime Inspector](/docs/plugin/tools/runtime-inspector) 跟踪实时输入和绑定更新。
+  - [XR 面板](/docs/plugin/guides/xr-panels)可固定在手腕上或悬浮在空中，支持射线、触摸和注视操作。
   - [Smart World](/docs/plugin/guides/smart-world) 根据距离和交互调整大量标记。
   - [Design import](/docs/plugin/tools/design-import) 引入 Figma 和 PSD 源文件。[Multilingual text](/docs/plugin/guides/text-production) 检查标签并准备字形包。
   - [工具](/docs/tools/designer) — 设计器、VS Code 扩展、调试命令、测试套件、基准测试、脚本、AI 代理以及 DreamMCP 端点。
-  - [迁移与升级](/docs/guides/migration) — 从 LGUI、LexUI 或早期构建迁过来，以及开发版之间的升级。
+  - [迁移指南](/docs/guides/migration)介绍旧版资产的处理方式。[升级指南](/docs/guides/upgrading)介绍 1.0.0 之后的变化以及更早的开发版之间如何升级。
   - [网络与多人游戏](/docs/plugin/guides/networking) — UI 仅在本地玩家可见之处：专用服务器与监听服务器、编辑器中运行（PIE）的网络模式，以及服务器世界给出的警告。
-- [打包与平台](/docs/guides/fonts-and-packaging) — 字体、彩色 emoji、ICU 数据怎么随游戏发出去；哪些平台真的跑过。
+  - [打包与平台](/docs/guides/fonts-and-packaging) — 字体、彩色 emoji、ICU 数据怎么随游戏发出去；哪些平台真的跑过。
   - [导入分层文档](/docs/plugin/guides/layered-document-import) — 把 .psd 或 .psb 导成 DreamUI 控件：每种图层变成什么、命名约定、字体、再次导入。
   - [常见陷阱](/docs/plugin/guides/pitfalls) —— 看起来像 bug 但其实不是的情况：对单个属性使用补间、角度约定、射线检测目标、样式覆盖、字体、组内的效果，以及 UMG 名称不同之处。
   - [属性的 meta 标签](/docs/plugin/guides/property-meta) — 决定属性在细节面板里放在哪、是否隐藏、用什么控件的 `DreamGUI_` 标签；扩展的类怎么用。

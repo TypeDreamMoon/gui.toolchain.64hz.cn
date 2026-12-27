@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "status": "outdated",
-  "sourceHash": null,
+  "status": "current",
+  "sourceHash": "1f1549767bbc0be968ad6c43d117f414b6edfac8252b3dc95efb64d0afe1d847",
   "sourceRevision": "429c4a37a0c21cbfcb19caeccb7b127a6a50a01b",
   "sources": [
     {
       "path": "Docs/getting-started/project-layout.md",
-      "alignedRevision": "eb3e6770e88a",
-      "alignedPage": "85c0b38cc70c",
-      "translationHash": "8804dc5b1a12ce6eb600776f328cb5fa74be885a6f6a05ceaaf2baf0c20770d8"
+      "alignedRevision": "429c4a37a0c2",
+      "alignedPage": "666403dadaad",
+      "translationHash": "83e8279130309e8ab5fbd069407934c9720a6008a241f2adc3d7d44eacde66f1"
     }
   ],
   "translationFile": "content/docs/start/project-layout.md",
-  "translationHash": "7043b513a7cf2a06182d20b7acf0ffe1f27dd2e363abb80d5917e1116a0cd560"
+  "translationHash": "25a2f2da157bb121ad55150adb5ef5cbdd81c46b5df0ca026055c89da96cfbf2"
 }

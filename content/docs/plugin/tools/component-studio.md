@@ -14,7 +14,7 @@ description: "在两个隔离的世界中预览控件蓝图，试用示例数据
 | 不带 `class` 行的 **Compile .dui...** | 在 `/Temp` 下创建一个临时蓝图，使用默认文本控件作为父级。请先编译所有引用的组件。仅含样式的库没有可显示的界面。 |
 | **Reload** | 重新读取并重新编译所选文件，或重新实例化所选蓝图。 |
 
-每一侧都有自己的预览世界、画布、屏幕实例和渲染目标。选择示例、状态或设备会作用于该实例。重新编译蓝图会先释放受影响的树，再重新实例化，并在编译后重新构建它们。[演示源](https://github.com/TypeDreamMoon/DreamGUI/blob/429c4a37a0c21cbfcb19caeccb7b127a6a50a01b/DreamSource/UI/Examples/ComponentStudio.dui) 是一个无类草稿，无需创建项目资产即可使用。
+每一侧都有自己的预览世界、画布、屏幕实例和渲染目标。选择示例、状态或设备会作用于该实例。重新编译蓝图会先释放受影响的树，再重新实例化，并在编译后重新构建它们。[演示源](https://github.com/TypeDreamMoon/DreamGUI/blob/0a4f0353eda718009fe954c4da4893b7229d99cc/DreamSource/UI/Examples/ComponentStudio.dui) 是一个无类草稿，无需创建项目资产即可使用。
 
 ## 各控件的作用 [#what-each-control-changes]
 

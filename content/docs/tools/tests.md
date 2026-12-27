@@ -1,9 +1,9 @@
 ---
 title: "自动化测试套件"
-description: "插件自带的自动化测试套件（一次完整运行超过 2400 个测试）、Invoke-DreamGUITests.ps1 及其预设、静态检查及其规则、测试宿主项目，以及发布闸门的打包文本冒烟测试。"
+description: "运行 DreamGUI 自动化测试，选择预设、查看结果，并在发布前检查打包后的游戏。"
 ---
 
-自动化测试套件是插件的一部分——上游没有。它位于 `DreamGUITests` 模块中（仅在编辑器中加载），其测试命名为 `DreamGUI.<Area>.<Sentence>`，例如 `DreamGUI.Button.ATapOnTheButtonClicksItOnce`；补间测试位于 `DreamTween.*` 下。一次 `All` 运行会运行**超过 2400 个**测试。
+`DreamGUITests` 模块在编辑器中运行，测试名称例如 `DreamGUI.Button.ATapOnTheButtonClicksItOnce`。补间测试使用 `DreamTween.*` 前缀。1.1.0 的 `Tools/Tests/presets.json` 将 `Quick` 的最低测试数量设为 **2986**，将 `All` 的最低数量设为 **3303**。低于门槛时，运行器无法判定结果。报告会列出实际执行的测试数量。
 
 ## 运行它的最简单方式 [#the-simplest-way-to-run-it]
 
@@ -176,4 +176,4 @@ pwsh -NoProfile -File Tools\TestHost\New-DreamGUITestHost.ps1 -Root <host dir> -
 
 探针等玩家就位，把 `WBP_TextSmoke` 放上视口，等每个字形落地、小字稳定，然后写出 `TextSmoke.json`（每段文本的显示列表、字体的回答、回退条目、ICU 的回退、安全区、帧时间、`DreamGUI.Memory Json` 的内存报告）和视口截图 `TextSmoke.png`，再让游戏退出。整个流程——构建编辑器目标、生成资产、构建游戏目标的 Development 和 Shipping、未烹饪的参考运行、带 `-I18NPreset=EFIGSCJK` 的烹饪打包、打包后的运行、对比——要构建两个目标并烹饪，在作者的机器上大约一个小时；写成一个脚本放后台跑。完整命令在 `Tools/TestHost/README.md` 里。
 
-**发版闸门**是一个版本打 tag 之前要过的：BuildPlugin（为编辑器、为游戏目标的 Development 和 Shipping 编译插件），加上这个打包文本冒烟测试。**闸门没为某个版本跑过之前，那个版本的打包 Win64 游戏就没有被运行过。** 这套测试只在 Win64 上运行；除闸门之外，Android arm64 做过一次真机冒烟测试。参见[平台](/docs/guides/platforms)。
+发布前先运行 **BuildPlugin**，编译编辑器、Development 游戏和 Shipping 游戏目标，再运行**打包后的 Development 文字冒烟测试**。两项检查都在 Win64 上进行。Android 手机和 Quest 3 的独立测试记录见[平台说明](/docs/guides/platforms)。

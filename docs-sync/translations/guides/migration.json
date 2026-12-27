@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "status": "outdated",
-  "sourceHash": null,
+  "status": "current",
+  "sourceHash": "88254675fc6980cad00220471478915a5ec221912b6c3ab39d41f198e1103499",
   "sourceRevision": "429c4a37a0c21cbfcb19caeccb7b127a6a50a01b",
   "sources": [
     {
       "path": "Docs/guides/migration.md",
-      "alignedRevision": "31fe34f7716b",
-      "alignedPage": "76bf6691d7be",
-      "translationHash": "c325dd5a00ed1eeedc4a04314f1f075a384ec3b7e00f7a326312ee934f1b7c2f"
+      "alignedRevision": "429c4a37a0c2",
+      "alignedPage": "747c58b886fe",
+      "translationHash": "e05c0d9ce98100f92aaec5145d691bcf96ebd445290ce59f27413510dbe48c29"
     }
   ],
   "translationFile": "content/docs/guides/migration.md",
-  "translationHash": "66da007294fa239f0269fabbe34666f2781a6efb626a190e962719363fb3ca67"
+  "translationHash": "057eec405bdb1c7d8ac7b2dbf3ebd02984f957be8187f08e19033d0ddceb233f"
 }

@@ -1,23 +1,26 @@
 ---
-title: "将项目迁移到 DreamGUI 1.0"
-description: "将项目迁移到 DreamGUI 1.0"
+title: "将项目迁移到 DreamGUI 1.1.0"
+description: "将项目迁移到 DreamGUI 1.1.0"
 ---
 
-1.0.0 是首个公开发行版。在此之前，本分叉的开发版被编号为 1.x、2.0 和 2.1 —— 见 [CHANGELOG](https://github.com/TypeDreamMoon/DreamGUI/blob/429c4a37a0c21cbfcb19caeccb7b127a6a50a01b/CHANGELOG.md) —— 本指南沿用这一编号方式：这里的 2.1 指的是开发版，早于 1.0.0。
+已经使用 **1.0.0** 的项目，先按[升级清单](/docs/guides/upgrading#from-100-to-110)操作，再[检查控件和输入](#from-100-to-110)。新项目请直接阅读[安装指南](/docs/start/installation)。
 
-针对五种项目：
+早期单模块的 1.x 版本，以及 2.0 和 2.1 开发版，都早于 1.0.0。请从适用于你的第一步开始。
 
-- 位于 **1.0.0** 上的项目，迁移到其之后的版本 —— [从 1.0.0 到下一个发行版](#from-100-to-the-next-release)，就在下面；
-- 位于**开发版 2.1 或 2.0** 上的项目 —— [从 2.1 到 1.0.0](#from-21-to-100)，而位于 2.0 的项目要先经过 [从 2.0 到 2.1](#from-20-to-21)；
-- 带有**按 LGUI 或 LexUI 保存的资产**的项目 —— 也就是这个分叉起步的上游；
-- 位于**本分叉的早期构建**（单模块的 1.x 构建，非 1.0.0）上的项目 —— 在模块拆分、输入重做和渲染器重做之前；
-- 带有**自己针对插件写的 C++** 的项目 —— 子类、自定义 visual、自己的视口客户端。
+1. 使用 LGUI、LexUI 或早期 1.x 版本时，请先阅读[打开项目前的准备工作](#1-before-you-open-the-project)。下文的编号章节介绍了重定向、资产和[自定义 C++ 代码](#6-c-of-your-own)的处理方法。
+2. 使用 2.0 开发版时，请按[从 2.0 到 2.1](#from-20-to-21)操作。
+3. 使用 2.1 开发版时，请按[从 2.1 到 1.0.0](#from-21-to-100)操作。在临时重定向生效期间，重新保存仍然使用旧类名的资产。
+4. 继续检查下文列出的 1.1.0 变化。完整历史见[更新日志](/docs/changelog)。
 
-带编号的章节讲的是从 LGUI、LexUI 或 1.x 构建迁移到 2.0 线；完成了这一步的项目之后再读[从 2.0 到 2.1](#from-20-to-21) 和 [从 2.1 到 1.0.0](#from-21-to-100)。这里说的一切都是为了保住你已有的东西。插件是什么、如何从零开始，见 [README](https://github.com/TypeDreamMoon/DreamGUI/blob/429c4a37a0c21cbfcb19caeccb7b127a6a50a01b/README.md)；每个版本新增了什么，见 [CHANGELOG](https://github.com/TypeDreamMoon/DreamGUI/blob/429c4a37a0c21cbfcb19caeccb7b127a6a50a01b/CHANGELOG.md)。
+## 从 1.0.0 到 1.1.0 [#from-100-to-110]
 
-## 从 1.0.0 到下一个发行版 [#from-100-to-the-next-release]
+### 检查绑定和行赋值 [#from-100-to-the-next-release]
 
-面向位于 1.0.0 上的项目。没有任何东西被改名，打开项目之前也无事可做。有几个控件的输入方式现在与 UMG 相同，分屏会像 UMG 那样排布各玩家的屏幕，菜单和下拉列表会放行落在其外部的按压，围绕旧方式构建的界面会感觉不同：
+使用 1.0.0 保存的资产可以直接打开。重新构建插件并重新编译受影响的蓝图后，检查 C++ 设置函数能否广播 FieldNotify 变更。脚本、属性补间和文字设置的注意事项见[升级指南](/docs/guides/upgrading#from-100-to-110)。
+
+固定尺寸的复用视图大幅跳转时，会跳过从未进入视口的行。如果行赋值还会引发其他操作，请把这些操作移出行回调，或使用 `DreamGUI.Scroll.SkipUnseenLines 0`。循环视图仍逐行遍历。
+
+### 逐种设备测试控件和输入 [#test-controls-and-input-on-each-device]
 
 - **Multi 模式下的列表、瓦片或树形视图像 SListView 那样选择行。** 以前普通点击选中该行并保留已选中的每一行，再次点击则取消选中；现在普通点击只选中该行。添加或取消一行用 Ctrl+点击（Mac 上是 Cmd），Shift+点击添加从锚点到被点击行之间的所有行，在有焦点的行上按 Shift 或 Ctrl 加方向键会从该行扩展选择，Ctrl+A 选中每一行。手指轻点仍会像以前那样添加其所在行，但再次轻点已选中的行不再取消选中。手柄在某一行上的确认等同于普通点击，因此一个靠逐一确认来让玩家多选行的手柄界面现在只能选中一行；这样的界面需要自己维护集合 —— 在 `OnItemClicked` 中切换，用 `SetSelectedIndices` 恢复 —— 或者用自己的手柄按键提供 Ctrl 的含义。`SetItemSelection` 及其他选择调用未变，因此构建选择的代码不受影响。
 - **获得焦点的旋转框保留方向键。** 上、右增加，下、左减少，每次按压都是一次提交（`OnValueCommitted`）。以前方向键会把焦点移到旁边的控件上；现在玩家像在 UMG 中一样用 Tab、十字键或摇杆离开旋转框。旋转框会在任何动作绑定之前收到方向键，因此当旋转框获得焦点时，绑定在方向键上的动作不再触发。 StepSize 为零时方向键仍然步进（按 SSpinBox 的默认步长）；步进面则和以前一样不步进。
@@ -63,7 +66,7 @@ description: "将项目迁移到 DreamGUI 1.0"
 
 ## 从 2.0 到 2.1 [#from-20-to-21]
 
-适用于已经在 2.0 上的项目。没有任何重命名，因此不需要 redirect，打开项目之前也无需做任何事；下文说明之后可能看起来或表现不同的地方，以及你自己的 C++ 必须改动的地方。[CHANGELOG](https://github.com/TypeDreamMoon/DreamGUI/blob/429c4a37a0c21cbfcb19caeccb7b127a6a50a01b/CHANGELOG.md) 列出了新增的内容。
+适用于已经在 2.0 上的项目。没有任何重命名，因此不需要 redirect，打开项目之前也无需做任何事；下文说明之后可能看起来或表现不同的地方，以及你自己的 C++ 必须改动的地方。[CHANGELOG](https://github.com/TypeDreamMoon/DreamGUI/blob/0a4f0353eda718009fe954c4da4893b7229d99cc/CHANGELOG.md) 列出了新增的内容。
 
 ### 升级之前 [#before-you-upgrade]
 
@@ -212,10 +215,10 @@ UI 管理器不会在专用服务器的世界中启动，包含 play-in-editor �
 克隆到项目的 `Plugins/` 目录，重新生成工程文件，构建：
 
 ```bash
-git clone https://github.com/TypeDreamMoon/DreamGUI.git Plugins/DreamGUI
+git clone --branch v1.1.0 https://github.com/TypeDreamMoon/DreamGUI.git Plugins/DreamGUI
 ```
 
-插件需要 `EnhancedInput`，它会自行启用。项目不需要其他任何东西：不需要引擎源代码构建，不需要引擎私有头文件，不需要复制任何设置。
+插件会启用 `EnhancedInput`、`Niagara` 和 `SQLiteCore`。`DreamLoc` 可选。引擎要求和输入设置见[安装指南](/docs/start/installation)。
 
 ## 3. 重定向携带了什么 [#3-what-the-redirects-carry]
 
@@ -267,7 +270,7 @@ git clone https://github.com/TypeDreamMoon/DreamGUI.git Plugins/DreamGUI
 
 ## 6. 你自己的 C++ [#6-c-of-your-own]
 
-**模块。** 运行时现在是几个模块。你用到哪些模块的类型，就把哪些加进 `Build.cs`：`DreamGUIRenderer`（绘制、效果的渲染代理）、`DreamGUI`（控件、visual、画布）、`DreamGUIInput`（事件系统、射线检测器、导航、视口客户端）、`DreamGUIControls`（`Dream*` 控件和 `UI*` 行为）、`DreamGUIExtensions`（线、环、效果、渲染目标辅助）。什么在哪里，见 README 的[模块表](https://github.com/TypeDreamMoon/DreamGUI/blob/429c4a37a0c21cbfcb19caeccb7b127a6a50a01b/README.md#modules)。
+**模块。** 运行时现在是几个模块。你用到哪些模块的类型，就把哪些加进 `Build.cs`：`DreamGUIRenderer`（绘制、效果的渲染代理）、`DreamGUI`（控件、visual、画布）、`DreamGUIInput`（事件系统、射线检测器、导航、视口客户端）、`DreamGUIControls`（`Dream*` 控件和 `UI*` 行为）、`DreamGUIExtensions`（线、环、效果、渲染目标辅助）。什么在哪里，见 README 的[模块表](https://github.com/TypeDreamMoon/DreamGUI/blob/0a4f0353eda718009fe954c4da4893b7229d99cc/README.md#modules)。
 
 **include。** 除 README 的[include 表](https://gui.toolchain.64hz.cn/en/docs/guides/migration)里那些之外，每个头文件都保留了原来的路径。
 

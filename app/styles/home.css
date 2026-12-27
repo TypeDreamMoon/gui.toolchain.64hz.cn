@@ -747,6 +747,16 @@ html:has(.dgui-home) {
   font-variant-numeric: tabular-nums;
 }
 
+.dgui-tags a {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.dgui-tags a:hover,
+.dgui-tags a:focus-visible {
+  color: var(--color-fd-primary);
+}
+
 .dgui-tags strong {
   color: var(--color-fd-muted-foreground);
   font-size: var(--dgui-text-2xs);

@@ -30,6 +30,7 @@ export type HomeCopy = {
     primary: string;
     secondary: string;
     versionsLabel: string;
+    releaseNotes: string;
     artAlt: string;
     artCaption: string;
     scrollCue: string;
@@ -97,6 +98,8 @@ export const heroSample: readonly (readonly CodeToken[])[] = [
   [['}', 'punct']],
 ];
 
+const automationCount = '3300+';
+
 export const homeCopies: Record<Locale, HomeCopy> = {
   zh: {
     hero: {
@@ -106,6 +109,7 @@ export const homeCopies: Record<Locale, HomeCopy> = {
       primary: '开始阅读',
       secondary: 'GitHub',
       versionsLabel: '当前版本',
+      releaseNotes: '发行说明',
       artAlt: 'DreamGUI 形象：一位银发少女坐在半空，指尖点向悬浮的界面面板',
       artCaption: 'DreamGUI · UI in the world',
       scrollCue: '往下看',
@@ -127,9 +131,8 @@ export const homeCopies: Record<Locale, HomeCopy> = {
       command: 'UDreamUIBPLibrary::AddWidgetOfClassToViewport(this, WBP_Settings)',
     },
     versions: [
-      ['DreamGUI', '1.0.0'],
       ['UE', '5.8'],
-      ['自动化测试', '2400+'],
+      ['自动化测试', automationCount],
       ['License', 'MIT'],
     ],
     workflow: {
@@ -163,7 +166,7 @@ export const homeCopies: Record<Locale, HomeCopy> = {
         {
           icon: FlaskConical,
           title: '自动化测试',
-          text: '插件自带两千四百多个自动化测试，按预设运行；发布门槛还会打包一个游戏跑文字冒烟测试。',
+          text: '按预设检查交互、布局和渲染。发布前还会对比打包游戏和编辑器里的文字截图与排版数据。',
           href: '/docs/tools/tests',
         },
         {
@@ -183,7 +186,7 @@ export const homeCopies: Record<Locale, HomeCopy> = {
         ['核心概念', '控件与画布、屏幕与世界空间、布局、文字、渲染、输入。', '/docs/concepts/widgets'],
         ['.dui 语言', '节点、样式、组件、视图模型、绑定、if / for、rows 和时间轴。', '/docs/dui/overview'],
         ['控件库', '按钮、列表、对话框、标签页……以及与 UMG 的命名对照。', '/docs/controls'],
-        ['诊断码', '每一条 DUInnnn，按流水线阶段分成七族。', '/docs/diagnostics'],
+        ['诊断码', '按阶段查找每条 DUInnnn 的含义、触发条件和修复方式。', '/docs/diagnostics'],
         ['更新日志', '每个版本改了什么，以及升级时要检查什么。', '/docs/changelog'],
       ],
     },
@@ -196,6 +199,7 @@ export const homeCopies: Record<Locale, HomeCopy> = {
       primary: 'Read the docs',
       secondary: 'GitHub',
       versionsLabel: 'Current versions',
+      releaseNotes: 'Release notes',
       artAlt: 'The DreamGUI character: a silver-haired girl seated mid-air, pointing at floating UI panels',
       artCaption: 'DreamGUI · UI in the world',
       scrollCue: 'Scroll',
@@ -217,9 +221,8 @@ export const homeCopies: Record<Locale, HomeCopy> = {
       command: 'UDreamUIBPLibrary::AddWidgetOfClassToViewport(this, WBP_Settings)',
     },
     versions: [
-      ['DreamGUI', '1.0.0'],
       ['UE', '5.8'],
-      ['Tests', '2400+'],
+      ['Tests', automationCount],
       ['License', 'MIT'],
     ],
     workflow: {
@@ -253,7 +256,7 @@ export const homeCopies: Record<Locale, HomeCopy> = {
         {
           icon: FlaskConical,
           title: 'Automation suite',
-          text: 'More than 2400 tests ship with the plugin, run by preset; the release gate also packages a game and runs a text smoke test in it.',
+          text: 'Run presets for input, layout and rendering. Release checks also compare text layout and screenshots in the editor and a packaged game.',
           href: '/docs/tools/tests',
         },
         {
@@ -273,7 +276,7 @@ export const homeCopies: Record<Locale, HomeCopy> = {
         ['Concepts', 'Widgets and canvases, screen and world space, layout, text, rendering, input.', '/docs/concepts/widgets'],
         ['The .dui language', 'Nodes, styles, components, view models, bindings, if / for, rows and timelines.', '/docs/dui/overview'],
         ['Controls', 'Buttons, lists, dialogs, tab views … and how their names map to UMG\'s.', '/docs/controls'],
-        ['Diagnostics', 'Every DUInnnn code, in seven families by pipeline stage.', '/docs/diagnostics'],
+        ['Diagnostics', 'Look up each DUInnnn code by stage, cause and fix.', '/docs/diagnostics'],
         ['Changelog', 'What changed in each version, and what to check when upgrading.', '/docs/changelog'],
       ],
     },

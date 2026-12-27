@@ -109,9 +109,9 @@ The layout split is the sharpest of these. Upstream's 2026-08-08 fix for an infi
 
 Two more structural changes: upstream's prefab asset model is gone, along with `SavePrefab`, `Apply`,
 `ClearLoadedPrefab` and *Save on Apply* — a UI tree is a class now (see [Widget Blueprints](/en/docs/concepts/widget-blueprints));
-and the automation suite is part of the plugin, where upstream had none (see [Tests](/en/docs/tools/tests)). The plugin
-ships no redirects: assets saved under the old class names are resaved once with 1.0.0, 2.1.0's redirect block
-borrowed for it; see [Migration](/en/docs/guides/migration).
+and the automation suite is part of the plugin (see [Tests](/en/docs/tools/tests)). Since 1.0.0, the plugin ships no
+redirects. Assets saved under the old class names need a one-time resave with the 2.1.0 redirect block installed
+in the project configuration. See [Migration](/en/docs/guides/migration).
 
 ## Credits and license
 

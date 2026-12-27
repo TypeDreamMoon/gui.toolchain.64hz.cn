@@ -3,29 +3,32 @@ title: "Migrating from LGUI, LexUI or early builds"
 description: "Moving assets saved against LGUI / LexUI, a project on the early single-module 1.x builds, and C++ written against the plugin to DreamGUI — before you open the project, install, what the redirects borrowed from 2.1.0 carry, what no longer exists, behaviour to check, C++ changes, and what to do when something does not come across."
 ---
 
-1.0.0 is the first public release. The fork's development builds before it were numbered 1.x, 2.0 and 2.1 -- see the
-[CHANGELOG](https://github.com/TypeDreamMoon/DreamGUI/blob/31fe34f7716b54ef15996f0e43f1e26d230bf18a/CHANGELOG.md) -- and this guide names them that way: a 2.1 here is the development build, older than 1.0.0.
+If you already use **1.0.0**, start with the [upgrade checklist](/en/docs/guides/upgrading#from-100-to-110), then
+[check your controls and input](#from-100-to-110) below. For a new project, go to
+[Installation](/en/docs/start/installation).
 
-For five kinds of project:
+The single-module 1.x, 2.0 and 2.1 builds predate 1.0.0. Start at the first step that applies.
 
-- one on **1.0.0**, moving to what comes after it -- [From 1.0.0 to the next release](#from-100-to-the-next-release),
-  right below;
-- one on a **development build, 2.1 or 2.0** -- [From 2.1 to 1.0.0](#from-21-to-100), and from 2.0
-  [From 2.0 to 2.1](#from-20-to-21) before it;
-- one with **assets saved against LGUI or LexUI** — the upstream this fork started from;
-- one on an **early build of this fork** (the single-module 1.x builds, not 1.0.0) — before the module split, the
-  input rework and the renderer rework;
-- one with **C++ of its own against the plugin** — subclasses, custom visuals, a viewport client of its own.
+1. For LGUI, LexUI or the early 1.x builds, read [Before you open the project](#1-before-you-open-the-project).
+   The numbered sections cover redirects, assets and [custom C++](#6-c-of-your-own).
+2. For a 2.0 development build, follow [From 2.0 to 2.1](#from-20-to-21).
+3. For a 2.1 development build, follow [From 2.1 to 1.0.0](#from-21-to-100). Resave assets that still use an
+   old class name with the temporary redirects in place.
+4. Continue with the 1.1.0 changes below. See the [changelog](/en/docs/changelog) for the full history.
 
-The numbered sections are the move to the 2.0 line from LGUI, LexUI or the 1.x builds; a project making it reads
-[From 2.0 to 2.1](#from-20-to-21) and [From 2.1 to 1.0.0](#from-21-to-100) afterwards. Everything here is about keeping what you have. What the plugin is and how to start from
-nothing is in the [README](https://github.com/TypeDreamMoon/DreamGUI/blob/31fe34f7716b54ef15996f0e43f1e26d230bf18a/README.md); what each version added is in the [CHANGELOG](https://github.com/TypeDreamMoon/DreamGUI/blob/31fe34f7716b54ef15996f0e43f1e26d230bf18a/CHANGELOG.md).
+## From 1.0.0 to 1.1.0
 
-## From 1.0.0 to the next release
+### Review bindings and row assignments [#from-100-to-the-next-release]
 
-For a project on 1.0.0. Nothing was renamed, and nothing has to be done before opening the project. Several controls take
-input the way UMG's do now, a split screen lays its players' screens out as UMG does, menus and dropdown lists let a press
-outside them through, and a screen built around the old way will feel different:
+Assets saved with 1.0.0 can open directly. After rebuilding the plugin and recompiling affected Blueprints,
+check that C++ setters broadcast FieldNotify changes. In the
+[upgrade guide](/en/docs/guides/upgrading#from-100-to-110) you can also check scripts, property tweens and text settings.
+
+Large jumps in fixed-size recycling views skip assignments for rows that never enter the viewport. If those
+assignments have side effects, move them out of the row callback or use `DreamGUI.Scroll.SkipUnseenLines 0`.
+Looping views still step through every line.
+
+### Test controls and input on each device
 
 - **A list, tile or tree view in Multi mode chooses rows as SListView does.** A plain click selected the row and kept
   every row already chosen, and a second click took it away; now a plain click chooses that row alone. Ctrl+click (Cmd on
@@ -181,7 +184,7 @@ below say what the redirects cover.
 
 For a project already on 2.0. Nothing was renamed, so no redirect is needed and nothing has to be done before opening
 the project; what follows is what can look or behave differently afterwards, and what C++ of your own has to change. The
-[CHANGELOG](https://github.com/TypeDreamMoon/DreamGUI/blob/31fe34f7716b54ef15996f0e43f1e26d230bf18a/CHANGELOG.md) lists what is new.
+[CHANGELOG](https://github.com/TypeDreamMoon/DreamGUI/blob/429c4a37a0c21cbfcb19caeccb7b127a6a50a01b/CHANGELOG.md) lists what is new.
 
 ### Before you upgrade
 
@@ -520,11 +523,11 @@ holds a packaged game's text to the same build run on uncooked content (`Tools/T
 Clone into the project's `Plugins/` directory, regenerate project files, build:
 
 ```bash
-git clone https://github.com/TypeDreamMoon/DreamGUI.git Plugins/DreamGUI
+git clone --branch v1.1.0 https://github.com/TypeDreamMoon/DreamGUI.git Plugins/DreamGUI
 ```
 
-The plugin needs `EnhancedInput`, which it enables itself. Nothing else is required of the project: no engine
-source build, no private engine headers, no settings to copy.
+The plugin enables `EnhancedInput`, `Niagara` and `SQLiteCore`. `DreamLoc` is optional.
+See [Installation](/en/docs/start/installation) for the engine requirements and input settings.
 
 ## 3. What the redirects carry
 
@@ -618,7 +621,7 @@ report.
 `DreamGUIRenderer` (drawing, effects' render proxies), `DreamGUI` (widgets, visuals, canvases), `DreamGUIInput`
 (event systems, raycasters, navigation, the viewport client), `DreamGUIControls` (the `Dream*` controls and the
 `UI*` behaviours), `DreamGUIExtensions` (lines, rings, effects, render-target helpers). The README's
-[module table](https://github.com/TypeDreamMoon/DreamGUI/blob/31fe34f7716b54ef15996f0e43f1e26d230bf18a/README.md#modules) says what is where.
+[module table](https://github.com/TypeDreamMoon/DreamGUI/blob/429c4a37a0c21cbfcb19caeccb7b127a6a50a01b/README.md#modules) says what is where.
 
 **Includes.** Every header kept its path except those in the README's
 [include table](https://gui.toolchain.64hz.cn/en/docs/guides/migration).

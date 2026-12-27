@@ -236,8 +236,8 @@ only undoable half. The designer itself is described in [Designer](/en/docs/tool
 **Note:**
 
   The prefab asset model this plugin forked from is gone, along with `SavePrefab`, `Apply`, `ClearLoadedPrefab` and
-  *Save on Apply*. The plugin ships no redirects: assets saved against the old class names are resaved once with
-  1.0.0, 2.1.0's redirect block borrowed for it; see [Migration](/en/docs/guides/migration).
+  *Save on Apply*. Since 1.0.0, DreamGUI ships no redirects. Before opening assets saved under the old class
+  names, install the temporary 2.1.0 redirects and follow the [resave steps](/en/docs/guides/migration).
 
 ## `.dui`: a Blueprint's source file
 

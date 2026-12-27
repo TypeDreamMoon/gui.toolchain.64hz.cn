@@ -24,12 +24,13 @@ own whose names deliberately follow UMG's, and where a name could not be kept th
 
 | | |
 | --- | --- |
-| Plugin version | `1.0.0`, the first public release (the development builds before it were numbered 1.x, 2.0 and 2.1; see the [changelog](/en/docs/changelog)) |
-| Engine | Unreal Engine `5.8`, a source build or an Epic launcher install; the source also compiles on `5.5` and `5.6` (see [Platforms](/en/docs/guides/platforms#engine-versions)) |
-| Platform | Win64, with the whole automation suite; Android arm64 has had one handset smoke test (see [Platforms](/en/docs/guides/platforms)) |
-| Runtime modules | `DreamGUIRenderer`, `DreamGUI`, `DreamGUIInput`, `DreamGUIControls`, `DreamGUIExtensions`, `DreamGUISamples`, `DreamTween` |
-| Editor-side modules | `DreamGUIEditor`, `DreamGUIK2Nodes` (`UncookedOnly`), `DreamGUITests` (`Editor`) |
-| Plugin dependency | `EnhancedInput` (the plugin enables it itself) |
+| Plugin version | `1.1.0` · [Release notes](/en/docs/plugin/changelog/1.1.0) · [Upgrade from 1.0.0](/en/docs/guides/upgrading) |
+| Engine | Unreal Engine `5.8`, from source or the Epic Games Launcher. See [Engine versions](/en/docs/guides/platforms#engine-versions) for earlier compile checks. |
+| Platform | Win64 for automation and release checks. See [Platforms](/en/docs/guides/platforms) for previous Android handset and Quest 3 tests. |
+| Runtime modules | `DreamGUIRenderer`, `DreamGUI`, `DreamGUIInput`, `DreamGUIControls`, `DreamGUIExtensions` and `DreamGUISamples` load at `PostConfigInit`. `DreamTween`, `DreamGUIXR` and `DreamGUINiagara` load at `Default`. |
+| `UncookedOnly` modules | `DreamGUIEditor` and `DreamGUIK2Nodes` load at `PreDefault`. `DreamGUIPsd` and `DreamGUINiagaraEditor` load at `Default`. |
+| Editor module | `DreamGUITests` loads at `PostEngineInit`. |
+| Plugin dependencies | The descriptor enables `EnhancedInput`, `Niagara` and `SQLiteCore`. `DreamLoc` is optional. |
 | Source files | `.dui`, under a project's or a plugin's `DreamSource/UI/` folder (an older project's `DUI/` is still read) |
 | Project settings | *Project Settings ▸ Plugins ▸ Dream GUI* and *Project Settings ▸ Plugins ▸ DreamUI* |
 | License | MIT |
@@ -72,12 +73,13 @@ the viewport or drag into a level — step by step in [Your first screen](/en/do
   - [DreamGUI Profiler](/en/docs/plugin/tools/profiler-panel) — Record an interaction and inspect individual frames.
   - [Visual states](/en/docs/plugin/language/visual-states) and [Motion](/en/docs/plugin/concepts/motion) let a component respond to data and move between layouts.
   - [Component Studio](/en/docs/plugin/tools/component-studio) previews and compares two instances. [Runtime Inspector](/en/docs/plugin/tools/runtime-inspector) follows live input and binding updates.
+  - [XR panels](/en/docs/plugin/guides/xr-panels) — Mount a panel on a wrist or in space and interact by ray, touch or gaze.
   - [Smart World](/en/docs/plugin/guides/smart-world) adapts large sets of markers to distance and interaction.
   - [Design import](/en/docs/plugin/tools/design-import) brings in Figma and PSD sources. [Multilingual text](/en/docs/plugin/guides/text-production) checks labels and prepares glyph packs.
   - [Tools](/en/docs/tools/designer) — The designer, the VS Code extension, debugging commands, the test suite, benchmarks, scripting, AI agents and the DreamMCP endpoint.
-  - [Migration and upgrades](/en/docs/guides/migration) — Coming from LGUI, LexUI or an early build, and upgrading between development builds.
+  - [Migration](/en/docs/guides/migration) covers legacy assets. [Upgrading](/en/docs/guides/upgrading) covers changes since 1.0.0 and the older development builds.
   - [Networking and multiplayer](/en/docs/plugin/guides/networking) — UI only where a local player sees it: dedicated and listen servers, the play-in-editor net modes, the warning a server world gives.
-- [Packaging and platforms](/en/docs/guides/fonts-and-packaging) — Shipping fonts, colour emoji and ICU data with a game; which platforms have actually run.
+  - [Packaging and platforms](/en/docs/guides/fonts-and-packaging) — Shipping fonts, colour emoji and ICU data with a game; which platforms have actually run.
   - [Importing layered documents](/en/docs/plugin/guides/layered-document-import) — A .psd or .psb as a DreamUI widget: what each layer becomes, naming conventions, fonts, importing again.
   - [Common pitfalls](/en/docs/plugin/guides/pitfalls) — Things that look like bugs and are not: tweens on one property, angle conventions, raycast targets, style overrides, fonts, effects inside groups, and where UMG's names differ.
   - [Property meta tags](/en/docs/plugin/guides/property-meta) — The `DreamGUI_` tags that place a property in the details panels, hide it or pick its control; how an extension's classes use them.

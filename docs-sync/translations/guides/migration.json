@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "status": "current",
-  "sourceHash": "e2edb0edc3c134f6627ae949b9288ec5243d149b5b5dde24e746771d8ecb1011",
-  "sourceRevision": "31fe34f7716b54ef15996f0e43f1e26d230bf18a",
+  "status": "outdated",
+  "sourceHash": null,
+  "sourceRevision": "429c4a37a0c21cbfcb19caeccb7b127a6a50a01b",
   "sources": [
     {
       "path": "Docs/guides/migration.md",
@@ -12,5 +12,5 @@
     }
   ],
   "translationFile": "content/docs/guides/migration.md",
-  "translationHash": "2b7329d50aed22f4e4e7746eb07b2b6c62c402ada6520188baf1b99c0d39b514"
+  "translationHash": "66da007294fa239f0269fabbe34666f2781a6efb626a190e962719363fb3ca67"
 }

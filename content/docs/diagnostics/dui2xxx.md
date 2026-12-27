@@ -146,3 +146,9 @@ description: "记号拼不成语法。"
 `MalformedTag`
 
 无法解析的 `@tag` 行：`@tag` 之后没有任何内容，或是一个数字或一个字符串，两个名称之间没有逗号，或末尾有逗号。还包括位于 `style` 中的 `@tag` 行，或直接位于 `for` / `each` 主体中。
+
+## DUI2025
+
+`MalformedVisualState`
+
+`states` 声明、覆盖、转换或事件触发器不完整。

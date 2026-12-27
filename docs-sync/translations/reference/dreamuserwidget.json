@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "status": "outdated",
-  "sourceHash": null,
+  "status": "current",
+  "sourceHash": "8b194bf1b5dc8dc7e837dadf05142bdfaef5b450c7fac75d34aaa332e3a294bb",
   "sourceRevision": "db6034b5cda35caffee5b269d97e217752f05f4a",
   "sources": [
     {
       "path": "Docs/Reference/DreamUserWidget.md",
-      "alignedRevision": "821d72037ead",
-      "alignedPage": "27d17fb4e713",
-      "translationHash": "d1ac333c8f7bc3c6c903c9853e724bef9b05d814bbba447655abca2a5164eaf7"
+      "alignedRevision": "db6034b5cda3",
+      "alignedPage": "f0c8a9c01eb6",
+      "translationHash": "3cbdba5e1453edec889cbfbde4f6ba630e830c06f6024a023d793929db7940b3"
     }
   ],
   "translationFile": "content/docs/reference/dreamuserwidget.md",
-  "translationHash": "df463656d7dcacf29fe46db1804fab219ffd096d9d68899212f01af253be3a0e"
+  "translationHash": "0660ca4facc1e8d93684c6025f678a8f3d217ff057211ab8caa776a9b71319d4"
 }

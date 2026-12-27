@@ -169,9 +169,13 @@ description: "`.dui` 语言"
 
 [阅读本节](/docs/dui/write-back#where-the-text-lives-udreamuidocument)。
 
+## 视觉状态 [#visual-states]
+
+[构建状态组并预览过渡](/docs/plugin/language/visual-states)。
+
 ## 诊断 [#diagnostics]
 
-[阅读本节](https://github.com/TypeDreamMoon/DreamGUI/blob/db6034b5cda35caffee5b269d97e217752f05f4a/Docs/zh-CN/diagnostics/codes.md#diagnostics)。
+[阅读本节](https://github.com/TypeDreamMoon/DreamGUI/blob/696d8de685d35fe5afd204e361bcea7af3fddcee/Docs/zh-CN/diagnostics/codes.md#diagnostics)。
 
 ## 完整示例 [#a-worked-example]
 

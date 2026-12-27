@@ -9,7 +9,11 @@ description: "对照 UMG 设计器重建的 DreamUI Designer：按矩形拾取�
 
   **设计器是被测试验证过的，不是被眼睛验证过的。** 它的手势有自动化测试（`Designer` 预设）覆盖，但没有人手动走过每一处角落。预计会有粗糙的地方，遇到了请报告。
 
+对于关卡内摆放，选择一个关卡 Actor 并打开 [DreamGUI 3D Designer](/docs/plugin/tools/spatial-designer)。它会编辑该 Actor 上的区域变换，并可以打开此控件设计器来更改内容。
+
 ## 画布上的手势 [#gestures-on-the-canvas]
+
+在透视视图中，拖动旋转环可在所选控件的局部平面内旋转它。每次完成的变换都是单个撤销步骤，包括编辑器在通知期间限制重绘时的情况。
 
 设计器是对照 UMG 的 widget 设计器审过一遍的。相对上游新增的有：
 

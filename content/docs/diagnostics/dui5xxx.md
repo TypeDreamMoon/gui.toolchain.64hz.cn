@@ -152,3 +152,15 @@ description: "反射拒绝了写入，或者目标对象不存在。"
 `RouteOperatorMismatch`
 
 单播委托上的 `+=`，或者多播事件上的 `=`。
+
+## DUI5026
+
+`InvalidVisualState`
+
+视觉状态组的目标、绑定、转换或事件无效，或者两个写入者声明写入同一属性。
+
+## DUI5027
+
+`VisualStateTimelineOverlap`
+
+时间轴和视觉状态可以写入同一控件属性。请分开播放它们，或使用不同的目标。一条警告。

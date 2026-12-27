@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "status": "outdated",
-  "sourceHash": null,
+  "status": "current",
+  "sourceHash": "5a05a6590b00892443da793edd4549dd05e4588682baa8bb9931339cf2c9211a",
   "sourceRevision": "db6034b5cda35caffee5b269d97e217752f05f4a",
   "sources": [
     {
       "path": "Docs/concepts/canvas.md",
-      "alignedRevision": "448a710f6838",
-      "alignedPage": "40987417fe63",
-      "translationHash": "0a8991eb0e298a67e0b0467b32a98806fa9606903c0179c15bb063772ec2c381"
+      "alignedRevision": "db6034b5cda3",
+      "alignedPage": "a6d04cab1354",
+      "translationHash": "e788f3867845d29de57c3d6ee505775337ede47478dd704490175917c9c0bf1d"
     }
   ],
   "translationFile": "content/docs/concepts/canvas.md",
-  "translationHash": "bf494301e48f51097194fdf9a3f384950d337ddb96d313fe923ef21aa4435651"
+  "translationHash": "9c3d76a142f01c02aaaceebdec9f4d6256a9670983ca08e4e8513f2f6c2c0562"
 }

@@ -62,7 +62,10 @@ description: "DreamGUI 参考"
 
 ## 函数库 [#function-libraries]
 
+- [UDreamGlyphLibrary](/docs/plugin/reference/dreamglyphlibrary)
 - [UDreamLyricsLibrary](/docs/reference/dreamlyricslibrary)
+- [UDreamSpatialAnchorLibrary](/docs/plugin/reference/dreamspatialanchorlibrary)
+- [UDreamSpatialLayoutLibrary](/docs/plugin/reference/dreamspatiallayoutlibrary)
 - [UDreamTextPaintLibrary](/docs/reference/dreamtextpaintlibrary)
 - [UDreamUIAnimationLibrary](/docs/reference/dreamuianimationlibrary)
 - [UDreamUIBPLibrary](/docs/reference/dreamuibplibrary)

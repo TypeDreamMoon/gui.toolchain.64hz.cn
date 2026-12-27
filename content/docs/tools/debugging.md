@@ -5,6 +5,10 @@ description: "不开调试器就能看到 DreamGUI 画了什么、代价是多�
 
 两个问题——"它画了什么"和"它花了多少"——都能不用调试器回答。
 
+## 排查单个慢帧 [#investigate-a-single-slow-frame]
+
+打开 [Window → DreamGUI Profiler](/docs/plugin/tools/profiler-panel)，选择世界并录制该交互。将冻结阈值设置为你的帧预算，然后检查受影响的画布，并追踪某个控件到它的失效与绘制批次。[录制器指南](/docs/plugin/tools/profiler) 涵盖了控制台、C++ 和 JSON。GPU 值涵盖整个应用程序。空间热力图使用所选画布上的控件边界。
+
 ## 它画了什么：DreamUI.Capture [#what-it-drew-dreamuicapture]
 
 ```text

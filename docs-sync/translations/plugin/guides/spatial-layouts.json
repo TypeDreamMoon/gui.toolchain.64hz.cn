@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "b7e366456ebdaa9d13d5743b4e4c2799b05f63a79711b6b5bc8a76a7ace6bf47",
+  "sourceRevision": "db6034b5cda35caffee5b269d97e217752f05f4a",
+  "sources": [
+    {
+      "path": "Docs/guides/spatial-layouts.md",
+      "alignedRevision": "db6034b5cda3",
+      "alignedPage": "b42b783d1743",
+      "translationHash": "995d7883fe58a31c4d971d55547ca122c6cb5e6ad5a83e35f3b60da7ee40d23d"
+    }
+  ],
+  "translationFile": "content/docs/plugin/guides/spatial-layouts.md",
+  "translationHash": "293d0e57077e674df1f9f4c5615f81c992f6d6ac56525ef3b019f0ab7aae870d"
+}

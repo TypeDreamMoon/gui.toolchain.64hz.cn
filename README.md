@@ -1,9 +1,14 @@
 # gui.toolchain.64hz.cn — the DreamGUI documentation site
 
-中英文文档都在插件仓库维护。AI 配置留在本站，翻译 PR 开到插件仓库，人工合并后网站同步发布；见 [DOCS_SYNC.md](DOCS_SYNC.md)。
+中英文手册和翻译流程都在 [DreamGUI 插件仓库](https://github.com/TypeDreamMoon/DreamGUI) 维护。本站同步已合并的文档并部署，详见 [DOCS_SYNC.md](DOCS_SYNC.md)。
+首页版本号取自英文更新日志里第一个正式版标题。版本对应的发行说明尚未同步到当前语言时，链接指向该语言的更新日志。
 
 The manual for [DreamGUI](https://github.com/TypeDreamMoon/DreamGUI): a 3D UI system for Unreal Engine 5.8.
 Chinese is the default locale, English lives under `/en`.
+
+The homepage reads the first stable version heading from the English changelog. Each locale links to its own
+release notes when available and to its changelog while the translation is pending. Keep the version heading
+in the form `## major.minor.patch` and put the newest public release first.
 
 Built on the same stack as its sister sites [shader.toolchain.64hz.cn](https://shader.toolchain.64hz.cn)
 (DreamShader) and [fx.toolchain.64hz.cn](https://fx.toolchain.64hz.cn) (DreamFX): Next.js + fumadocs, a

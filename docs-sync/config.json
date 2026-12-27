@@ -12,9 +12,7 @@
           "path": "Docs/changelog/index.md"
         }
       ],
-      "format": "md",
-      "title": "Changelog",
-      "description": "What changed in each DreamGUI version — what is on main and not yet released, 1.0.0, the first public release, and back through the 2.1.0 and 2.0.0 development builds."
+      "format": "md"
     },
     {
       "id": "concepts/animation",
@@ -506,9 +504,7 @@
           "path": "Docs/guides/platforms.md"
         }
       ],
-      "format": "md",
-      "title": "Platforms and status",
-      "description": "What is claimed and what has been run, listed apart — Win64 is the only platform built and run; the release gate, what mobile and dedicated servers actually amount to, test coverage and the known gaps."
+      "format": "md"
     },
     {
       "id": "guides/upgrading",
@@ -517,9 +513,7 @@
           "path": "Docs/guides/upgrading.md"
         }
       ],
-      "format": "md",
-      "title": "Upgrading from the development builds",
-      "description": "What to know when a project on the 2.1 or 2.0 development build moves to 1.0.0 — what can look different, which defaults moved, which switches put the old behaviour back, and what your own C++ has to change; and what to watch for when following main past 1.0.0."
+      "format": "md"
     },
     {
       "id": "index",
@@ -1584,9 +1578,7 @@
           "path": "Docs/tools/tests.md"
         }
       ],
-      "format": "md",
-      "title": "The automation suite",
-      "description": "The plugin's own automation suite (more than 2400 tests in a full run), Invoke-DreamGUITests.ps1 and its presets, the static checks and their rules, the test host project, and the packaged text smoke test of the release gate."
+      "format": "md"
     },
     {
       "id": "tools/vscode",

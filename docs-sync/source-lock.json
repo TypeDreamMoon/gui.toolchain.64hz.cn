@@ -1,9 +1,9 @@
 {
   "version": 1,
   "repository": "TypeDreamMoon/DreamGUI",
-  "revision": "2d9beee5dccf36d66170d800ada37f34d9a760b0",
+  "revision": "820ae0020f7abd7efcb7e0c1344edc099098db62",
   "workingTree": false,
-  "translationSnapshotHash": "764129d29e4651f4630f340d95c74e44c849aeaa05e1aaac7fb0b4f652efcbb7",
+  "translationSnapshotHash": "17b92d02f6aee0eb5ebd585b51ec971d024ed049b5bb0d8c684de8f0a9c88842",
   "pages": {
     "index": {
       "hash": "e74b5ef1ad2387b4afe0644e99fa037bc00f451f476400386c39668fe019ef9b",
@@ -3031,14 +3031,14 @@
         "status": "current",
         "output": "content/docs/contributing/index.md",
         "record": "docs-sync/translations/contributing/index.json",
-        "outputHash": "baaac747c86152e70ee3b71844111a6665d02b3476b3b2aaae2c265d44b28fb3",
-        "bodyHash": "19b0cc67385e9c81b7dad897376b8222c18ea23b1d05628cfff836d4ecd7c029"
+        "outputHash": "e0e7dfaceb28a8df8cb6554e382e33cb3696e3eb7edac25eb2e4613184956716",
+        "bodyHash": "fcd441f4eac0c6c8c52cc2a428c2ece30736c92e2351ad489d6fe2aedd02fb49"
       }
     }
   },
   "published": {
     "public/diagnostics.json": "2d249cdc03b8c532c57a8d9f25c9951fd9dacf66b25591fd99d6458185384a9f",
-    "public/llms-full.txt": "5f6887ce6885839011364bd9499e18986b2658e8252186541703fa44ae5137c8",
+    "public/llms-full.txt": "55f27a9efed3fbc14240928f0475a65d3e89a58a76d299b85e1551eb25c954af",
     "public/llms.txt": "f40fce32049abe9111931d4aaa107991931c589dcf6c3e29070945593f456121"
   }
 }

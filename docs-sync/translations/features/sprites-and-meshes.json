@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "6c7826054a091a9e37ecf5a2ba95a08a4c8dd556ffc23355f2571c8b81c33a20",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/features/sprites-and-meshes.md",
+      "alignedRevision": "0a4f0353eda7",
+      "alignedPage": "af166d3900a8",
+      "translationHash": "2beff823bed8c62257fe42781ef663471f5f008a98f1cec8468440668de01c13"
+    }
+  ],
+  "translationFile": "content/docs/features/sprites-and-meshes.md",
+  "translationHash": "49caa39677c37a93278e3bb5e57cf057febc65f0b87a496256985a4fd5069be1"
+}

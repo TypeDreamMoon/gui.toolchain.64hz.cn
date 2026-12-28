@@ -3,15 +3,15 @@
   "pages": [
     "index",
     "start",
-    "concepts",
-    "dui",
-    "controls",
+    "authoring",
+    "features",
+    "spatial",
     "tools",
-    "guides",
-    "diagnostics",
-    "reference",
+    "troubleshooting",
+    "upgrade",
     "changelog",
-    "contributing",
-    "plugin"
+    "reference",
+    "diagnostics",
+    "contributing"
   ]
 }

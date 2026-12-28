@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "2505c832946a4c713a634515ccdfd6a233f71fb2699992a6390a952fe32cba86",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/changelog/release-1-1-0.md",
+      "alignedRevision": "0a4f0353eda7",
+      "alignedPage": "c75bec9151fb",
+      "translationHash": "6558091db0a8d99144699d992347a39270c43fedc388554cda2a414e16778ce6"
+    }
+  ],
+  "translationFile": "content/docs/changelog/release-1-1-0.md",
+  "translationHash": "5f3b67524913a32b5ca6efc1276cd1959e61192ff60b313b853a303c82564aa1"
+}

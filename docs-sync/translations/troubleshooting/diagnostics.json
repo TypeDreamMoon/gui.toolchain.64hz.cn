@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "d6e61ad3ba965145a04155b6dfcf3c73ecb56b7694ca5c70445a3232d0a0bdf2",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/troubleshooting/diagnostics.md",
+      "alignedRevision": "0a4f0353eda7",
+      "alignedPage": "b9b6b3c7c280",
+      "translationHash": "fa37c4a2207492081fa4330611358ee1e3d78dc4d0ba4cc44ef92199217cc708"
+    }
+  ],
+  "translationFile": "content/docs/troubleshooting/diagnostics.md",
+  "translationHash": "2a0450531f8d795a3f9f62e5609eae443f68f5d9ef5b77a189f43da6d36a075a"
+}

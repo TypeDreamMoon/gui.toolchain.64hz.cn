@@ -34,6 +34,7 @@ export default defineConfig({
         'ts',
         'tsx',
         'js',
+        'xml',
         'yaml',
         'csharp',
       ],

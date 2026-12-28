@@ -3,7 +3,7 @@ title: "贡献"
 description: "如何报告问题、提出更改并让拉取请求获得合并——问题表单与环境命令、仓库布局、在宿主项目中构建、Quick 测试门禁、随更改需要更新的内容、文档与翻译流程，以及 AI 辅助贡献。"
 ---
 
-DreamGUI 在 [GitHub](https://github.com/TypeDreamMoon/DreamGUI) 上接收缺陷报告、提案、文档修复和拉取请求。本页是总览。拉取请求必须遵守的检查清单是仓库中的 [CONTRIBUTING.md](https://github.com/TypeDreamMoon/DreamGUI/blob/0a4f0353eda718009fe954c4da4893b7229d99cc/CONTRIBUTING.md)。AI 代理从 [AGENTS.md](https://github.com/TypeDreamMoon/DreamGUI/blob/0a4f0353eda718009fe954c4da4893b7229d99cc/AGENTS.md) 开始。
+DreamGUI 在 [GitHub](https://github.com/TypeDreamMoon/DreamGUI) 上接收缺陷报告、提案、文档修复和拉取请求。本页是总览。拉取请求必须遵守的检查清单是仓库中的 [CONTRIBUTING.md](https://github.com/TypeDreamMoon/DreamGUI/blob/c47c1077044119b81338ae3205e7d43c4a8f5bc1/CONTRIBUTING.md)。AI 代理从 [AGENTS.md](https://github.com/TypeDreamMoon/DreamGUI/blob/c47c1077044119b81338ae3205e7d43c4a8f5bc1/AGENTS.md) 开始。
 
 ## 报告问题 [#reporting-a-problem]
 
@@ -28,7 +28,7 @@ pwsh -NoProfile -File Plugins/DreamGUI/Tools/Get-DreamGUIEnvironment.ps1
 
 | 文件夹 | 内容 |
 | --- | --- |
-| `Source/` | 十三个模块：八个运行时模块、四个编辑器侧模块（`UncookedOnly`）以及测试模块（[模块层](/docs/start/project-layout#module-layers)） |
+| `Source/` | 十三个模块：八个运行时模块、四个编辑器侧模块（`UncookedOnly`）以及测试模块（[模块层](/docs/start/install)） |
 | `Shaders/`, `Config/`, `Content/`, `Resources/` | 各模块加载的内容：着色器、默认设置、字体和其他资源、图标以及 UMG 一致性表 |
 | `Docs/` | 本手册。英文是源文；`Docs/zh-CN/` 是其翻译 |
 | `Tools/Tests/` | 测试运行器、其预设以及静态检查 |
@@ -36,11 +36,11 @@ pwsh -NoProfile -File Plugins/DreamGUI/Tools/Get-DreamGUIEnvironment.ps1
 | `DLoc/` | 编辑器 UI 的翻译，由 DreamLoc 维护 |
 | `ThirdParty/` | msdfgen，以单文件副本提交，因此直接克隆即可构建 |
 
-完整布局见[插件文件夹中的内容](/docs/start/project-layout#what-is-in-the-plugin-folder)。
+完整布局见[插件文件夹中的内容](/docs/start/install)。
 
 ## 构建 [#building]
 
-你需要 Unreal Engine 5.8（源码版或启动器版）、PowerShell 7.2 或更高版本、Python 3.8 或更高版本以及 git。Win64 是该套件唯一运行的平台。请在将检出内容作为 `Plugins/DreamGUI` 的项目中构建；[测试宿主](/docs/tools/tests#the-test-host) 是一个最小项目，其中插件是你的克隆的 git 工作树：
+你需要 Unreal Engine 5.8（源码版或启动器版）、PowerShell 7.2 或更高版本、Python 3.8 或更高版本以及 git。Win64 是该套件唯一运行的平台。请在将检出内容作为 `Plugins/DreamGUI` 的项目中构建；[测试宿主](/docs/tools/automation-tests) 是一个最小项目，其中插件是你的克隆的 git 工作树：
 
 ```text
 pwsh -NoProfile -File Tools/TestHost/New-DreamGUITestHost.ps1 -Root <host folder> -RepoPath <your clone> -Branch <your branch> -Detach -EngineRoot <engine root>
@@ -56,7 +56,7 @@ pwsh -NoProfile -File Tools/TestHost/New-DreamGUITestHost.ps1 -Root <host folder
 pwsh -NoProfile -File Tools/Tests/Invoke-DreamGUITests.ps1 -Project "<Project>/<Project>.uproject" -Engine "<engine root>"
 ```
 
-它会运行静态检查、构建、检查模块清单，并在无人值守的编辑器中运行无头测试套件。请先关闭该项目的所有编辑器。退出码 `0` 为绿色，`1` 为红色，`2` 表示无法判定本次运行。它会打印一行以 `RESULT` 开头的内容：将该行粘贴到拉取请求中。其他预设（用于像素测试的 `Rhi`、`Designer`、`Pie`、`All`）、报告、已知问题以及静态检查规则见[自动化测试套件](/docs/tools/tests)。`python Tools/Tests/static_checks.py` 仅运行静态检查，不需要引擎。
+它会运行静态检查、构建、检查模块清单，并在无人值守的编辑器中运行无头测试套件。请先关闭该项目的所有编辑器。退出码 `0` 为绿色，`1` 为红色，`2` 表示无法判定本次运行。它会打印一行以 `RESULT` 开头的内容：将该行粘贴到拉取请求中。其他预设（用于像素测试的 `Rhi`、`Designer`、`Pie`、`All`）、报告、已知问题以及静态检查规则见[自动化测试套件](/docs/tools/automation-tests)。`python Tools/Tests/static_checks.py` 仅运行静态检查，不需要引擎。
 
 ## 更改时需要更新的内容 [#what-to-update-with-a-change]
 
@@ -66,7 +66,7 @@ pwsh -NoProfile -File Tools/Tests/Invoke-DreamGUITests.ps1 -Project "<Project>/<
 - 反射类型发生更改：使用 `DreamGUIReferenceDocs` commandlet 重新生成[类参考](/docs/reference)。绝不手动编辑它。
 - 新增或移动的运行时文件：它在 `Tools/Tests/module-owners.csv` 中的行。
 - 新增测试：采用 `DreamGUI.<Area>.<Sentence>` 形式的名称，并提高 `Tools/Tests/presets.json` 中预设的下限。
-- 新增属性元标签：使用 `DreamGUI_` 前缀（[属性元标签](/docs/plugin/guides/property-meta)）。
+- 新增属性元标签：使用 `DreamGUI_` 前缀（[属性元标签](/docs/tools/property-meta)）。
 
 ## 文档与翻译 [#docs-and-translations]
 
@@ -74,8 +74,8 @@ pwsh -NoProfile -File Tools/Tests/Invoke-DreamGUITests.ps1 -Project "<Project>/<
 
 ## AI 辅助贡献 [#ai-assisted-contributions]
 
-欢迎按与其他贡献相同的条件提交。请在拉取请求中注明工具和模型，粘贴测试运行中 `RESULT` 那一行，并在提交前审查每一行：打开拉取请求的人对其负责。没有测试证据的批量 AI 生成拉取请求会被关闭。[与 AI 代理协作](/docs/tools/ai-agents) 说明了代理需要处理的内容。
+欢迎按与其他贡献相同的条件提交。请在拉取请求中注明工具和模型，粘贴测试运行中 `RESULT` 那一行，并在提交前审查每一行：打开拉取请求的人对其负责。没有测试证据的批量 AI 生成拉取请求会被关闭。[与 AI 代理协作](/docs/tools/mcp-scripting#ai-agents) 说明了代理需要处理的内容。
 
 ## 许可与行为准则 [#license-and-conduct]
 
-贡献内容按插件的 [MIT 许可证](https://github.com/TypeDreamMoon/DreamGUI/blob/0a4f0353eda718009fe954c4da4893b7229d99cc/LICENSE) 授权；没有 CLA。[行为准则](https://github.com/TypeDreamMoon/.github/blob/main/CODE_OF_CONDUCT.md)与[安全策略](https://github.com/TypeDreamMoon/.github/blob/main/SECURITY.md)适用于本项目的每一个仓库。
+贡献内容按插件的 [MIT 许可证](https://github.com/TypeDreamMoon/DreamGUI/blob/c47c1077044119b81338ae3205e7d43c4a8f5bc1/LICENSE) 授权；没有 CLA。[行为准则](https://github.com/TypeDreamMoon/.github/blob/main/CODE_OF_CONDUCT.md)与[安全策略](https://github.com/TypeDreamMoon/.github/blob/main/SECURITY.md)适用于本项目的每一个仓库。

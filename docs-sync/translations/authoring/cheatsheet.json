@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "cf02dbd3e6c2683cc6638e2a35de0bd9abcad02178c114e1c08637725073fe1e",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/authoring/cheatsheet.md",
+      "alignedRevision": "0a4f0353eda7",
+      "alignedPage": "1850bcbfcb67",
+      "translationHash": "aa1276dbc412df455a5b963444cc8c3517c9b95fe301ea51b411b268028dc5bd"
+    }
+  ],
+  "translationFile": "content/docs/authoring/cheatsheet.md",
+  "translationHash": "875421124a2fea1749428b7d136a272506bfc1a4d5abbb150fc8c2db049244a3"
+}

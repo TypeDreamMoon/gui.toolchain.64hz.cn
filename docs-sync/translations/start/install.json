@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "326f88d63d1f03277bc43805b82c098c84ba0217ea1a2bdc50e6aedc0dfc8f99",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/start/install.md",
+      "alignedRevision": "0a4f0353eda7",
+      "alignedPage": "79c672afbfe5",
+      "translationHash": "5c2682c161f1f1aad945cb7f864143b1277e87604728b61797d673e4b0ab0148"
+    }
+  ],
+  "translationFile": "content/docs/start/install.md",
+  "translationHash": "12566f6114376c48458375104c07053724ad3d17e50acdb9eb2125a4ff94d984"
+}

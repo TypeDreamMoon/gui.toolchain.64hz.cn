@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "650a78f41fa6910d156da71ccd2a425cd3039b300132f79a2e0b3734484911de",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/authoring/dui.md",
+      "alignedRevision": "0a4f0353eda7",
+      "alignedPage": "2eae7bb06200",
+      "translationHash": "89df156b021312f69b84efea62bdf30948f144af1d8dbcdf05de9c4aea779a25"
+    }
+  ],
+  "translationFile": "content/docs/authoring/dui.md",
+  "translationHash": "f9271a6ad642ea9f500c30688f90a4b722002871fc05fcbe9e878a946cda3f5e"
+}

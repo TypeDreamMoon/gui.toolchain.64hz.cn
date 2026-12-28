@@ -2,7 +2,7 @@
   "version": 2,
   "status": "current",
   "sourceHash": "94f331b12b55d0d9ac6c0d4ab055460f8aa29d80833b96769d99b5e99b3a12f1",
-  "sourceRevision": "da707295f1b09e8d15c29ce996933e728fa219fc",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
   "sources": [
     {
       "path": "Docs/Reference/DreamTextInputStyle.md",

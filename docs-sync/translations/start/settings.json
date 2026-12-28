@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "dfbae8825d8e5cf356486fea2d1173c2f8df32e7062820f289eb595a572f9897",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/start/settings.md",
+      "alignedRevision": "0a4f0353eda7",
+      "alignedPage": "e8f1084b8ac0",
+      "translationHash": "b3d1d2b9b74977dd1fb77ceced2617775a718ce2b6a8e60c235772a633a4088c"
+    }
+  ],
+  "translationFile": "content/docs/start/settings.md",
+  "translationHash": "f2ef243fa24163b93e45c16e3912000187b1e96003173800862ed691a4d8c92a"
+}

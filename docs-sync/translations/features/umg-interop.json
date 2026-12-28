@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "c5a3bda1e7d3b34a345adf5ee7b061e18b7383f0dd43748f534bbf7fdf113dcc",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/features/umg-interop.md",
+      "alignedRevision": "0a4f0353eda7",
+      "alignedPage": "db397da0263d",
+      "translationHash": "632d4fa8ac9d1ce82b498900e33271935d7e7c02d8400bc4e9017325c66564bc"
+    }
+  ],
+  "translationFile": "content/docs/features/umg-interop.md",
+  "translationHash": "f264a2f878f7e5159f22c657a423790790f855aeb89772a26a695c4969f194b9"
+}

@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "7e2cd700dabad97dabae528e7afc2bcad970ac5c7cdadb77e0daae5a53f61681",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/authoring/starter-screens.md",
+      "alignedRevision": "0a4f0353eda7",
+      "alignedPage": "82835b151b24",
+      "translationHash": "17ca243daa287573e8b42bffc13712ac815a98dfe0b62f9de1fe90973ff6e7cd"
+    }
+  ],
+  "translationFile": "content/docs/authoring/starter-screens.md",
+  "translationHash": "5541f7c6a94c469836de68001c3f1659cb93ce208e6bd69ba04f4fd8ef49a58c"
+}

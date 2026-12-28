@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "fe3cfe65aae64e1833d554ffde98af27c7f28b3ae57348f76169e2daa079d4b2",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/authoring/convert-to-dui.md",
+      "alignedRevision": "0a4f0353eda7",
+      "alignedPage": "07d42a61d0ac",
+      "translationHash": "4dc84f908873c7e343f72e6551caa9c9412245f3af020d131cb3a7e6555a5235"
+    }
+  ],
+  "translationFile": "content/docs/authoring/convert-to-dui.md",
+  "translationHash": "e47a525a2833be45568d9bee47a61f2b0d24c13f5da09a010a97f81514ffdb87"
+}

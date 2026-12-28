@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "0c59087f54fb46e43bb0da9dd244bacb9b4f8cb46c4ee3f088da670da489a618",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/tools/mcp-scripting.md",
+      "alignedRevision": "0a4f0353eda7",
+      "alignedPage": "4aac9a2782a4",
+      "translationHash": "30d0427dd4243d0bd0aa401b59e66cf5b987e5afc5627967c6a5cd6dd3a81dbd"
+    }
+  ],
+  "translationFile": "content/docs/tools/mcp-scripting.md",
+  "translationHash": "436f2e9b9f825efd36633e50f80e8d676035245cd46312531a0c4f2d8e837ff6"
+}

@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "cd35e8ec2dadc4c3ae15373fed721382b77db73ee29187e15bd623e78929369d",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/Reference/DreamSpatialAnchorLibrary.md",
+      "alignedRevision": "db6034b5cda3",
+      "alignedPage": "4dd3b722e532",
+      "translationHash": "84b6fdf6bfa46d9dbb4065ee7dba3956f622ef0c7da1929e5a7058a16adc36e4"
+    }
+  ],
+  "translationFile": "content/docs/reference/dreamspatialanchorlibrary.md",
+  "translationHash": "7fc5049b5a850272b4e6b1ec745c29db50f8d34385026e47a74381124d58cf24"
+}

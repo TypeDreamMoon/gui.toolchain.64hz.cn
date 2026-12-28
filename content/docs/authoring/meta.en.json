@@ -1,0 +1,17 @@
+{
+  "title": "Authoring interfaces",
+  "pages": [
+    "dui",
+    "designer",
+    "layout",
+    "controls",
+    "styles",
+    "bindings",
+    "convert-to-dui",
+    "widget-tree",
+    "cheatsheet",
+    "presets",
+    "building-blocks",
+    "starter-screens"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "0958f17a24a928b5ff3785a996b8ae50013f25cb66cc4048f767322f9ab155a5",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/features/multiplayer.md",
+      "alignedRevision": "0a4f0353eda7",
+      "alignedPage": "92b3656895fb",
+      "translationHash": "326c290cacbe57eb4c973de911f99ca2a68a604b1a8fe6e3a51fb1084731665b"
+    }
+  ],
+  "translationFile": "content/docs/features/multiplayer.md",
+  "translationHash": "2a2b3febe511c588d7db99b109f54abf509dbb2bcae83dd4c8460fcbb8a03be4"
+}

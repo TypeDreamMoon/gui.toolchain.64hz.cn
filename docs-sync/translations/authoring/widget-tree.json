@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "46488b54db3768449e3d6570b24d8a27383d8137e2605abb1b608cd5f5589295",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/authoring/widget-tree.md",
+      "alignedRevision": "0a4f0353eda7",
+      "alignedPage": "9f0bc579c39a",
+      "translationHash": "c74ab23980d055ecc9c8e289da8701e5c3564d95af9c08dd4786b116d9a66d8d"
+    }
+  ],
+  "translationFile": "content/docs/authoring/widget-tree.md",
+  "translationHash": "39f1f62788d66698534b51d89332ab457544fc49a357b089e6811a50f72cd849"
+}

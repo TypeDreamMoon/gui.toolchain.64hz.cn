@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "67499abaeed7d6019c9ef53ff4fcf5fabc46bb4829dfa8eceba4a83c4af24b89",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/authoring/bindings.md",
+      "alignedRevision": "0a4f0353eda7",
+      "alignedPage": "424a63009cbe",
+      "translationHash": "24f0139753cf44fa7d8bd243cf7e976405e7eacda626edf88182043f37ef64d1"
+    }
+  ],
+  "translationFile": "content/docs/authoring/bindings.md",
+  "translationHash": "a325060424e64cff3bcc96c03215dfa2fffd12fb51565a692fca56cc7293b37f"
+}

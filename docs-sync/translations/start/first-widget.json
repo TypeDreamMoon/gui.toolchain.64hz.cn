@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "5aa75fe6a9ce53831d5cf5b59643c706ad1152b85eae9499540dfe0f556590ff",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/start/first-widget.md",
+      "alignedRevision": "0a4f0353eda7",
+      "alignedPage": "9ab3f1f3313e",
+      "translationHash": "a7610dc623d72fc758b4c9f7f70136f342857380f71495100bd384efe85a0c3b"
+    }
+  ],
+  "translationFile": "content/docs/start/first-widget.md",
+  "translationHash": "8410a9f7ea1a951d2e08527e9343a23cea5d6d306e031cafd1b6afab8bdae7c7"
+}

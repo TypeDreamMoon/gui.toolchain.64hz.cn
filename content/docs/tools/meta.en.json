@@ -1,13 +1,10 @@
 {
-  "title": "Tools",
+  "title": "Editor tools and engineering",
   "pages": [
-    "designer",
-    "vscode",
-    "debugging",
-    "tests",
-    "bench",
-    "scripting",
-    "ai-agents",
-    "dreammcp"
+    "editor-debugging",
+    "mcp-scripting",
+    "design-import",
+    "automation-tests",
+    "property-meta"
   ]
 }

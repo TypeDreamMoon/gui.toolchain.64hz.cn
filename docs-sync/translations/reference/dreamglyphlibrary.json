@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "fa29a09857447d917e6e52c48911810bde5b78ba16e9a08c57d492436866f08d",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/Reference/DreamGlyphLibrary.md",
+      "alignedRevision": "db6034b5cda3",
+      "alignedPage": "44070c47630b",
+      "translationHash": "492b52faa3737a3a640ff8c95e31ccf3e65b4d9dfcdf5f99f3f69601d0dea06e"
+    }
+  ],
+  "translationFile": "content/docs/reference/dreamglyphlibrary.md",
+  "translationHash": "4a37d29716fb9bb6fb7dbb1db523288d0ed94482ebc963941923573602790b7e"
+}

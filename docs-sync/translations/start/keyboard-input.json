@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "d1bb7b405e1914e2172e053730c1517afe15a6eb988ab3f3e96ea0a3fc679bae",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/start/keyboard-input.md",
+      "alignedRevision": "0a4f0353eda7",
+      "alignedPage": "8ec220aa2aa7",
+      "translationHash": "f0bd189a3097d2794424ee614264b6c1712b26f2fea04231e1cb97ea4be88165"
+    }
+  ],
+  "translationFile": "content/docs/start/keyboard-input.md",
+  "translationHash": "a2808046034619bf9c58ae9b403c774c2914ad8ef8862a05c6dce71920dd14b1"
+}

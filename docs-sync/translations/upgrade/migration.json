@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "c5686598284b4469b281a7a38ead52bbf35f1596f8f2db611386749905d121b7",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/upgrade/migration.md",
+      "alignedRevision": "0a4f0353eda7",
+      "alignedPage": "161e29636a0a",
+      "translationHash": "4d15293fab6cbfa0e72316631e95693f0be3ab12ccb0869be6a0cf79a3bff25d"
+    }
+  ],
+  "translationFile": "content/docs/upgrade/migration.md",
+  "translationHash": "dae329797cbdce47a93bb0faae0944acfde12f9b379ffb36612f5bbfad6c7bb5"
+}

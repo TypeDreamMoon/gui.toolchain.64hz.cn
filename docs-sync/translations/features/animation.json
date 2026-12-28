@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "4a51ddf954f5294205f1e29ee43017a62cf1592bb3036f15c6be2e08af0f36c2",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/features/animation.md",
+      "alignedRevision": "0a4f0353eda7",
+      "alignedPage": "6218f11348a0",
+      "translationHash": "ebf58ccff0ae959acae209dd4aa073f1c61b5cf73e7886d09d49fbc8bba8355c"
+    }
+  ],
+  "translationFile": "content/docs/features/animation.md",
+  "translationHash": "dfba382461b6ad0d99725ed1888c310dfa605a4306d4f86ea3ca21272a5da772"
+}

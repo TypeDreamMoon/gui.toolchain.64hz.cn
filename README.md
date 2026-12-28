@@ -91,8 +91,13 @@ Plus the fumadocs set: `Callout`, `Card(s)`, `Tab(s)`, `Step(s)`, `Accordion(s)`
 
 ### Links
 
-A Chinese page links `/docs/...`, an English page `/en/docs/...`. `scripts/check-links.py` reports an
-missing exported routes and anchors. Intentional links to the other locale are allowed.
+Chinese pages live under `/docs/` and English pages under `/en/docs/`. When moving a page, add its old slug and
+destination to `scripts/legacy-docs.json`. Use `index` for the manual root. Add entries with a fragment for renamed
+sections alongside the default page entry. Keep each destination on a current page to avoid chains.
+
+`npm run build` adds static redirect pages for both locales after the Next.js export. The redirects preserve
+query strings and use a same-language fallback link when JavaScript is unavailable. The link check verifies
+these entries and their destination anchors, including routes only linked by older releases.
 
 ## Updating documentation
 

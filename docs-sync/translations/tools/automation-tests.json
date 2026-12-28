@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "49e7b8f68c4e5478f3d04a232aaa6ef11f7db097f3c8e64a390c3b404c4519a8",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/tools/automation-tests.md",
+      "alignedRevision": "0a4f0353eda7",
+      "alignedPage": "96b8ba17624d",
+      "translationHash": "6a1fc3860615dc3544de6e0cc069862ccf3ed3f8f08979e17dae3922f10a0ec7"
+    }
+  ],
+  "translationFile": "content/docs/tools/automation-tests.md",
+  "translationHash": "aaf8ceb9661cbf5270cf997e9a10ba6d31fa4580b97f8232aa730acb7afd1d13"
+}

@@ -1,11 +1,10 @@
 {
-  "title": "快速上手",
+  "title": "开始使用",
   "pages": [
-    "installation",
-    "first-screen",
-    "cheatsheet",
-    "project-layout",
-    "workflow",
-    "about"
+    "install",
+    "settings",
+    "source-directory",
+    "keyboard-input",
+    "first-widget"
   ]
 }

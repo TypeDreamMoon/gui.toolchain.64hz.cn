@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "9acda7215087cb8c046722e87d7b837bfb33eb9a4a10fad2666a207b6ae3efbc",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/features/lyrics.md",
+      "alignedRevision": "0a4f0353eda7",
+      "alignedPage": "c201dc7d5b99",
+      "translationHash": "a7530e9fae156bd355c75a65ff6f6dc6b5819357e72ee86e97d841d0ec9594a1"
+    }
+  ],
+  "translationFile": "content/docs/features/lyrics.md",
+  "translationHash": "e77cc48323074ec152ac618496ce32d559baf1d631a6e274db8d5f5ccffd7fd2"
+}

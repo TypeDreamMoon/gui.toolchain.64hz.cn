@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "820d8251ab863abcffc0a8ae089ec07a5d988cbb7bd88c8543bb9e2155208688",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/features/mask-transitions.md",
+      "alignedRevision": "0a4f0353eda7",
+      "alignedPage": "db13e1be9b95",
+      "translationHash": "20414eee37f284d046d20898bd1710b2cbcf98ab419c30e44daa5ed6ad90fce1"
+    }
+  ],
+  "translationFile": "content/docs/features/mask-transitions.md",
+  "translationHash": "d7b255d31d1acfa6dc6d8611c9d4a2e90a8380e3bfe2e4c911c07a7c718720e5"
+}

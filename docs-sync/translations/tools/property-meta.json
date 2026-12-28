@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "9257a1958fd5c5a105220159e879008dfbf1232dc2b59e37d2e6ff153b305076",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/tools/property-meta.md",
+      "alignedRevision": "0a4f0353eda7",
+      "alignedPage": "a6ac54d479e8",
+      "translationHash": "ce1c97f525255fe7f4b0906164ba0969656be93df8d376df54c33272a14f102e"
+    }
+  ],
+  "translationFile": "content/docs/tools/property-meta.md",
+  "translationHash": "74f8640859f4414e765ab1926cb8a89d6f85fe1de97b1d0b2e587b47c723f34a"
+}

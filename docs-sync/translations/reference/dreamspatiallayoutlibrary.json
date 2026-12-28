@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "f8ea0f5ec6060d54520b11fd748905ed727bd46d796ca4cacfead4f580587e24",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/Reference/DreamSpatialLayoutLibrary.md",
+      "alignedRevision": "db6034b5cda3",
+      "alignedPage": "db8280bd8549",
+      "translationHash": "3a1e033d2c1c20fcd14e3df84e6c5c65f5a396c1d24f2df187afe5226c846975"
+    }
+  ],
+  "translationFile": "content/docs/reference/dreamspatiallayoutlibrary.md",
+  "translationHash": "385c0207f8b02365a1a08e7d41d59137eb994dee99d8d58b401dcdb2d474f05d"
+}

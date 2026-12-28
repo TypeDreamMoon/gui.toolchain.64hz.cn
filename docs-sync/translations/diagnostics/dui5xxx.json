@@ -2,7 +2,7 @@
   "version": 2,
   "status": "current",
   "sourceHash": "0b52672d7b56a6de3b7c28ca1c731852aa2ae5a947968c0431347f3481d02223",
-  "sourceRevision": "db6034b5cda35caffee5b269d97e217752f05f4a",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
   "sources": [
     {
       "path": "Docs/diagnostics/codes.md",

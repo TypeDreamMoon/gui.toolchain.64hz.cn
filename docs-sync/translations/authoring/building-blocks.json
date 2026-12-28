@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "c827fc06574c7945dc75e23a7ed4992f0d7d90a322176cf5302aa33c1b382b93",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/authoring/building-blocks.md",
+      "alignedRevision": "0a4f0353eda7",
+      "alignedPage": "f820c120dcc1",
+      "translationHash": "d4fba6953199f38f600f343d0436c38155a4ef3b884494083d59707a6f51d96e"
+    }
+  ],
+  "translationFile": "content/docs/authoring/building-blocks.md",
+  "translationHash": "23047c4920a3b9e505d73407d7564818a7115b96a611d282a88a1e4245d2bfa8"
+}

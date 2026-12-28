@@ -2,7 +2,7 @@
   "version": 2,
   "status": "current",
   "sourceHash": "bd0331ef0e3ad4fc542dc1fdce6d7ebb6e81deb3a60a6a64d31968acf7ec34c4",
-  "sourceRevision": "da707295f1b09e8d15c29ce996933e728fa219fc",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
   "sources": [
     {
       "path": "Docs/Reference/DreamScrollBarStyle.md",

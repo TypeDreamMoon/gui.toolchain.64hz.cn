@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "5cbb9db50670d3170be4571b94a103e572adf77a44753e9dc63d2b9bac3f1b42",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/troubleshooting/platforms.md",
+      "alignedRevision": "0a4f0353eda7",
+      "alignedPage": "e0cdab659e0a",
+      "translationHash": "d2d20fe6ffb042d91f80c98fef06b442cdee0b92233c4503c3b0b437ce09a250"
+    }
+  ],
+  "translationFile": "content/docs/troubleshooting/platforms.md",
+  "translationHash": "f8c5739946137bb044ab9f6dc6b8ac4851b9749dd8d4f66ff389c744c1a29776"
+}

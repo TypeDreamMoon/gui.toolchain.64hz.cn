@@ -1,11 +1,10 @@
 {
-  "title": "Getting Started",
+  "title": "Getting started",
   "pages": [
-    "installation",
-    "first-screen",
-    "cheatsheet",
-    "project-layout",
-    "workflow",
-    "about"
+    "install",
+    "settings",
+    "source-directory",
+    "keyboard-input",
+    "first-widget"
   ]
 }

@@ -38,12 +38,12 @@ export function homeOptions(locale: Locale): HomeLayoutProps {
       },
       {
         text: '.dui',
-        url: localizedPath(locale, '/docs/dui/overview'),
+        url: localizedPath(locale, '/docs/authoring/dui'),
         active: 'nested-url',
       },
       {
         text: 'Controls',
-        url: localizedPath(locale, '/docs/controls'),
+        url: localizedPath(locale, '/docs/authoring/controls'),
         active: 'nested-url',
       },
       {

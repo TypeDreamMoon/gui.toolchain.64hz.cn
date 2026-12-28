@@ -5,7 +5,7 @@ description: "How to report a problem, propose a change and get a pull request m
 
 DreamGUI takes bug reports, proposals, docs fixes and pull requests on
 [GitHub](https://github.com/TypeDreamMoon/DreamGUI). This page is the overview. The checklist a pull request is held
-to is [CONTRIBUTING.md](https://github.com/TypeDreamMoon/DreamGUI/blob/03381d9049bd280f14acea0c6ef2aa916af83b15/CONTRIBUTING.md) in the repository. An AI agent starts at [AGENTS.md](https://github.com/TypeDreamMoon/DreamGUI/blob/03381d9049bd280f14acea0c6ef2aa916af83b15/AGENTS.md).
+to is [CONTRIBUTING.md](https://github.com/TypeDreamMoon/DreamGUI/blob/c47c1077044119b81338ae3205e7d43c4a8f5bc1/CONTRIBUTING.md) in the repository. An AI agent starts at [AGENTS.md](https://github.com/TypeDreamMoon/DreamGUI/blob/c47c1077044119b81338ae3205e7d43c4a8f5bc1/AGENTS.md).
 
 ## Reporting a problem
 
@@ -33,7 +33,7 @@ project's `Plugins` folder. Questions and ideas go to
 
 | Folder | What it holds |
 | --- | --- |
-| `Source/` | The thirteen modules: eight runtime, four editor-side (`UncookedOnly`) and the test module ([module layers](/en/docs/start/project-layout#module-layers)) |
+| `Source/` | The thirteen modules: eight runtime, four editor-side (`UncookedOnly`) and the test module ([module layers](/en/docs/start/install)) |
 | `Shaders/`, `Config/`, `Content/`, `Resources/` | What the modules load: shaders, default settings, fonts and other assets, icons and the UMG parity tables |
 | `Docs/` | This manual. English is the source; `Docs/zh-CN/` is its translation |
 | `Tools/Tests/` | The test runner, its presets, the static checks |
@@ -41,13 +41,13 @@ project's `Plugins` folder. Questions and ideas go to
 | `DLoc/` | The editor UI's translations, kept with DreamLoc |
 | `ThirdParty/` | msdfgen, committed as a single-file copy, so a plain clone builds |
 
-The whole layout is under [What is in the plugin folder](/en/docs/start/project-layout#what-is-in-the-plugin-folder).
+The whole layout is under [What is in the plugin folder](/en/docs/start/install).
 
 ## Building
 
 You need Unreal Engine 5.8 (source or launcher), PowerShell 7.2 or later, Python 3.8 or later and git. Win64 is the
 only platform the suite runs on. Build in a project that has the checkout as `Plugins/DreamGUI`; the
-[test host](/en/docs/tools/tests#the-test-host) is a minimal one, with the plugin as a git worktree of your clone:
+[test host](/en/docs/tools/automation-tests) is a minimal one, with the plugin as a git worktree of your clone:
 
 ```text
 pwsh -NoProfile -File Tools/TestHost/New-DreamGUITestHost.ps1 -Root <host folder> -RepoPath <your clone> -Branch <your branch> -Detach -EngineRoot <engine root>
@@ -68,7 +68,7 @@ It runs the static checks, builds, checks the module manifest, and runs the head
 Close every editor of that project first. Exit code `0` is green, `1` is red, `2` means the run could not be judged.
 It prints one line that starts with `RESULT`: paste that line into the pull request. The other presets (`Rhi` for
 the pixel tests, `Designer`, `Pie`, `All`), the report, known issues and the static checks' rules are on
-[The automation suite](/en/docs/tools/tests). `python Tools/Tests/static_checks.py` runs the static checks alone,
+[The automation suite](/en/docs/tools/automation-tests). `python Tools/Tests/static_checks.py` runs the static checks alone,
 without an engine.
 
 ## What to update with a change
@@ -83,7 +83,7 @@ without an engine.
 - A new or moved runtime file: its row in `Tools/Tests/module-owners.csv`.
 - New tests: a name of the form `DreamGUI.<Area>.<Sentence>`, and a higher floor for the preset in
   `Tools/Tests/presets.json`.
-- A new property meta tag: the `DreamGUI_` prefix ([Property meta tags](/en/docs/plugin/guides/property-meta)).
+- A new property meta tag: the `DreamGUI_` prefix ([Property meta tags](/en/docs/tools/property-meta)).
 
 ## Docs and translations
 
@@ -96,12 +96,12 @@ the edit. `Docs/zh-CN/.align/` records which English paragraph each Chinese one 
 
 They are welcome on the same terms as any other. Name the tool and model in the pull request, paste the `RESULT` line
 of the test run, and review every line before you submit: the person who opens the pull request is responsible for
-it. Bulk AI-generated pull requests without test evidence are closed. [Working with AI agents](/en/docs/tools/ai-agents)
+it. Bulk AI-generated pull requests without test evidence are closed. [Working with AI agents](/en/docs/tools/mcp-scripting#ai-agents)
 describes what an agent has to work with.
 
 ## License and conduct
 
-Contributions are licensed under the plugin's [MIT license](https://github.com/TypeDreamMoon/DreamGUI/blob/03381d9049bd280f14acea0c6ef2aa916af83b15/LICENSE); there is no CLA. The
+Contributions are licensed under the plugin's [MIT license](https://github.com/TypeDreamMoon/DreamGUI/blob/c47c1077044119b81338ae3205e7d43c4a8f5bc1/LICENSE); there is no CLA. The
 [code of conduct](https://github.com/TypeDreamMoon/.github/blob/main/CODE_OF_CONDUCT.md) and the
 [security policy](https://github.com/TypeDreamMoon/.github/blob/main/SECURITY.md) apply to every repository of the
 project.

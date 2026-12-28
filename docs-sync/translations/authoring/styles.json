@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "d6f1225da77c430155a2b3553adcf06baf8eaf95b034bf64261008c9e52668b0",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/authoring/styles.md",
+      "alignedRevision": "0a4f0353eda7",
+      "alignedPage": "acd8ad7c9090",
+      "translationHash": "742984bdde5ff9e5851b939562a493a68c6d7067e612a8dd01a4ac5dc81536db"
+    }
+  ],
+  "translationFile": "content/docs/authoring/styles.md",
+  "translationHash": "94a777b50e0db883111c279e9d92009037050fe058689f65cf4af6a8c4d3da0b"
+}

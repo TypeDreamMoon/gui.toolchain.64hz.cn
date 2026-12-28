@@ -2,7 +2,7 @@
   "version": 2,
   "status": "current",
   "sourceHash": "0d015ef3a9a3838abc7c0b1420658d9a9c23480b2b43165c3f59b4f04144fbfb",
-  "sourceRevision": "b70d99be244e681c94aa5617a8d0d088d43cf855",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
   "sources": [
     {
       "path": "Docs/Reference/DreamUIImageBrush.md",

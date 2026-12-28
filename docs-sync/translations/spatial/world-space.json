@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "6165cbeb5db0e6fda4e93a4289d05cb53434ce729f4d8ebcff2729ad3db7328b",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/spatial/world-space.md",
+      "alignedRevision": "0a4f0353eda7",
+      "alignedPage": "8b60725c965f",
+      "translationHash": "0738ff777a97291a85693ba2b91fb2056e91afc7fcdbea3669160d32ffbd609f"
+    }
+  ],
+  "translationFile": "content/docs/spatial/world-space.md",
+  "translationHash": "56f9b0d973104130c4dd144daa71a2a2df6d0fde5f99b443b2827f16c980943f"
+}

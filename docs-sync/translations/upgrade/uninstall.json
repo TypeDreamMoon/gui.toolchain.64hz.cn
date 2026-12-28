@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "45862d4efbf348798ba3d077c47a1fcfda5d4e9b6435167f6f73787fc7340927",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/upgrade/uninstall.md",
+      "alignedRevision": "0a4f0353eda7",
+      "alignedPage": "08704eedaec3",
+      "translationHash": "e3c0a9300598734a2592a21381219f72ca46c261a9ef3de6c0d2d767c1000edb"
+    }
+  ],
+  "translationFile": "content/docs/upgrade/uninstall.md",
+  "translationHash": "e8698961bf61de3bf29d2f6762b158e27afa0f4cb2c5ba9b9a98f36f10ddf491"
+}

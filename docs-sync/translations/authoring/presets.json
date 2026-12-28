@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "8bf90408044e54e50663ad4b371dcaf26f59b6cf9d764f840159eacf67db5bd8",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/authoring/presets.md",
+      "alignedRevision": "0a4f0353eda7",
+      "alignedPage": "f2a2f9b375c3",
+      "translationHash": "ebc24053df78ca6db65b6765053576a1ae3406957091b832d3e8dc9ca67a722f"
+    }
+  ],
+  "translationFile": "content/docs/authoring/presets.md",
+  "translationHash": "9b0ee2cdb64a5c37a067c4e7e728327f6708ea39605d9350deab393808322bb6"
+}

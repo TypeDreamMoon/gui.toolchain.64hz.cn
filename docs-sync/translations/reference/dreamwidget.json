@@ -2,7 +2,7 @@
   "version": 2,
   "status": "current",
   "sourceHash": "9a3f4a22e1681b1c6b8282ddf7957e9a785a24b65f3e81d988630a0eb9783fcf",
-  "sourceRevision": "3bd78e3ae2021bef599c037b28e0955ce91ecfc1",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
   "sources": [
     {
       "path": "Docs/Reference/DreamWidget.md",

@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "4be30bb889c1abb6d5967702ed3101c166f3cba79897984932a8c74427b587dd",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/spatial/xr.md",
+      "alignedRevision": "0a4f0353eda7",
+      "alignedPage": "554788552bcd",
+      "translationHash": "a148e6488c22dea2ea57f27a840eb32eb47185078c5fa38d9b585e549ba623a9"
+    }
+  ],
+  "translationFile": "content/docs/spatial/xr.md",
+  "translationHash": "f8b717c8a762f32eb7951516d4f1c09f58ecbe87326c073fb1c11cad6371793e"
+}

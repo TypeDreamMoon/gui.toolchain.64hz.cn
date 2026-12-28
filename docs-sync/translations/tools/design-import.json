@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "a153b04c17a31f88c32c2af127951ff8bd946b054e02aa36b6e9ebbe1c940560",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/tools/design-import.md",
+      "alignedRevision": "0a4f0353eda7",
+      "alignedPage": "0de9c24ac524",
+      "translationHash": "4c33b4db0b5254fe7bd4e2a7445e0f19375f6414c831b80ec0850c8e4ea96656"
+    }
+  ],
+  "translationFile": "content/docs/tools/design-import.md",
+  "translationHash": "b339456feddd60661ca134ebdd4b8edd914fbf633d0a5a4b8ea3288f3e927548"
+}

@@ -21,7 +21,7 @@ export function HeroSection({
   const version = changelog.match(/^##[ \t]+(\d+\.\d+\.\d+)[ \t]*$/m)?.[1];
   if (!version) throw new Error('No stable release heading in the DreamGUI changelog');
 
-  const notes = `plugin/changelog/${version}`;
+  const notes = `changelog/release-${version.replace(/\./g, '-')}`;
   const hasNotes = existsSync(join(docs, notes + (locale === 'en' ? '.en.md' : '.md')));
   const releasePath = hasNotes ? `/docs/${notes}` : '/docs/changelog';
 

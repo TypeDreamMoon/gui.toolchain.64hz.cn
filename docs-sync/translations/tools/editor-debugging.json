@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "8305302f95a8a4fd54118196be35fbb132bc7ae7b9b775fcd09f536fa2716d55",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/tools/editor-debugging.md",
+      "alignedRevision": "0a4f0353eda7",
+      "alignedPage": "6d94b70f1a97",
+      "translationHash": "ac3075cbd91c36d839781093894a1e47d12c9fdb50d0a9f5727324c10317b3e4"
+    }
+  ],
+  "translationFile": "content/docs/tools/editor-debugging.md",
+  "translationHash": "e958129b5ba27727478865a80f9beedc297c4f618ae38c8d199348f3a990ef63"
+}

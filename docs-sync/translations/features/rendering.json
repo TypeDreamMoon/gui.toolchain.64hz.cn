@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "18e01c506dde76a664636caa9263a02226018ca881cffb7275bc885450099efd",
+  "sourceRevision": "2d9beee5dccf36d66170d800ada37f34d9a760b0",
+  "sources": [
+    {
+      "path": "Docs/features/rendering.md",
+      "alignedRevision": "c47c10770441",
+      "alignedPage": "20b6eebc83b6",
+      "translationHash": "2b15312e6041921933923d602150dce4e9edf6f0fa1a807e20cf35f77cfe32d2"
+    }
+  ],
+  "translationFile": "content/docs/features/rendering.md",
+  "translationHash": "22cdcec5cd9b4c2cc1bda2590b7d4046a5422a9c3a066f90c2423f3cb93e79dc"
+}

@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "c75a62b9a8f58c70e142640f2ad1ccdc4280b5fabcc0dbccad66f45e812ac82b",
+  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sources": [
+    {
+      "path": "Docs/features/glyph-packs.md",
+      "alignedRevision": "0a4f0353eda7",
+      "alignedPage": "5b3337908d3b",
+      "translationHash": "d777a81ab678d141d0f63bb4dc1dc036f727a6be66cc3aee7083262e5af1f47a"
+    }
+  ],
+  "translationFile": "content/docs/features/glyph-packs.md",
+  "translationHash": "296d17cd0e91d8bc4c305520bc9fd35587c3b223b54ecd05875f13b1e784e78f"
+}

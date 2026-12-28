@@ -1,9 +1,9 @@
 {
   "version": 1,
   "repository": "TypeDreamMoon/DreamGUI",
-  "revision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "revision": "2d9beee5dccf36d66170d800ada37f34d9a760b0",
   "workingTree": false,
-  "translationSnapshotHash": "67b9274c8b6ba25e7bd130b9f6ddeb08ca027ab9b1aed96f9f542b9f066bcd71",
+  "translationSnapshotHash": "764129d29e4651f4630f340d95c74e44c849aeaa05e1aaac7fb0b4f652efcbb7",
   "pages": {
     "index": {
       "hash": "e74b5ef1ad2387b4afe0644e99fa037bc00f451f476400386c39668fe019ef9b",
@@ -512,25 +512,25 @@
       }
     },
     "features/rendering": {
-      "hash": "a0c6391f6adea62640e5194028b04f109efecd99e23730b179778d002762e4a2",
-      "revision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+      "hash": "18e01c506dde76a664636caa9263a02226018ca881cffb7275bc885450099efd",
+      "revision": "2d9beee5dccf36d66170d800ada37f34d9a760b0",
       "output": "content/docs/features/rendering.en.md",
-      "outputHash": "5dd826f9cb1091411a6166e00129719d5cc16d88e2b88755c9185258489c5797",
+      "outputHash": "fafcf698e6e8dfa8b6f20a56dea32ea070950a3ba6941f08602a2442a4901437",
       "locale": "en",
       "format": "md",
       "title": "Rendering, blending, masks, gradients and effects",
       "sources": [
         {
           "path": "Docs/features/rendering.md",
-          "hash": "59557c422bfb0d1babb2681f1b9c9f186883c4e139bf5b774c3e27d3e72199da"
+          "hash": "4ea0229cb817638e9d98dff8df058a61a874a6380341007d7cbdca39981e0f81"
         }
       ],
       "translation": {
         "status": "current",
         "output": "content/docs/features/rendering.md",
         "record": "docs-sync/translations/features/rendering.json",
-        "outputHash": "20b45e212236916f3dd5e6b2d5434e8354a3dbb5dec7efe0dde7b5eb5013f50f",
-        "bodyHash": "651fa43d7a55b60e78f3185953be7f2927cf9a9d5d8728ca0701a5f772b99ffb"
+        "outputHash": "22cdcec5cd9b4c2cc1bda2590b7d4046a5422a9c3a066f90c2423f3cb93e79dc",
+        "bodyHash": "198dd071caad5080b9a0ab058d80d6c10df460ab6ada4b77f9c56ee958144b9e"
       }
     },
     "features/sprites-and-meshes": {
@@ -3031,14 +3031,14 @@
         "status": "current",
         "output": "content/docs/contributing/index.md",
         "record": "docs-sync/translations/contributing/index.json",
-        "outputHash": "e9c73559d850391247955060d17906be963fbc063de6a5e9845f2841591567a0",
-        "bodyHash": "70d1d6655ce72fd02cb160bcdabd08950ea8fe1a5c5d24e62579832462969d3b"
+        "outputHash": "baaac747c86152e70ee3b71844111a6665d02b3476b3b2aaae2c265d44b28fb3",
+        "bodyHash": "19b0cc67385e9c81b7dad897376b8222c18ea23b1d05628cfff836d4ecd7c029"
       }
     }
   },
   "published": {
     "public/diagnostics.json": "2d249cdc03b8c532c57a8d9f25c9951fd9dacf66b25591fd99d6458185384a9f",
-    "public/llms-full.txt": "60a4250ee4120e46213322f8de99fda6df3100ccf25de9a7bbdbc75a96afb173",
+    "public/llms-full.txt": "5f6887ce6885839011364bd9499e18986b2658e8252186541703fa44ae5137c8",
     "public/llms.txt": "f40fce32049abe9111931d4aaa107991931c589dcf6c3e29070945593f456121"
   }
 }

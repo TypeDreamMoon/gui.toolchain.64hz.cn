@@ -1,16 +1,16 @@
 {
   "version": 2,
   "status": "current",
-  "sourceHash": "26a3f36afcc17319b533d444fcaf934fd82920741db1c860c170f65d44852962",
-  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "sourceHash": "d7a5f4a49228e245134f540f231ccef4fba96ee6713e2afd8fef7013e7305cca",
+  "sourceRevision": "d8b0bbd1b37a89784c75d79313d9b79877f7fca7",
   "sources": [
     {
       "path": "Docs/changelog/index.md",
-      "alignedRevision": "0a4f0353eda7",
-      "alignedPage": "f0cc60205570",
-      "translationHash": "e63e83f0598a64dc42d29457a7c2ffdd654d08cdf78dada5e06f969f4b8cdb0a"
+      "alignedRevision": "820ae0020f7a",
+      "alignedPage": "01be6c0cbd9e",
+      "translationHash": "6b421c80a634b17843b2c6029b4bb6add60956dca842f1345c76f87678908990"
     }
   ],
   "translationFile": "content/docs/changelog/index.md",
-  "translationHash": "da4a4097cfd02118b3515700441d793a3b1f14e5d59b2e862bf338396201b9ff"
+  "translationHash": "16fd717a75ce0325026abceb4555136ab54ad7ef0bc518aea3f453d4e6b0e2ac"
 }

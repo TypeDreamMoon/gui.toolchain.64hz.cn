@@ -1,9 +1,9 @@
 {
   "version": 1,
   "repository": "TypeDreamMoon/DreamGUI",
-  "revision": "820ae0020f7abd7efcb7e0c1344edc099098db62",
+  "revision": "d8b0bbd1b37a89784c75d79313d9b79877f7fca7",
   "workingTree": false,
-  "translationSnapshotHash": "17b92d02f6aee0eb5ebd585b51ec971d024ed049b5bb0d8c684de8f0a9c88842",
+  "translationSnapshotHash": "ecc7923569355ad7773175e1b8b0e6c354448405ba3b6e32127096f24bd31e7d",
   "pages": {
     "index": {
       "hash": "e74b5ef1ad2387b4afe0644e99fa037bc00f451f476400386c39668fe019ef9b",
@@ -512,25 +512,25 @@
       }
     },
     "features/rendering": {
-      "hash": "18e01c506dde76a664636caa9263a02226018ca881cffb7275bc885450099efd",
-      "revision": "2d9beee5dccf36d66170d800ada37f34d9a760b0",
+      "hash": "d34cc9d42a536719a6dd6727ea3e4a9e6465f76263ccd82233b1d116b5ba2a8f",
+      "revision": "d8b0bbd1b37a89784c75d79313d9b79877f7fca7",
       "output": "content/docs/features/rendering.en.md",
-      "outputHash": "fafcf698e6e8dfa8b6f20a56dea32ea070950a3ba6941f08602a2442a4901437",
+      "outputHash": "76dc6d22aec63fb32a8fe28d73d981a4da3890f1c43567b0e2e5032dc4c34533",
       "locale": "en",
       "format": "md",
       "title": "Rendering, blending, masks, gradients and effects",
       "sources": [
         {
           "path": "Docs/features/rendering.md",
-          "hash": "4ea0229cb817638e9d98dff8df058a61a874a6380341007d7cbdca39981e0f81"
+          "hash": "d4c9218fc30f618e7927778c44e9302692e76b12bbccb3e7a622156acef0a8d5"
         }
       ],
       "translation": {
         "status": "current",
         "output": "content/docs/features/rendering.md",
         "record": "docs-sync/translations/features/rendering.json",
-        "outputHash": "22cdcec5cd9b4c2cc1bda2590b7d4046a5422a9c3a066f90c2423f3cb93e79dc",
-        "bodyHash": "198dd071caad5080b9a0ab058d80d6c10df460ab6ada4b77f9c56ee958144b9e"
+        "outputHash": "59af5cd36973a54234a60277bd576d1a835263fec2bcff642eadbccbc9e4dfa2",
+        "bodyHash": "7bfe03f411338a52216a42c0274a76016b9f7a49105457792d579a14ae18101a"
       }
     },
     "features/sprites-and-meshes": {
@@ -2992,25 +2992,25 @@
       }
     },
     "changelog/index": {
-      "hash": "26a3f36afcc17319b533d444fcaf934fd82920741db1c860c170f65d44852962",
-      "revision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+      "hash": "d7a5f4a49228e245134f540f231ccef4fba96ee6713e2afd8fef7013e7305cca",
+      "revision": "d8b0bbd1b37a89784c75d79313d9b79877f7fca7",
       "output": "content/docs/changelog/index.en.md",
-      "outputHash": "67641e11fa469dc2bda2944d5cf2af2eb0f160161ee6ea300dbbed3aa02761e3",
+      "outputHash": "4c03c6e8da6276d2311b7dbe0e76eec00561c77945926912dafc147311d17f3a",
       "locale": "en",
       "format": "md",
       "title": "Changelog",
       "sources": [
         {
           "path": "Docs/changelog/index.md",
-          "hash": "669fe18fdd712e26be0a0fe35023f9a61fc27bb106e8dace7c30855fd6280bd1"
+          "hash": "77b5d4b0ede61d835ea48c9577b2c1b525f49514ff3c9730f90b9e04c792a5a6"
         }
       ],
       "translation": {
         "status": "current",
         "output": "content/docs/changelog/index.md",
         "record": "docs-sync/translations/changelog/index.json",
-        "outputHash": "da4a4097cfd02118b3515700441d793a3b1f14e5d59b2e862bf338396201b9ff",
-        "bodyHash": "2f6abcf47ab03d2bd30e54e2be4ef5396c63e4b5aaf9ac4fa10f3df4888f1f0d"
+        "outputHash": "16fd717a75ce0325026abceb4555136ab54ad7ef0bc518aea3f453d4e6b0e2ac",
+        "bodyHash": "9bfc95b7dd29603013b8a9d5a3c7a2527b9a6c44fec67e58fedae7440b5f68b1"
       }
     },
     "contributing/index": {
@@ -3031,14 +3031,14 @@
         "status": "current",
         "output": "content/docs/contributing/index.md",
         "record": "docs-sync/translations/contributing/index.json",
-        "outputHash": "e0e7dfaceb28a8df8cb6554e382e33cb3696e3eb7edac25eb2e4613184956716",
-        "bodyHash": "fcd441f4eac0c6c8c52cc2a428c2ece30736c92e2351ad489d6fe2aedd02fb49"
+        "outputHash": "0d47e7eba3fef687b225ab7c131edac2f910eb9cff41550c0d8edc803c4bbe89",
+        "bodyHash": "4c51d801f11bcdff2120fc42fc046ff4504262edbc350e0b898d959f6600ca7a"
       }
     }
   },
   "published": {
     "public/diagnostics.json": "2d249cdc03b8c532c57a8d9f25c9951fd9dacf66b25591fd99d6458185384a9f",
-    "public/llms-full.txt": "55f27a9efed3fbc14240928f0475a65d3e89a58a76d299b85e1551eb25c954af",
+    "public/llms-full.txt": "fd1ca9bd11a8ab3783f6a37173c11ac3b7318512519deca5598dc4d637c85336",
     "public/llms.txt": "f40fce32049abe9111931d4aaa107991931c589dcf6c3e29070945593f456121"
   }
 }

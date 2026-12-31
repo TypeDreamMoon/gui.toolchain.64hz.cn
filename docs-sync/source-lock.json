@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repository": "TypeDreamMoon/DreamGUI",
-  "revision": "2042e9250b2db15092762e50fd67baefd74c848e",
+  "revision": "164deeb65bb0f809f54b1e2640121c94032119f8",
   "workingTree": false,
   "translationSnapshotHash": "97e2a79d87c4d56c00539070679ff64948fec108c5c86eaef2cc302d8769f02a",
   "pages": {
@@ -534,23 +534,24 @@
       }
     },
     "features/sprites-and-meshes": {
-      "hash": "b9cc4a27732837b3c4d62383c359b1e9bba1f5b0c44e238b3e118285a6dc4e58",
-      "revision": "37b9513cb21ceb1bafed5b909955a7cecce8c7be",
+      "hash": "c43e6fd6688b1bbed4c9f679dbcf9e1e18ca124dd71fe1a4922289b5d995bf7a",
+      "revision": "164deeb65bb0f809f54b1e2640121c94032119f8",
       "output": "content/docs/features/sprites-and-meshes.en.md",
-      "outputHash": "39f669eda15f03f9dd3390630eab19abd89c7b6f6914874bab730bdee329204d",
+      "outputHash": "a81aa595851a841ddc23a2ddd235a3bf1f70c4bcc49e03c2b31a6c2bbb0a9767",
       "locale": "en",
       "format": "md",
       "title": "Custom meshes, sprites and atlases",
       "sources": [
         {
           "path": "Docs/features/sprites-and-meshes.md",
-          "hash": "8a1fdc1b68e747233ebb9b0eb19386e02af2a8b64ae26c7d229dc1b6e1b85fda"
+          "hash": "1a971797932ed94de2c2d6bde98f85df71fe8102cbe7ac9205346028275320d7"
         }
       ],
       "translation": {
-        "status": "current",
+        "status": "outdated",
         "output": "content/docs/features/sprites-and-meshes.md",
         "record": "docs-sync/translations/features/sprites-and-meshes.json",
+        "pending": 1,
         "outputHash": "890e6f068c4c4e10341b4a24b7c49c8dd4e509fc12c2c58371467a26889eb246",
         "bodyHash": "6c4a0fd2af620439d4784214cb922f400a5668fba774914a8e3ddb8c15c06842"
       }
@@ -3031,14 +3032,14 @@
         "status": "current",
         "output": "content/docs/contributing/index.md",
         "record": "docs-sync/translations/contributing/index.json",
-        "outputHash": "17ff14537477829e2228311ac73b3e5facc484d118eda13e92fc46c0ae7e342c",
-        "bodyHash": "a5e0be64cfbab57c8f8671a58556999b1a3d6f2476b56bb83648ccca40e72275"
+        "outputHash": "cab9fd81b5ded80eab892be5d0a06111e51359bb428bdb18bea6ae71b0da6b1e",
+        "bodyHash": "d10b3b2125749754612c97cc119c14266be0bad4d806f7b09192e469ef6d4f50"
       }
     }
   },
   "published": {
     "public/diagnostics.json": "2d249cdc03b8c532c57a8d9f25c9951fd9dacf66b25591fd99d6458185384a9f",
-    "public/llms-full.txt": "104b4a5699fe7269b4bafb049936564091e7734aeb4f6bb376e32970de34ae7b",
+    "public/llms-full.txt": "0654ac6145e13e8c5fd6aea785e3fbff5cbedada0619de4058a110d617cc08a5",
     "public/llms.txt": "f40fce32049abe9111931d4aaa107991931c589dcf6c3e29070945593f456121"
   }
 }

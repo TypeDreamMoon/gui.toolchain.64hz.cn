@@ -119,6 +119,20 @@ timeline Celebrate external
 
 在由 `.dui` 提供层级的类上，动画编辑器可以打开这种文件拥有的动画并把编辑写回块内：关键帧时间、值、缓动、事件键、`duration`，以及添加或删除一条轨道；没有改动的轨道保持原文本。带自定义切线或阶梯插值的键没有 `.dui` 拼写，会被拒绝；重命名动画也要求直接改块。没有写回能力的类只读打开。要把所有权永久交给 Sequencer（例如需要自定义切线），把块写成 `timeline Name external`。写回细节见[设计器与文本双向编辑](/docs/authoring/designer)。
 
+### 为材质参数制作动画 [#material-tracks]
+
+指定材质，在 Sequencer 中选中该控件，然后选择 **Add Track → Materials**。在 visual 或 behaviour 上选择插槽，然后向轨道添加标量、向量或颜色参数。对于在 `.dui` 中编写的控件，请使用 `timeline Name external`，让 Sequencer 拥有该材质轨道。
+
+| 组件 | 要指定的材质 |
+| --- | --- |
+| Image | 笔刷资源中的材质 |
+| Text、Texture、Sprite、PostProcessRenderElementText | `OverrideMaterial` |
+| StaticMesh | `ReplaceMaterial` 或 [网格缓存材质](/docs/features/sprites-and-meshes#static-mesh-cache) |
+| CanvasRenderTargetPreviewer、PostProcessRenderElement | `Material` |
+| RetainerBox | `EffectMaterial` |
+
+播放时会创建一个动态材质实例，或复用 visual 绘制所用的那个实例。启用 **Restore State** 后，停止播放会恢复之前的材质和参数值。没有显式覆盖的网格会重新跟随其缓存。对于后处理 visual，请将 [捕获纹理与变换参数](/docs/features/rendering#post-process-material) 留给 visual 处理。
+
 ## Motion：布局过渡与页面编排 [#motion]
 
 `UDreamMotion` 是页面或列表级的一次性控制器。在 Blueprint 里调用 **Create Dream Motion** 并保存返回值；在 C++ 里把它放进 `UPROPERTY(Transient)`，时钟控件决定使用屏幕空间还是世界空间的暂停/时间膨胀设置。活动轨道共享一次 DreamTween 更新，最后一条结束后驱动停止；`IsRunning()` 查询是否还有活动轨道。
@@ -179,9 +193,9 @@ states Interaction {
 
 1. 明确方向对，如 `Normal -> Hover`；
 2. 相反方向对，按反向播放；
-3. `Any -> Hover`；
-4. `Normal -> Any`；
-5. `Any -> Any`。
+3. `Any -> Hover`;
+4. `Normal -> Any`;
+5. `Any -> Any`.
 
 一条未被打断的过渡在完成前反向切换时，会沿已采样的缓动曲线在已用时间内退回；切到第三个状态时，则从当前渲染值采样并开始新的过渡。过渡一开始，目标状态就成为当前状态。零时长或没有匹配规则时立即切换，不留下运行中的过渡。
 

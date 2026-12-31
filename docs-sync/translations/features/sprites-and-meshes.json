@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "status": "outdated",
-  "sourceHash": null,
+  "status": "current",
+  "sourceHash": "b9cc4a27732837b3c4d62383c359b1e9bba1f5b0c44e238b3e118285a6dc4e58",
   "sourceRevision": "37b9513cb21ceb1bafed5b909955a7cecce8c7be",
   "sources": [
     {
       "path": "Docs/features/sprites-and-meshes.md",
-      "alignedRevision": "0a4f0353eda7",
-      "alignedPage": "af166d3900a8",
-      "translationHash": "2beff823bed8c62257fe42781ef663471f5f008a98f1cec8468440668de01c13"
+      "alignedRevision": "73206876ed79",
+      "alignedPage": "12ac99a0cfc3",
+      "translationHash": "5c9f7d55e99a380f90449ee47db05e43b96f6868f41c273f76e6d070da3f8462"
     }
   ],
   "translationFile": "content/docs/features/sprites-and-meshes.md",
-  "translationHash": "49caa39677c37a93278e3bb5e57cf057febc65f0b87a496256985a4fd5069be1"
+  "translationHash": "890e6f068c4c4e10341b4a24b7c49c8dd4e509fc12c2c58371467a26889eb246"
 }

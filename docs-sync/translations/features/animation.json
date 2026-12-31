@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "status": "outdated",
-  "sourceHash": null,
+  "status": "current",
+  "sourceHash": "a745ed3a64a12f03807be8a0143d140e69753a35361f0f71be295b781f364da7",
   "sourceRevision": "73206876ed79c27c34c5c80a492a4e3843177bb6",
   "sources": [
     {
       "path": "Docs/features/animation.md",
-      "alignedRevision": "0a4f0353eda7",
-      "alignedPage": "6218f11348a0",
-      "translationHash": "ebf58ccff0ae959acae209dd4aa073f1c61b5cf73e7886d09d49fbc8bba8355c"
+      "alignedRevision": "73206876ed79",
+      "alignedPage": "c282b0a51338",
+      "translationHash": "9581303b7776961fef422f5917d133ba4e2def44d26123f7f1d302b460169fb1"
     }
   ],
   "translationFile": "content/docs/features/animation.md",
-  "translationHash": "dfba382461b6ad0d99725ed1888c310dfa605a4306d4f86ea3ca21272a5da772"
+  "translationHash": "246eb1cbbd508b4f89431249c1b87be2715b3487b6cf4f13b2f7e6987ccdbedc"
 }

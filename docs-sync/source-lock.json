@@ -1,9 +1,9 @@
 {
   "version": 1,
   "repository": "TypeDreamMoon/DreamGUI",
-  "revision": "73206876ed79c27c34c5c80a492a4e3843177bb6",
+  "revision": "2042e9250b2db15092762e50fd67baefd74c848e",
   "workingTree": false,
-  "translationSnapshotHash": "3800bd7c1ac03e8fe5df02e4431b47e86e9ef6ac9761cf2358de02e9cce417c6",
+  "translationSnapshotHash": "97e2a79d87c4d56c00539070679ff64948fec108c5c86eaef2cc302d8769f02a",
   "pages": {
     "index": {
       "hash": "e74b5ef1ad2387b4afe0644e99fa037bc00f451f476400386c39668fe019ef9b",
@@ -504,12 +504,11 @@
         }
       ],
       "translation": {
-        "status": "outdated",
+        "status": "current",
         "output": "content/docs/features/animation.md",
         "record": "docs-sync/translations/features/animation.json",
-        "pending": 9,
-        "outputHash": "dfba382461b6ad0d99725ed1888c310dfa605a4306d4f86ea3ca21272a5da772",
-        "bodyHash": "8479b838cc3b03c5dee1b8b92c57be86bb593739a3fa349bd0de3c37112b888f"
+        "outputHash": "246eb1cbbd508b4f89431249c1b87be2715b3487b6cf4f13b2f7e6987ccdbedc",
+        "bodyHash": "6f9b6e3ec342266ffb96fff639b3f8388be660b6754fc5a9f92c6452c4cf9850"
       }
     },
     "features/rendering": {
@@ -549,12 +548,11 @@
         }
       ],
       "translation": {
-        "status": "outdated",
+        "status": "current",
         "output": "content/docs/features/sprites-and-meshes.md",
         "record": "docs-sync/translations/features/sprites-and-meshes.json",
-        "pending": 1,
-        "outputHash": "49caa39677c37a93278e3bb5e57cf057febc65f0b87a496256985a4fd5069be1",
-        "bodyHash": "5defaf1d5371aa3b8612f6c565a75a776717e7bd1ced214a6d3b0d4ae16719e1"
+        "outputHash": "890e6f068c4c4e10341b4a24b7c49c8dd4e509fc12c2c58371467a26889eb246",
+        "bodyHash": "6c4a0fd2af620439d4784214cb922f400a5668fba774914a8e3ddb8c15c06842"
       }
     },
     "features/mask-transitions": {
@@ -3033,14 +3031,14 @@
         "status": "current",
         "output": "content/docs/contributing/index.md",
         "record": "docs-sync/translations/contributing/index.json",
-        "outputHash": "da578441cdfee1685a6ee7d524604dc3000e5aceacd555d8e616698cffb6e842",
-        "bodyHash": "989a4a12e026fb20cfa29f1bbbb7cfe0d7104f67de5ad262387014cef389ccd0"
+        "outputHash": "17ff14537477829e2228311ac73b3e5facc484d118eda13e92fc46c0ae7e342c",
+        "bodyHash": "a5e0be64cfbab57c8f8671a58556999b1a3d6f2476b56bb83648ccca40e72275"
       }
     }
   },
   "published": {
     "public/diagnostics.json": "2d249cdc03b8c532c57a8d9f25c9951fd9dacf66b25591fd99d6458185384a9f",
-    "public/llms-full.txt": "d864b44ff261ecb6941cd843806b0e9be26a634040b5427992187437ff5a5024",
+    "public/llms-full.txt": "104b4a5699fe7269b4bafb049936564091e7734aeb4f6bb376e32970de34ae7b",
     "public/llms.txt": "f40fce32049abe9111931d4aaa107991931c589dcf6c3e29070945593f456121"
   }
 }

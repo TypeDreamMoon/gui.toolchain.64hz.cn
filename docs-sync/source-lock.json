@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repository": "TypeDreamMoon/DreamGUI",
-  "revision": "d8b0bbd1b37a89784c75d79313d9b79877f7fca7",
+  "revision": "aef3d10e998dff8d706efe7e160166ae796489ff",
   "workingTree": false,
   "translationSnapshotHash": "ecc7923569355ad7773175e1b8b0e6c354448405ba3b6e32127096f24bd31e7d",
   "pages": {
@@ -732,23 +732,24 @@
       }
     },
     "tools/automation-tests": {
-      "hash": "49e7b8f68c4e5478f3d04a232aaa6ef11f7db097f3c8e64a390c3b404c4519a8",
-      "revision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+      "hash": "7ca2a12c695b89ca2988e2c069462fd82fcaf9f01e1a95420e18dbf613990511",
+      "revision": "aef3d10e998dff8d706efe7e160166ae796489ff",
       "output": "content/docs/tools/automation-tests.en.md",
-      "outputHash": "434a49bfd34d548bc8cac162fbf26d85efc73cea7a19e8a48b4a9b808ba2e544",
+      "outputHash": "6ef9ea7401c432ed0bc1dcaddadaa25fb46fa02c43ad8d1264caa012c4b387eb",
       "locale": "en",
       "format": "md",
       "title": "Running automated tests and pre-commit checks",
       "sources": [
         {
           "path": "Docs/tools/automation-tests.md",
-          "hash": "d4d668dfcc3e3da2a1d71eb7c6527690550e5c063d93a7ad970b0d883ef13558"
+          "hash": "6de2e0926d460aefebad9b265275636ff3e98b0590de8541d42307c6bcb63627"
         }
       ],
       "translation": {
-        "status": "current",
+        "status": "outdated",
         "output": "content/docs/tools/automation-tests.md",
         "record": "docs-sync/translations/tools/automation-tests.json",
+        "pending": 1,
         "outputHash": "aaf8ceb9661cbf5270cf997e9a10ba6d31fa4580b97f8232aa730acb7afd1d13",
         "bodyHash": "f8bc2b0ecc2aec0567a5b07dd6c5606b52ca40c7e2204203c98c1c791b2fcc25"
       }
@@ -3031,14 +3032,14 @@
         "status": "current",
         "output": "content/docs/contributing/index.md",
         "record": "docs-sync/translations/contributing/index.json",
-        "outputHash": "0d47e7eba3fef687b225ab7c131edac2f910eb9cff41550c0d8edc803c4bbe89",
-        "bodyHash": "4c51d801f11bcdff2120fc42fc046ff4504262edbc350e0b898d959f6600ca7a"
+        "outputHash": "444b2cf956dc060eb65222be6ca17bcdb2a31b48137d8f6ef1c3ebb3c825183c",
+        "bodyHash": "e7a0d232652ccf74c0ec3a76205cbdb8f09fd84ca7315f9c2168c934572a76df"
       }
     }
   },
   "published": {
     "public/diagnostics.json": "2d249cdc03b8c532c57a8d9f25c9951fd9dacf66b25591fd99d6458185384a9f",
-    "public/llms-full.txt": "fd1ca9bd11a8ab3783f6a37173c11ac3b7318512519deca5598dc4d637c85336",
+    "public/llms-full.txt": "c741ef3319160283674b757c59356e4ab0551f8632261363f54ef476c1e04ff8",
     "public/llms.txt": "f40fce32049abe9111931d4aaa107991931c589dcf6c3e29070945593f456121"
   }
 }

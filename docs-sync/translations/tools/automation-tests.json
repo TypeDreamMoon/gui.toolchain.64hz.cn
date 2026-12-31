@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "status": "outdated",
-  "sourceHash": null,
+  "status": "current",
+  "sourceHash": "7ca2a12c695b89ca2988e2c069462fd82fcaf9f01e1a95420e18dbf613990511",
   "sourceRevision": "aef3d10e998dff8d706efe7e160166ae796489ff",
   "sources": [
     {
       "path": "Docs/tools/automation-tests.md",
-      "alignedRevision": "0a4f0353eda7",
-      "alignedPage": "96b8ba17624d",
-      "translationHash": "6a1fc3860615dc3544de6e0cc069862ccf3ed3f8f08979e17dae3922f10a0ec7"
+      "alignedRevision": "aef3d10e998d",
+      "alignedPage": "0b5ab754a985",
+      "translationHash": "d877057bcea4db56d4a24a0e4b353397face6b8baed944682b4753aecfaaff3c"
     }
   ],
   "translationFile": "content/docs/tools/automation-tests.md",
-  "translationHash": "aaf8ceb9661cbf5270cf997e9a10ba6d31fa4580b97f8232aa730acb7afd1d13"
+  "translationHash": "5a53f0cf965459923815a2cd3288fd497279862458d17fe81d3d9e6ce0b0e0de"
 }

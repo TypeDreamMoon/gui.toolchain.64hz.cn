@@ -1,9 +1,9 @@
 {
   "version": 1,
   "repository": "TypeDreamMoon/DreamGUI",
-  "revision": "aef3d10e998dff8d706efe7e160166ae796489ff",
+  "revision": "6dacd769d0c8b3c261d5981120a070d08b284145",
   "workingTree": false,
-  "translationSnapshotHash": "ecc7923569355ad7773175e1b8b0e6c354448405ba3b6e32127096f24bd31e7d",
+  "translationSnapshotHash": "3800bd7c1ac03e8fe5df02e4431b47e86e9ef6ac9761cf2358de02e9cce417c6",
   "pages": {
     "index": {
       "hash": "e74b5ef1ad2387b4afe0644e99fa037bc00f451f476400386c39668fe019ef9b",
@@ -746,12 +746,11 @@
         }
       ],
       "translation": {
-        "status": "outdated",
+        "status": "current",
         "output": "content/docs/tools/automation-tests.md",
         "record": "docs-sync/translations/tools/automation-tests.json",
-        "pending": 1,
-        "outputHash": "aaf8ceb9661cbf5270cf997e9a10ba6d31fa4580b97f8232aa730acb7afd1d13",
-        "bodyHash": "f8bc2b0ecc2aec0567a5b07dd6c5606b52ca40c7e2204203c98c1c791b2fcc25"
+        "outputHash": "5a53f0cf965459923815a2cd3288fd497279862458d17fe81d3d9e6ce0b0e0de",
+        "bodyHash": "c1e55a0fed186a0fa54c882c58a9c018df06c6c2e6addec91f4cd9aa70558bba"
       }
     },
     "tools/property-meta": {
@@ -3032,14 +3031,14 @@
         "status": "current",
         "output": "content/docs/contributing/index.md",
         "record": "docs-sync/translations/contributing/index.json",
-        "outputHash": "444b2cf956dc060eb65222be6ca17bcdb2a31b48137d8f6ef1c3ebb3c825183c",
-        "bodyHash": "e7a0d232652ccf74c0ec3a76205cbdb8f09fd84ca7315f9c2168c934572a76df"
+        "outputHash": "c2fa15db53fe99c28abf3aa767667771f71653cb91ef9b5df33b2ecf5c747c22",
+        "bodyHash": "d9e17d0dca0a90bb3f4b18c3b5aac08380e1567d505183d06e345d9cc9eb9407"
       }
     }
   },
   "published": {
     "public/diagnostics.json": "2d249cdc03b8c532c57a8d9f25c9951fd9dacf66b25591fd99d6458185384a9f",
-    "public/llms-full.txt": "c741ef3319160283674b757c59356e4ab0551f8632261363f54ef476c1e04ff8",
+    "public/llms-full.txt": "501b2c88c97a39b293b11a8e064f7d3af0ae0362868a88e31ed186cf5e17449a",
     "public/llms.txt": "f40fce32049abe9111931d4aaa107991931c589dcf6c3e29070945593f456121"
   }
 }

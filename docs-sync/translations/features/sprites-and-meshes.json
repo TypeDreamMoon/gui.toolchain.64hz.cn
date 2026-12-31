@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "status": "current",
-  "sourceHash": "6c7826054a091a9e37ecf5a2ba95a08a4c8dd556ffc23355f2571c8b81c33a20",
-  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "status": "outdated",
+  "sourceHash": null,
+  "sourceRevision": "37b9513cb21ceb1bafed5b909955a7cecce8c7be",
   "sources": [
     {
       "path": "Docs/features/sprites-and-meshes.md",

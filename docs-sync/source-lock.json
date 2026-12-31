@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repository": "TypeDreamMoon/DreamGUI",
-  "revision": "da50b1179ae63156cf9312e2900d9bfd171fae93",
+  "revision": "7efef605cb1c7653ef061f656823c7b6f72761e5",
   "workingTree": false,
   "translationSnapshotHash": "9de246b73a6370e4c0ebb05b6c6a2b63ec2dbe2f14dbda81fbd6f6dbf5f2f22a",
   "pages": {
@@ -666,23 +666,24 @@
       }
     },
     "tools/editor-debugging": {
-      "hash": "8305302f95a8a4fd54118196be35fbb132bc7ae7b9b775fcd09f536fa2716d55",
-      "revision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+      "hash": "f2d123aa0240a4bb7fedc390ec05d6cfb5aa61ccd0975bae6381d5f8d11f0bac",
+      "revision": "7efef605cb1c7653ef061f656823c7b6f72761e5",
       "output": "content/docs/tools/editor-debugging.en.md",
-      "outputHash": "cd087ea0ba02f1902f8589a820b3208a2f0e52cb52a3e0f7f83bb97b247bee7a",
+      "outputHash": "3a20241461ea4cb49f031df105ef0888c2826a71edec63cbd3e3185eadb9c33e",
       "locale": "en",
       "format": "md",
       "title": "Using the editor debugging tools",
       "sources": [
         {
           "path": "Docs/tools/editor-debugging.md",
-          "hash": "27a4ea8820a111286899742a40dfb6fa697e8829e71d43115d424599b612c1ad"
+          "hash": "bf8aa308a0246b23198cf4686ed145d4b4506385d98a3e863f3457edeb1f12f2"
         }
       ],
       "translation": {
-        "status": "current",
+        "status": "outdated",
         "output": "content/docs/tools/editor-debugging.md",
         "record": "docs-sync/translations/tools/editor-debugging.json",
+        "pending": 1,
         "outputHash": "e958129b5ba27727478865a80f9beedc297c4f618ae38c8d199348f3a990ef63",
         "bodyHash": "dd4f8a9d1e4d4113b95f4f4f0541849bf00c7077f8dda53ab4e06445df4c8f37"
       }
@@ -3031,14 +3032,14 @@
         "status": "current",
         "output": "content/docs/contributing/index.md",
         "record": "docs-sync/translations/contributing/index.json",
-        "outputHash": "ce95418d5f8b1dcf00e517c175b50828abfdda3172052450f4e253c36d5503a1",
-        "bodyHash": "4fec9de313b50f18f46a7a3b15fff2f475d63011b7d239a2c1499f7023fc29de"
+        "outputHash": "0b28a02a6e06263c5d027efd70debebccf4a50f0668354d05e8d401f6cba6f4f",
+        "bodyHash": "0b133a175415d528e82a3b815ebc4492b1904f6313e4a801d0c650792d96e765"
       }
     }
   },
   "published": {
     "public/diagnostics.json": "2d249cdc03b8c532c57a8d9f25c9951fd9dacf66b25591fd99d6458185384a9f",
-    "public/llms-full.txt": "ddff7e55e1c7364873ae8ce03e6c796a2cf8617172ea60dda700ab3946df3317",
+    "public/llms-full.txt": "5b154ce5b0984ba82b45c2dcdd44915f97175c524d7ad2e2961c9282439d117e",
     "public/llms.txt": "f40fce32049abe9111931d4aaa107991931c589dcf6c3e29070945593f456121"
   }
 }

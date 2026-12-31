@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "status": "current",
-  "sourceHash": "8305302f95a8a4fd54118196be35fbb132bc7ae7b9b775fcd09f536fa2716d55",
-  "sourceRevision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+  "status": "outdated",
+  "sourceHash": null,
+  "sourceRevision": "7efef605cb1c7653ef061f656823c7b6f72761e5",
   "sources": [
     {
       "path": "Docs/tools/editor-debugging.md",

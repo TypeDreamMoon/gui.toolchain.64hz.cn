@@ -2,7 +2,7 @@
 
 > DreamGUI is a UI plugin for Unreal Engine 5.8 whose screens are written as text: a .dui file under the project's source folder (DreamSource/UI by default) is the source of one widget Blueprint, a tree of widgets with their properties, layout, styles, bindings and animations.
 
-The full text of the pages listed in https://gui.toolchain.64hz.cn/llms.txt, English, generated from the plugin repository TypeDreamMoon/DreamGUI at 37b9513cb21c.
+The full text of the pages listed in https://gui.toolchain.64hz.cn/llms.txt, English, generated from the plugin repository TypeDreamMoon/DreamGUI at 73206876ed79.
 
 
 ---
@@ -1435,6 +1435,20 @@ Each track occupies one line: `NodePath.Property : time = value [ease easing-nam
 At compile time the block becomes a `UDreamWidgetAnimation` on the root hierarchy's animation component, with a class member variable, using the same `PlayAnimation` entries, and it also broadcasts `OnAnimationEvent` at event keys. Because the file is its owner, **it is rebuilt from text on every compile**; `external` animations belong to the asset and are not rebuilt from text.
 
 On classes whose hierarchy is provided by `.dui`, the animation editor can open file-owned animations like this and write edits back into the block: keyframe times, values, easings, event keys, `duration`, and adding or removing a track; tracks not touched keep their original text. Keys with custom tangents or stepped interpolation have no `.dui` spelling and are rejected; renaming an animation also requires editing the block directly. Classes without write-back capability open read-only. To hand ownership permanently to Sequencer (for example when custom tangents are needed), write the block as `timeline Name external`. For write-back details see [The designer and text editing](https://gui.toolchain.64hz.cn/en/docs/authoring/designer).
+
+### Animate material parameters [#material-tracks]
+
+Assign a material, select the widget in Sequencer and choose **Add Track → Materials**. Choose the slot on the visual or behaviour, then add scalar, vector or colour parameters to the track. For a widget authored in `.dui`, use `timeline Name external` so Sequencer owns the material track.
+
+| Component | Material to assign |
+| --- | --- |
+| Image | A material in the brush resource |
+| Text, Texture, Sprite, PostProcessRenderElementText | `OverrideMaterial` |
+| StaticMesh | `ReplaceMaterial` or the [mesh cache material](https://gui.toolchain.64hz.cn/en/docs/features/sprites-and-meshes#static-mesh-cache) |
+| CanvasRenderTargetPreviewer, PostProcessRenderElement | `Material` |
+| RetainerBox | `EffectMaterial` |
+
+Playback creates a dynamic material instance or reuses the one the visual draws with. With **Restore State** enabled, stopping restores the previous material and parameter values. A mesh with no explicit override follows its cache again. For post-process visuals, leave the [capture texture and transform parameters](https://gui.toolchain.64hz.cn/en/docs/features/rendering#post-process-material) to the visual.
 
 ## Motion: layout transitions and page orchestration [#motion]
 

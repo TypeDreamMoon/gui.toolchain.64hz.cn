@@ -119,6 +119,20 @@ At compile time the block becomes a `UDreamWidgetAnimation` on the root hierarch
 
 On classes whose hierarchy is provided by `.dui`, the animation editor can open file-owned animations like this and write edits back into the block: keyframe times, values, easings, event keys, `duration`, and adding or removing a track; tracks not touched keep their original text. Keys with custom tangents or stepped interpolation have no `.dui` spelling and are rejected; renaming an animation also requires editing the block directly. Classes without write-back capability open read-only. To hand ownership permanently to Sequencer (for example when custom tangents are needed), write the block as `timeline Name external`. For write-back details see [The designer and text editing](/en/docs/authoring/designer).
 
+### Animate material parameters [#material-tracks]
+
+Assign a material, select the widget in Sequencer and choose **Add Track → Materials**. Choose the slot on the visual or behaviour, then add scalar, vector or colour parameters to the track. For a widget authored in `.dui`, use `timeline Name external` so Sequencer owns the material track.
+
+| Component | Material to assign |
+| --- | --- |
+| Image | A material in the brush resource |
+| Text, Texture, Sprite, PostProcessRenderElementText | `OverrideMaterial` |
+| StaticMesh | `ReplaceMaterial` or the [mesh cache material](/en/docs/features/sprites-and-meshes#static-mesh-cache) |
+| CanvasRenderTargetPreviewer, PostProcessRenderElement | `Material` |
+| RetainerBox | `EffectMaterial` |
+
+Playback creates a dynamic material instance or reuses the one the visual draws with. With **Restore State** enabled, stopping restores the previous material and parameter values. A mesh with no explicit override follows its cache again. For post-process visuals, leave the [capture texture and transform parameters](/en/docs/features/rendering#post-process-material) to the visual.
+
 ## Motion: layout transitions and page orchestration [#motion]
 
 `UDreamMotion` is a one-shot controller at the page or list level. In Blueprint call **Create Dream Motion** and keep the return value; in C++ store it in a `UPROPERTY(Transient)`. The clock control determines whether screen-space or world-space pause/time dilation settings are used. Active tracks share one DreamTween update, and the driver stops after the last one ends; `IsRunning()` queries whether any track is still active.

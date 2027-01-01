@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "status": "outdated",
-  "sourceHash": null,
+  "status": "current",
+  "sourceHash": "f2d123aa0240a4bb7fedc390ec05d6cfb5aa61ccd0975bae6381d5f8d11f0bac",
   "sourceRevision": "7efef605cb1c7653ef061f656823c7b6f72761e5",
   "sources": [
     {
       "path": "Docs/tools/editor-debugging.md",
-      "alignedRevision": "0a4f0353eda7",
-      "alignedPage": "6d94b70f1a97",
-      "translationHash": "ac3075cbd91c36d839781093894a1e47d12c9fdb50d0a9f5727324c10317b3e4"
+      "alignedRevision": "7efef605cb1c",
+      "alignedPage": "23f1a66cbbdb",
+      "translationHash": "162fca56f0370635bdaf078786d2284ceb11a1c6cab30ee1f4afdac290592f3f"
     }
   ],
   "translationFile": "content/docs/tools/editor-debugging.md",
-  "translationHash": "e958129b5ba27727478865a80f9beedc297c4f618ae38c8d199348f3a990ef63"
+  "translationHash": "16188fa5b0193c3ad75edffaa109e681357561054042a7d64be22d5a0c577d29"
 }

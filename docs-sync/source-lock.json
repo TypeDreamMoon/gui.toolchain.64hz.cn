@@ -1,9 +1,9 @@
 {
   "version": 1,
   "repository": "TypeDreamMoon/DreamGUI",
-  "revision": "2b2074c610dfece75c1ad19bca916f5873482548",
+  "revision": "66482c10afb970c26110685844fe83c4274ac816",
   "workingTree": false,
-  "translationSnapshotHash": "0fb65a70263ae224aa80653d9fc1c3ba0a6f11b47171a625d22981e93ea45e86",
+  "translationSnapshotHash": "654f1c85d775c29674f013e0f4c10a78b9fd7e10c3ff1e28f73eb16d4cce8587",
   "pages": {
     "index": {
       "hash": "e74b5ef1ad2387b4afe0644e99fa037bc00f451f476400386c39668fe019ef9b",
@@ -490,25 +490,25 @@
       }
     },
     "features/animation": {
-      "hash": "a745ed3a64a12f03807be8a0143d140e69753a35361f0f71be295b781f364da7",
-      "revision": "73206876ed79c27c34c5c80a492a4e3843177bb6",
+      "hash": "c9d62ff350c1f2d30fb95c9cfccaa791a80955fe689aaa19e57620bcdde2e2a6",
+      "revision": "66482c10afb970c26110685844fe83c4274ac816",
       "output": "content/docs/features/animation.en.md",
-      "outputHash": "7a0b9fbbdc605fbb54634b80282bbe029ac07d6ae5002fb2dcf797bc9418a9be",
+      "outputHash": "62b522771cf444cf3e0940cf2983cf9b111e71a080cd2ff4466030b242087ad7",
       "locale": "en",
       "format": "md",
       "title": "Animation: tweens, timelines, motion and visual states",
       "sources": [
         {
           "path": "Docs/features/animation.md",
-          "hash": "c5bd689d756977cfa408753382b41172d676bdbcc867e443438f24d2c67a3733"
+          "hash": "838ca898a293d878443233a2c9cf79fccbd785f8b13540d473ebad2eb616410a"
         }
       ],
       "translation": {
         "status": "current",
         "output": "content/docs/features/animation.md",
         "record": "docs-sync/translations/features/animation.json",
-        "outputHash": "246eb1cbbd508b4f89431249c1b87be2715b3487b6cf4f13b2f7e6987ccdbedc",
-        "bodyHash": "6f9b6e3ec342266ffb96fff639b3f8388be660b6754fc5a9f92c6452c4cf9850"
+        "outputHash": "cadc6ef714469e0449de273043638b218695d59e71107caca904bd408695f46d",
+        "bodyHash": "ce7ff3ab68a2564b71357317592ae4696239025843134b1d56480d7ebde2cc69"
       }
     },
     "features/rendering": {
@@ -3031,14 +3031,14 @@
         "status": "current",
         "output": "content/docs/contributing/index.md",
         "record": "docs-sync/translations/contributing/index.json",
-        "outputHash": "ab346f797533c65a7d682729f2148e562c0775f7aae02d5f5a0781e73ea4986c",
-        "bodyHash": "9cf40f642cf603ed6b24295477e5acf8b6fa4e53b92267a87f366aaeee38abfe"
+        "outputHash": "6ccd9034bc3e16673e2e5ac31b94e49b5a2cdbc9d385d087138b1619036d3eb6",
+        "bodyHash": "71a8cd790daf6dd9657268062401eae25e956f5d804fb4172e1a8568f374eed9"
       }
     }
   },
   "published": {
     "public/diagnostics.json": "2d249cdc03b8c532c57a8d9f25c9951fd9dacf66b25591fd99d6458185384a9f",
-    "public/llms-full.txt": "7fa520023dcd9755046a611213ecbb6625779d58a20a24fa496df053708b0cac",
+    "public/llms-full.txt": "5f75fe831fda83cb47beece5678a6cf86ab7d0af84caa4d01acc601ad2558c17",
     "public/llms.txt": "f40fce32049abe9111931d4aaa107991931c589dcf6c3e29070945593f456121"
   }
 }

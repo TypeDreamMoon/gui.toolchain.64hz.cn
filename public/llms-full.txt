@@ -2,7 +2,7 @@
 
 > DreamGUI is a UI plugin for Unreal Engine 5.8 whose screens are written as text: a .dui file under the project's source folder (DreamSource/UI by default) is the source of one widget Blueprint, a tree of widgets with their properties, layout, styles, bindings and animations.
 
-The full text of the pages listed in https://gui.toolchain.64hz.cn/llms.txt, English, generated from the plugin repository TypeDreamMoon/DreamGUI at 66482c10afb9.
+The full text of the pages listed in https://gui.toolchain.64hz.cn/llms.txt, English, generated from the plugin repository TypeDreamMoon/DreamGUI at a6ca9afc8d9e.
 
 
 ---

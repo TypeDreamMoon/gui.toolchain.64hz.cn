@@ -1,9 +1,9 @@
 {
   "version": 1,
   "repository": "TypeDreamMoon/DreamGUI",
-  "revision": "66482c10afb970c26110685844fe83c4274ac816",
+  "revision": "a6ca9afc8d9e8083086143ff0c25be2413769bd7",
   "workingTree": false,
-  "translationSnapshotHash": "654f1c85d775c29674f013e0f4c10a78b9fd7e10c3ff1e28f73eb16d4cce8587",
+  "translationSnapshotHash": "18476fc7bb6ec07a0dbcca063cf3397f9ff014f804f4c4ea11d8e27a918c939d",
   "pages": {
     "index": {
       "hash": "e74b5ef1ad2387b4afe0644e99fa037bc00f451f476400386c39668fe019ef9b",
@@ -3014,31 +3014,31 @@
       }
     },
     "contributing/index": {
-      "hash": "1272fa9d5e23b1faac2af52e3ae1edba983823e000949d739273ee2ef4a5b086",
-      "revision": "c47c1077044119b81338ae3205e7d43c4a8f5bc1",
+      "hash": "385ac6de0dcf10ee0c97bdf33a60a0b4485493d0eeb98d227991a6eccb20a61d",
+      "revision": "a6ca9afc8d9e8083086143ff0c25be2413769bd7",
       "output": "content/docs/contributing/index.en.md",
-      "outputHash": "eef2a74fa7da01a521f75c31866da42babd0f1a3215ad82b7e967e3c211aeaca",
+      "outputHash": "3e13dccec467a7013b3002034aa38982853b56f46e87e3d13654ce30c4acbbba",
       "locale": "en",
       "format": "md",
       "title": "Contributing",
       "sources": [
         {
           "path": "Docs/contributing/index.md",
-          "hash": "adbd2669dae84a12bea4a84a481972b71a978107e6a47726db5bda5e05685e67"
+          "hash": "b64527e367009fdfbac4bd7c66d8f2911181ec20342266abc95be072d62669c1"
         }
       ],
       "translation": {
         "status": "current",
         "output": "content/docs/contributing/index.md",
         "record": "docs-sync/translations/contributing/index.json",
-        "outputHash": "6ccd9034bc3e16673e2e5ac31b94e49b5a2cdbc9d385d087138b1619036d3eb6",
-        "bodyHash": "71a8cd790daf6dd9657268062401eae25e956f5d804fb4172e1a8568f374eed9"
+        "outputHash": "f386080803cbd21572fd44a23f0a4a4a873f016adfe0984e6909ae4846420207",
+        "bodyHash": "f51b120ea4819c51cbb20f6397290c04e8774d284be6202cf6c170b733f9405f"
       }
     }
   },
   "published": {
     "public/diagnostics.json": "2d249cdc03b8c532c57a8d9f25c9951fd9dacf66b25591fd99d6458185384a9f",
-    "public/llms-full.txt": "5f75fe831fda83cb47beece5678a6cf86ab7d0af84caa4d01acc601ad2558c17",
+    "public/llms-full.txt": "bd460d6ee7435a13ef06bdef8ce78328ab99e265bac82173940d4526291be218",
     "public/llms.txt": "f40fce32049abe9111931d4aaa107991931c589dcf6c3e29070945593f456121"
   }
 }

@@ -16,6 +16,9 @@ const config = {
   // ---------------------------------------------------------------------------
   ...(process.env.NODE_ENV === 'production' ? { output: 'export' } : {}),
   trailingSlash: true,
+  // The static export has no `/_next/image` optimizer. Serve Markdown images
+  // from their own URLs instead of a route that 404s on the production server.
+  images: { unoptimized: true },
 };
 
 const withMDX = createMDX();
